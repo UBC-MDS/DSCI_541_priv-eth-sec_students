@@ -1,0 +1,152 @@
+# Lab - 1 - Anonymizing data
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Exercise 1
+
+### What are we protecting? And why?
+
+Microdata, it was tidy data before we had tidy data.
+
+> "For each observation or individual respondent a set of variables is available."
+
+We can represent it easily, if the size of the dataset is not overwhelming, as an R data frame. Huge volumes of data may fit more comfortably in a database. Yet, most of the techniques we will see today can be applied to both data frames and databases.
+
+The columns of the data frame are not all of the same importance. Same of them allow us to identify directly the _statistical unit_ we are dealing with. For example, they can be the name of a patient, a citizen or a criminal; their social insurance number; their university account... These variables are called **direct identifiers**.
+
+Other columns are considered important because, taken together, they can disclose the identity of a person. Knowing that a person is in my class and discovering their age, gender, nationality, height, and weight is enough to identify that person uniquely. These variables, especially when used in combination, are called **quasi-identifiers** (or *key variables*).
+
+The rest of the variables are either "sensitive" or **non-confidential**.
+
+Our goal is to prevent the confidential or sensitive information contained in a data set that we are disclosing from being linked to a specific person (or to a very small group of persons). The nature of what is, or is not, confidential or sensitive is a delicate question, and must be considered on a case by case basis.  Private information --- such as personal income, health status, and identity information --- is considered confidential.  Yet, in a country where listening to country music is considered a crime, the preferred band of a person should also be considered confidential.
+
+As for _why?_ we are protecting the data, and making it more difficult to identify statistical units, various ethical reasons can be formulated.  We discussed (or will discuss) some of them in the lecture.  An interesting, and very personal, list of reasons (some good, some bad) can be found [here](https://33bits.org/2014/07/09/good-and-bad-reasons-for-anonymizing-data/).
+
+### So, why disclose the data at all?
+
+When we are performing data anonymization, we should always keep in mind what we want want to be able to do with the data afterwards. Usually, this involves one or more data science tasks (data exploration, modelling, inference, visualization, ...) on the data. Replicability is, as always, important. Thus, the data we disclose should allow any data scientist to replicate our results --- and, maybe, to extend our analysis. For example, if we are fitting a regression model, the data should contain the relevant variables that we included in our model, as well as those variables that we considered for the regression but decided to do without. Whether to include each of the observations, or to group them, is a more delicate question, that we should ponder carefully.  Indeed, there may be cases where we need to release data (perhaps via government mandate such as through a Freedom of Information act), or where the owners of the data think that future research (e.g., medical data, drug data) could benefit society.  But, the tricky part is that we may not know what somebody is actually planning to do with the released data, or what they're going to search/focus on.  This makes it difficult to protect against all kinds of "attacks" on the data, and we need carefully think through what we're going to release.
+
+### No silver bullet
+
+**Before** starting this whole lab, a cautionary word. Here we will only scratch the surface of data anonymization. It is a vast, and specialized, field. And, as well phrased by [Arvind Narayanan and Edward W. Felten](http://randomwalker.info/publications/no-silver-bullet-de-identification.pdf), there's no silver bullet. There is no unique approach or kill-all algorithm that will make our data 100% safe. The best we can do is being aware of the risks, and actively try to reduce the easiness with which a malicious person will de-anonymize our data set.
+
+**Data anonymization** is an [hybrid](https://en.oxforddictionaries.com/definition/hybrid), a [chimera](https://en.oxforddictionaries.com/definition/chimera): it both a science and an [art](http://www.a-esolutions.com/wp-content/uploads/2017/01/VALCRI-WP-2017-007-Research-Data.pdf); we can only strive for it, [never really reach it](https://www.oreilly.com/ideas/anonymize-data-limits).
+
+### Being a hero: that's confidential
+rubric={viz:1}
+
+```{r}
+library(tidyverse)
+```
+
+
+Let's imagine that Canada turned evil and started to go after Superheroines and Superheroes, violating their human rights by putting their lives in great danger.
+
+In the `data/survey` folder [here](https://github.ubc.ca/ubc-mds-2016/datasets/tree/master/data/DSCI-541/lab1/data/survey) you will find two subsets of a large survey presenting sensitive information about many Superhumans. If the first digit of your birthday date (the day of your birth month) is even, you will work with `heroicdata_1.csv`; if it is odd, you will work with `heroicdata_2.csv`. Load it as a `tibble` (is a long dataframe) and plot some explorational data viz (using the package `visdat`, see [here](https://github.com/njtierney/visdat)) to see what variables are in the dataframe, what is their class, and how the missing values are distributed.
+
+```{r}
+# install.packages("devtools")
+devtools::install_github("njtierney/visdat")
+library(visdat)
+
+?visdat::vis_dat
+```
+
+You will find a description of the data in a readme file in `data/survey`.
+
+You are a rebellious data scientist. You and a group of Superhero specialists are developing a dangerous medical operation that would allow Superhumans to go unnoticed and escape the governmental repression. The outcome of the operation is coded in the `Success` variable. Unfortunately, the operation was not very successful. Now, your task is to identify predictive variables in order to improve the efficiency of the operation.
+
+### Sensitive or not
+rubric={reasoning:1}
+
+Classify the columns in terms of direct identifier and key variables. To identify key variables, domain knowledge is essential: you can ask one of your colleagues their opinion in their role as a "Superhuman persecution specialist". Justify your classification in a short paragraph.
+
+Then, create two reduced data frames: one without any direct identifiers, one with only non-confidential variables. (Remember about `dplyr::select()`.)
+Would they allow you to perform your analysis? Is disclosing the data in this way a good option? Justify your answer in a short paragraph.
+
+### Pass the salt
+rubric={code:1, reasoning:1}
+
+```{r}
+library("anonymizer")
+```
+
+Even if we don't publicly disclose the direct identifiers, and store them only locally, there's still the risk of being hacked, and some of the data being leaked. Thus, we would like to make the locally stored data as safe as possible. A possibility is represented by encrypting the direct identifiers, using one of the algorithms we discussed in class (sha256 or sha512).
+
+The R package `anonymizer` provide functions to salt, encode and desalt vectors of numbers and characters (letters). Mutate the heroic dataset trying different encryption techniques to anonymise the `Title` and `ID` variables.
+
+Take a look at the function helpers and at the 
+
+```{r}
+?hash
+?salt
+?unsalt
+?anonymize
+```
+
+When would salting be enough to hide identifiers? Based upon the last data frame you produced, when is it *not* sufficient? Answer in a short paragraph.
+
+### k-Anonymity
+rubric={code:1}
+
+```{r}
+library("sdcMicro")
+?freqCalc
+```
+
+You can find many more information about the package [here](http://www2.uaem.mx/r-mirror/web/packages/sdcMicro/vignettes/guidelines.pdf). Here, we will only scratch the surface.
+
+We want to study a model of the operation `Success` as a function of the Superhuman `Gender`, the `MedDept` where the operation was done, and the `CostOfOperation`. Produce a reduced dataset with the relevant variables.
+
+Using the function `freqCalc()` from `sdcMicro` compute the sample frequency counts for the combination of the key variables `Gender`, `MedDept`, `CostOfOperation` and `Success`. Is there a k-Anonymity problem in your data set? Which observations pose that problem? How can you reduce its risk?
+
+### Generalization
+rubric={code:1}
+
+Our domain experts suggested us that the `CostOfOperation` is not reliable, and that a better model could be obtained using `Gender`, `MedDept`, `income`, and `IQ` to predict `Success`. Again, produce a reduced dataset with those variables and use `freqCalc()` to assess the k-Anonymity of the data set. Is there a problem?
+
+The problem is now posed by `income` and `IQ`: they are too detailed. Any leakage of data associating the cost of operation to the identity of the Superhumans would allow for a complete deanonymization.
+
+**Generalization** try to address this risk by reducing the level of detail with which certain variables are expressed; so as to create larger classes and increase the k-Anonymity strength.
+
+In practice, produce a new dataframe (we'll call this `heroes_gen`) with the `income` and `IQ` so to express them in coarser units. For example, express `income` in hundred of dollars, rounded to an integer value; and introduce a variable `Smart` having values `1` for Superhumans with IQ greater than 126, and `0` otherwise.  Has this improved k-Anonymity? Can you do better?
+
+### Outliers and local suppression
+rubric={code:1}
+
+Examine the distribution of each of `Gender`, `MedDept`, `CostOfOperation`, `Success`. Are there any _strange_ or _unique_ values in these variables? Identify the outliers and remove them from the data set (`df %>% filter()` is a good friend). Does this operation affects your analysis greatly?
+
+Another function offered by `sdcMicro` is `kAnon()`. `kAnon()` tries to achieve k-Anonymity by suppressing (removing) the minimum possible number of values. Apply it to `heroes_gen`. How many values was it necessary to suppress?
+
+```{r}
+?kAnon
+```
+
+### l-Diversity (Optional)
+rubric={reasoning:1,code:2}
+
+In the lectures we introduced the concept of [L-diversity](https://en.wikipedia.org/wiki/L-diversity). The package `sdcMicro` offers also functionalities to deal with it (see page 15 of the `sdcMicro` documentation). Build and `sdcMicro` object from your dataset, identify the key variables, and measure the `Distinct_Ldiversity`, `Entropy_Ldiversity` and `Recursive_Ldiversity` for your object.
+
+```{r}
+?sdcMicro::createSdcObj
+?sdcMicro::ldiversity
+```
+
+## Exercise 2 
+rubric={reasoning:3, code:3}
+
+1.  Release your _most secure_ data set containing all the relevant information for your model of operation `Success` and the non-confidential variables.  It must contain at least an anonymized `Title` or `ID`, `Gender`, `MedDept`, `CostOfOperation`, `Success`,  `income`, and `IQ`.
+2.  Work in pairs: look for somebody who worked on the other dataset. Swap anonymized datasets between partners.
+3.  Try to "hack" your partner's dataset. Your evil goal is to identify some Superhuman identity and whether the medical operation was a success or not on them. At the time of the lab, you will find some now publicly available additional information about the Superhumans in the folder `data/leaking/`. The new information might help you to de-anonymize the data.
+
+
+## Exercise 3
+rubric={reasoning:3, writing:3}
+
+-  Write a 1-page reflection on data anonymization, specifically commenting on:
+  -  which methods you tried/used;
+  -  which methods are most effective;
+  -  which methods are the easiest, and the most difficult, to implement
+  -  the trade-off between data anonymization and data utility for analysis after anonymization 
