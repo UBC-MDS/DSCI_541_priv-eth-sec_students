@@ -1,52 +1,63 @@
-# Lab 3 - Case Studies in Privacy and Ethics
+# Lab 3 - Case studies in security and privacy, including real-world breaches
 
 ### Exercise 1 - Pre-class reading
-rubric={reasoning:1,writing:1}
-
-We will be discussing the following 3 cases in the lab. Perform the mandatory readings below for each case, **before** coming to your lab. The readings will act as a source for your one-page written report. Thus, you are required to write down your thoughts/notes from the short readings, in the repository for this lab. These will be graded for completeness (i.e., did you make reasonable notes or not). In particular, identify and properly summarize the problem and the risks for each reading.
-
-1. Credit-scoring algorithms, though correct, may be discriminatory [reading](reading_3.md#credit-scoring-algorithms-though-correct-may-be-discriminatory)
-
-2. Data and Its Intended Purpose: the OkCupid data breach [reading](reading_3.md#data-and-its-intended-purpose-the-okcupid-data-breach)
-
-3. The intersection of computation and law:  making judicial decisions based on algorithms [reading](reading_3.md#the-intersection-of-computation-and-law-making-judicial-decisions-based-on-algorithms)
-
-**The total length of the write up for Exercise 1 should not exceed the page.** (This is the **overall** length, not the length for each case. We will be flexible, but lengthy answers may be marked down.)
-
-
-### Exercise 2 - Pre-class question preparation
 rubric={reasoning:1}
 
-From your readings, be prepared to discuss/present the following questions in class. Prepare a brief, one paragraph, sketch of your answers for each of the cases, including short references in support of your position. Remember to cite properly all quotes and text sources you include in the answers.
+**COMMIT AND PUSH EXERCISE 1 BEFORE THE LAB, FOR MARKS.**
 
-1. Credit-scoring algorithms, though correct, may be discriminatory
-    - Reflect on CACM’s comments about discrimination.  Do you think an adjustment factor should be added to scoring algorithms to prevent the appearance of discrimination?
-    - What if that individual or group of people truly is a “high risk”?  Are there aspects of redlining and weblining that are “appropriate”, even though they may be politically incorrect?
-    - Suppose social networks are used to gather data for possible use in risk analysis.  What are the risks?
-    
-2. Data and its intended purpose: the OkCupid data breach
-    - Is it OK for a data scientist (perhaps under the orders of his/her employer) to scrape publicly available data; reformat, reorganize, or integrate it; and make it more consumable/accessible to others?  What if this “convenience” factor potentially hurts others, such as in the case of the OKCupid data?
-    - How does the Terms of Service dictate what we can do with the data?  Can the Terms of Service be reasonably and realistically be enforced?  Consider your obligations and principles as a data scientist.  What if the underlying data truly is accessible to the public?
+We would like you to do some preparation before coming to the lab; otherwise we will end up having only a superficial discussion.  Write 1-2 pages (total) for these two questions:
 
-3. The intersection of computation and law:  making judicial decisions based on algorithms
-    - Consider the role of social media (and the data gathered from it) in shaping justice.  Suppose "enough" people are angry about something.  Should any of the law, the ruling, or the penalties of the case in question be changed to reflect this?
-    - In cases where any kind of judgment is involved, the acquired "wisdom" from one's own real-life experience (or the collective experience of others) is used to handle a delicate situation.  Should we import algorithms into the rules to help remove some of the subjective nature of these kinds of decisions (e.g., judicial decisions, referees' decisions in sports contests, health care cases)?  Or, should algorithms somehow take into account emotional impact, political impact, family background, etc?
-    
-**The total _overall_ length of the write up for Exercise 2 should not exceed the half page.** (We will be flexible, but lengthy answers may be marked down.)
+1. Surveillance of all kinds: [reading](reading_3.md#surveillance-of-all-kinds)
 
-### Exercise 3 - In-lab discussion(s) and debate(s)
-rubric={participation:4, reasoning:1}
+2. Sharing deidentified data: [reading](reading_3.md#sharing-deidentified-data)
 
-During the lab we will breakout into small groups of 4 to engage in a debate. The TA will keep a record of participation and quality of contribution for each student. This will be done for all 3 cases (est. 30 minutes per case).
+**The total length of the write-up for Exercise 1 should not exceed two pages.** (We will be flexible, but lengthy answers may be marked down. Remember to cite properly all quotes and text sources you include in the answers.)
 
-Try and keep track of the most relevant arguments provided by your colleagues during the debate.
+The questions for you to answer for each question are:
 
-### Exercise 4 - Report
-rubric={reasoning:1,writing:1}
+1. Surveillance of all kinds
+    - To what extent can and/or should a company monitor a customer?
+    - How do we strike a line between reasonable and excessive surveillance?
+    - How can you, as a data scientist, control the level of surveillance of your data science products?
+    - _The previous lab material about the EU's GDPR is relevant here as well_
 
-At the end of the in-lab discussion(s) and/or debate(s), the TA will choose the question which generated the most lively and interesting discussions/viewpoints to be written up as a one-page report. You can choose the _for_ or _against_ position of the argument, whichever one they feel they can best argue. Remember to carefully cite all the sources you use.
+2. Sharing (sale or distribution of) deidentified data
+    - What positive and negative outcomes are related to the sharing of deidentified data? (Think about privacy and security issues.)
+    - Can we provide a near-zero chance of future re-identification?  Provide either a compelling argument for why this is the case, or an example (possibly fictitious) where this is unlikely to occur.  You may wish to qualify the words "near-zero", or argue that it depends on who's doing the re-identification (e.g., government with more data and means to re-identify; or a private company; or an ordinary person).
+    - How can you, as a data scientist, mitigate the risks? And how can you, as a data scientist, try to ensure a fair and beneficial treatment of the data you made available?
 
-### Exercise 5 - Peer Review
-rubric={reasoning:1,writing:1}
 
-In this lab we will ask you to review and asses the Report by one of your colleagues. Write a compelling counter argument.
+_The total length of the write up for Exercise 1 should not exceed two pages.  We will be flexible, but lengthy answers may be marked down._
+
+_This write-up is meant as a support for you in the class discussion. You can be schematic and brief. Yet, remember to carefully cite all the sources you use._
+
+
+**COMMIT AND PUSH EXERCISE 1 BEFORE THE LAB, FOR MARKS.**
+
+### Exercise 2 - In-lab discussion(s) and debate(s)
+rubric={participation:4}
+
+During the lab, we will breakout into small groups of 4 to engage in a debate. For any debates, half of the group will take the FOR side, and the other half will take the AGAINST side.  A TA will keep a record of participation and quality of contribution for each student. This will be done for all 2 cases (est. 40 minutes per case). _We will have a plenary discussion as well, and you **will** be asked to speak in front of the class. Train to win your shyness. Try hard to keep track of the most relevant arguments provided by your colleagues during the debate: if somebody says something intriguing, take note._
+_
+
+### Exercise 3 - Report
+rubric={reasoning:1,writing:2}
+
+At the end of the in-lab discussions or debates, we will choose the part(s) of our discussion that stoke more interest. Write a one-page report stating your position, and try to include what you got from the discussion (this is where the note taking of Ex. 2 comes handy). Remember to carefully cite all the sources you use. If you want, you can turn the write-up into a blog post.
+
+#### Some unrequested tips on writing reports
+Work on the style, structure, and presentation: don't just write thoughts as they come to your mind.
+Remember who will have to read it: make their life easier, and they will be easier on you.
+Be clear and rigorous in presenting the problem and your position.
+Less is more. Antoine de Saint Exupéry wrote, "It seems that perfection is attained not when there is nothing more to add, but when there is nothing more to remove." ( _Terre des Hommes_, Chap. III, 1939) He was speaking of airplanes, but it holds for writing as well.
+
+### Exercise 4 - Peer Review
+
+This lab (and the next) are marked for peer review. The peer review is **only** regarding Exercise 3. Read through your peer report and integrate / counter / comment on their position. The peer review, even if critical, has to be constructive. And it should have some content (not just "I liked it a lot" or "Yikes, this is not good"). _If your peer reviewee has not pushed any report, let me know and I'll find somebody else for you to review._
+
+Notice that the Peer Review is worth 15% of this lab.
+
+### Exercise 5 (Optional)
+rubric={reasoning:1}
+
+Watch videos 5 to 7 of the Feminist Quantitative Data Analysis course by Heather Krause, and report your answers.

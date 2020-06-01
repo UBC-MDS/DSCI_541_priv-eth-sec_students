@@ -1,51 +1,52 @@
-# Lab 2 - Case studies in security and privacy, including real-world breaches
+# Lab 2 - Case Studies in Privacy and Ethics
 
 ### Exercise 1 - Pre-class reading
-rubric={reasoning:1,writing:1}
-
-We will be discussing the following 3 cases in the lab. Perform the mandatory readings below for each case, **before** coming to your lab. The readings will act as a source for your one-page written report. Thus, you are required to write down your thoughts/notes from the short readings, in the repository for this lab. These will be graded for completeness (i.e., did you make reasonable notes or not). In particular, identify and properly summarize the problem and the risks for each reading.
-
-1. Surveillance of all kinds [reading](reading_2.md#surveillance-of-all-kinds)
-
-2. Data mining and targeted ads [reading](reading_2.md#data-mining-and-targeted-ads)
-
-3. Sale of deidentified data [reading](reading_2.md#sale-of-deidentified-data)
-
-**The total length of the write up for Exercise 1 should not exceed the page.** (We will be flexible, but lengthy answers may be marked down.)
-
-### Exercise 2 - Pre-class question preparation
 rubric={reasoning:1}
 
-From your readings, be prepared to discuss/present the following questions in class. Prepare a brief, one paragraph, sketch of your answers for each of the cases, including short references in support of your position. Remember to cite properly all quotes and text sources you include in the answers.
+**DO COMMIT AND PUSH THIS EXERCISE BEFORE THE LAB FOR HAVING MARKS.**
 
-1. Surveillance of all kinds
-    - What’s the difference between “package tracking” and “people tracking” (e.g., parents wrt their children, employers wrt their employees)?  Can surveillance increase trust?
-    - How much “surveillance” are you willing to put up with?  Is your utility function based on the money you save, the time you save, the friends you want, the products you want, etc.?
-    - Realistically, can we avoid surveillance in today’s society?  In other words, can we really “opt out”?
-    
-2. Data mining and targeted ads
-    - In the Target example, suppose the company were to focus on women in their second trimester of pregnancy by determining the changes in a woman’s buying patterns (e.g., products that pregnant women are more likely to buy, like unscented lotions, various health products, and nutritional supplements like zinc and magnesium) [Quinn, 2015].  Then, they could perform more precise marketing; but, for safe measure, they could add in many non-pregnancy items to avoid “creeping out” the ladies.  Comment on whether you think such a practice is acceptable, and how the privacy risks change, if at all.
-    - Given the number of products, services, and information sites available on the Internet, and the tremendous diversity of people, how can a company determine what qualifies as “sensitive” data?  Provide some guidelines.
+We would like you to do some preparation before coming to the lab on Monday, February 26; otherwise, we will end up having only a superficial discussion. Write 1-2 pages (just one integrated document) considering these topics, introduced by the Kosinski video "The End of Privacy" mentioned at https://github.ubc.ca/ubc-mds-2017/DSCI_541_priv-eth-sec_students/blob/master/README.md (which you probably already watched), but also with respect to Europe's General Data Protection Regulation (GDPR) that's scheduled to take effect in May 2018, and for which there are two articles to read:
 
-3. Sale of deidentified data
-    - Comment on the pros and cons, including risks, privacy issues, and security issues.
-    - Can we guarantee permanent and proper deidentification?  Provide either a compelling argument for why this is the case, or an example (possibly fictitious) where this is unlikely to occur.
+One mostly positive about it: https://vision.cloudera.com/general-data-protection-regulation-gdpr-and-data-science/
+
+One more negative: https://www.managementtoday.co.uk/gdpr-isnt-data-security-bad-business/future-business/article/1455855
+
+Three questions for you to answer (in the form of one unified write-up, so don't do a separate write-up for each question) are:
+
+1. Explain precisely the "End of Privacy" thesis, thinking about whether this is an empirical thesis (stating a fact about the world brought about by technology), a normative thesis (about what ought to happen or what is right). It may be worth to refresh the concept of privacy as we discussed it in the lectures.
+
+2. Explain the argument that Kosinski offers (or what the strongest argument could be in support of his position).
+
+3. Offer some objections to the thesis and the argument.  The second video from the roundtable may be useful here, that is, the panel discussion involving Michal and the two others, plus the moderator.  Also, note that GPDR can be viewed as a policy attempt to address one of main drivers motivating the "End of Privacy" argument: the inevitability of technological enabling.
+
+**DO COMMIT AND PUSH THIS EXERCISE BEFORE THE LAB FOR HAVING MARKS.**
+
+_The total length of the write up for Exercise 1 should not exceed two pages.  We will be flexible, but lengthy answers may be marked down. Question 1 should make up only a short part of your writing.  For Question 3, the roundtable video has some suggestions about arguments, but your write-up should not use those as your main focus;  you should try to come up with your own arguments, and you should include something relevant about GDPR._
 
 
-**The total length of the write up for Exercise 2 should not exceed the half page.** (We will be flexible, but lengthy answers may be marked down.)
+_This write-up is meant as a support for you in the class discussion. You can be schematic and brief. Yet, remember to carefully cite all the sources you use._
 
-### Exercise 3 - In-lab discussion(s) and debate(s)
-rubric={participation:4, reasoning:1}
 
-During the lab we will breakout into small groups of 4 to engage in a debate. For any debates, half of the group will take the FOR side, and the other half will take the AGAINST side.  The TA will keep a record of participation and quality of contribution for each student. This will be done for all 3 cases (est. 30 minutes per case).
+### Exercise 2 - In-lab discussion(s) and debate(s)
+rubric={participation:4}
 
-### Exercise 4 - Report
-rubric={reasoning:1,writing:2}
+During the lab we will breakout into groups to discuss the videos and readings.  The TA(s) will keep a record of participation and quality of contribution for each student.
 
-At the end of the in-lab discussion(s) and/or debate(s), the TA will choose the question which generated the most lively and interesting discussions/viewpoints to be written up as a one-page report. You can choose the _for_ or _against_ position of the argument, whichever one they feel they can best argue. Remember to carefully cite all the sources you use.
+Try hard to keep track of the most relevant arguments provided by your colleagues during the debate: if something somebody says stimulates your thinking, take not of it and of who said it.
 
-#### Some unrequested tips on writing reports
+
+### Exercise 3 - Reflection
+rubric={reasoning:1,writing:1}
+
+At the end of the in-lab discussion(s) and/or debate(s), we will choose the part(s) of our discussion that stroke more interest. Write a one-page report stating your position, and try to include what you got from the discussion (this is where the note taking of Ex. 2 comes handy). Remember to carefully cite all the sources you use. If you want, you can turn the write up into a blog post.
+
+#### Some unrequested tips on writing
 Work on the style, structure, and presentation: don't just write thoughts as they come to your mind.
 Remember who will have to read you: make their life easier, and they will be easier on you.
 Be clear and rigorous in presenting the problem and your position.
 Less is more. Antoine de Saint Exupéry wrote "It seems that perfection is attained not when there is nothing more to add, but when there is nothing more to remove." (_Terre des Hommes_, Chap. III, 1939) He was speaking of airplanes, but it holds for writing as well.
+
+### Exercise 4 (Optional)
+rubric={reasoning:1}
+
+Watch through the first 4 videos of the Feminist Quantitative Data Analysis course by Heather Krause and report here your answers.

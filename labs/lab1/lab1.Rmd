@@ -4,6 +4,8 @@
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+**You have 2 weeks to work through this assignement. Take your time and work slowly ;-)**
+
 ## Exercise 1
 
 ### What are we protecting? And why?
@@ -44,7 +46,7 @@ library(tidyverse)
 
 Let's imagine that Canada turned evil and started to go after Superheroines and Superheroes, violating their human rights by putting their lives in great danger.
 
-In the `data/survey` folder [here](https://github.ubc.ca/ubc-mds-2016/datasets/tree/master/data/DSCI-541/lab1/data/survey) you will find two subsets of a large survey presenting sensitive information about many Superhumans. If the first digit of your birthday date (the day of your birth month) is even, you will work with `heroicdata_1.csv`; if it is odd, you will work with `heroicdata_2.csv`. Load it as a `tibble` (is a long dataframe) and plot some explorational data viz (using the package `visdat`, see [here](https://github.com/njtierney/visdat)) to see what variables are in the dataframe, what is their class, and how the missing values are distributed.
+In the `data/survey` folder [here](https://github.ubc.ca/ubc-mds-2017/datasets/tree/master/data/DSCI-541/lab1/data/survey) you will find two subsets of a large survey presenting sensitive information about many Superhumans. If the first digit of your birthday date (the day of your birth month) is even, you will work with `heroicdata_1.csv`; if it is odd, you will work with `heroicdata_2.csv`. Load it as a `tibble` (is a long dataframe) and plot some explorational data viz (using the package `visdat`, see [here](https://github.com/njtierney/visdat)) to see what variables are in the dataframe, what is their class, and how the missing values are distributed.
 
 ```{r}
 # install.packages("devtools")
@@ -88,6 +90,33 @@ Take a look at the function helpers and at the
 
 When would salting be enough to hide identifiers? Based upon the last data frame you produced, when is it *not* sufficient? Answer in a short paragraph.
 
+### Outliers and local suppression
+rubric={code:1}
+
+Examine the distribution of each of `Gender`, `MedDept`, `CostOfOperation`, `Success`. Are there any _strange_ or _unique_ values in these variables? Identify the outliers and remove them from the data set (`df %>% filter()` is a good friend). Does this operation affects your analysis greatly?
+
+Another function offered by `sdcMicro` is `kAnon()`. `kAnon()` tries to achieve k-Anonymity by suppressing (removing) the minimum possible number of values. Apply it to `heroes_gen`. How many values was it necessary to suppress?
+
+```{r}
+?kAnon
+```
+
+## Exercise 1B
+rubric={reasoning:1, code:3}
+
+Go over the python notebook addon. It will guid you through some of the same task you have done in R, but in Python. You can do this now, or after Exercise 2.
+
+## Exercise 2 
+rubric={reasoning:3, code:3}
+
+1.  Version a **reasonably** secure data set containing all the relevant information for your model of operation `Success` and the non-confidential variables.  It must contain at least an anonymized `Title` or `ID`, `Gender`, `MedDept`, `CostOfOperation`, `Success`,  `income`, and `IQ`. Reasonably means that you should strike a compromise between its usability and its deidentification (i.e., don't make this _too_ anonymous).
+2.  Work in pairs: look for somebody who worked on the other dataset. Swap anonymized datasets between partners (you can use a github repo for this task). If you can't find a working partner, contact me.
+3.  Try to "hack" your partner's dataset. Your evil goal is to identify some Superhuman identity and whether the medical operation was a success or not on them. You do have some additional publicly available information about the Superhumans in the folder `data/leaking/` ([here](https://github.ubc.ca/ubc-mds-2017/datasets/tree/master/data/DSCI-541/lab1/data/leak). This additional information might help you to de-anonymize the data: do not consider while building the safe dataset, only after.
+
+## Exercise 3
+
+Based on your experience in Ex. 2, you'll do more anonymization now.
+
 ### k-Anonymity
 rubric={code:1}
 
@@ -113,17 +142,6 @@ The problem is now posed by `income` and `IQ`: they are too detailed. Any leakag
 
 In practice, produce a new dataframe (we'll call this `heroes_gen`) with the `income` and `IQ` so to express them in coarser units. For example, express `income` in hundred of dollars, rounded to an integer value; and introduce a variable `Smart` having values `1` for Superhumans with IQ greater than 126, and `0` otherwise.  Has this improved k-Anonymity? Can you do better?
 
-### Outliers and local suppression
-rubric={code:1}
-
-Examine the distribution of each of `Gender`, `MedDept`, `CostOfOperation`, `Success`. Are there any _strange_ or _unique_ values in these variables? Identify the outliers and remove them from the data set (`df %>% filter()` is a good friend). Does this operation affects your analysis greatly?
-
-Another function offered by `sdcMicro` is `kAnon()`. `kAnon()` tries to achieve k-Anonymity by suppressing (removing) the minimum possible number of values. Apply it to `heroes_gen`. How many values was it necessary to suppress?
-
-```{r}
-?kAnon
-```
-
 ### l-Diversity (Optional)
 rubric={reasoning:1,code:2}
 
@@ -134,15 +152,7 @@ In the lectures we introduced the concept of [L-diversity](https://en.wikipedia.
 ?sdcMicro::ldiversity
 ```
 
-## Exercise 2 
-rubric={reasoning:3, code:3}
-
-1.  Release your _most secure_ data set containing all the relevant information for your model of operation `Success` and the non-confidential variables.  It must contain at least an anonymized `Title` or `ID`, `Gender`, `MedDept`, `CostOfOperation`, `Success`,  `income`, and `IQ`.
-2.  Work in pairs: look for somebody who worked on the other dataset. Swap anonymized datasets between partners.
-3.  Try to "hack" your partner's dataset. Your evil goal is to identify some Superhuman identity and whether the medical operation was a success or not on them. At the time of the lab, you will find some now publicly available additional information about the Superhumans in the folder `data/leaking/`. The new information might help you to de-anonymize the data.
-
-
-## Exercise 3
+## Exercise 4
 rubric={reasoning:3, writing:3}
 
 -  Write a 1-page reflection on data anonymization, specifically commenting on:
