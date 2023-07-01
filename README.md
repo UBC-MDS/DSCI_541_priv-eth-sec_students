@@ -29,38 +29,42 @@ See the MDS Calendar.
 | :------:           | :---:            |
 | Instructor         | Joel Ostblom     |
 | Teaching assistant | Andy Tai         |
-| Teaching assistant | Shanny Lu        |
+| Teaching assistant | Negar Sadr       |
 | Teaching assistant | Pavan Khiani     |
-| Teaching assistant | Alireza Iranpour |
-| Teaching assistant | David Wakeham    |
+| Teaching assistant | Zac Warham       |
+| Teaching assistant | Eric Lee         |
 
 ## Assessments
 
-| Assessment                  | Weight  | Due Date             | Location         |
-|-----------------------------|---------|----------------------|------------------|
-| Lab 1 - Disinformation      | 24%     | 2020-04-02 18:00 PT  | Github & Canvas  |
-| Lab 2 - Privacy             | 24%     | 2020-04-09 18:00 PT  | Github & Canvas  |
-| Lab 3 - Bias                | 24%     | 2020-04-16 18:00 PT  | Github & Canvas  |
-| Lab 4 - Bias                | 24%     | 2020-04-23 18:00 PT  | Github & Canvas  |
-| Participation points        | 4%      | Every lecture        | iClicker         |
+| Assessment                  | Weight  | Due Date             | Location             |
+|-----------------------------|---------|----------------------|----------------------|
+| Lab 1 - Disinformation      | 24%     | 2023-04-01 18:00 PT  | Github & Gradescope  |
+| Lab 2 - Privacy             | 24%     | 2023-04-08 18:00 PT  | Github & Gradescope  |
+| Lab 3 - Bias                | 24%     | 2023-04-15 18:00 PT  | Github & Gradescope  |
+| Lab 4 - Bias                | 24%     | 2023-04-22 18:00 PT  | Github & Gradescope  |
+| Participation points        | 4%      | Every lecture        | iClicker             |
 
 ## Lectures and labs
 
+Lectures include many in-class discussions and videos from experts in the field.
+Labs are focused on discussion and short essay questions.
+
 - Week 1
-    - Lec1 on disinformation
-    - Lec2 on disinformation and metrics
-    - Lab1 on this two topics
+    - Lec1: Intro to ethics and disinformation
+    - Lec2: Disinformation and metrics
+    - Lab 1
 - Week 2
-    - Lec3 on lack of privacy
-    - Lec4 on anonymization of datasets
-    - Lab2 on privacy and anonymization
+    - Lec3: Online privacy from a consumer perspective
+    - Lec4: Data privacy from the perspective of a data scientist
+    - Lab2
 - Week 3
-    - Lec5 on bias relating to privacy and datasets
-    - Lec6 on bias and fairness
-    - Lab3 on bias and fairness
+    - Lec5: Privacy regulation and bias
+    - Lec6: Biases at different part of the data science pipeline
+    - Lab3
 - Week 4
-    - Lec7 and 8 on bias and fairness
-    - Lab4 on bias and fairness
+    - Lec7: Quantifying biases with different metrics
+    - Lec8: Balancing fairness metrics 
+    - Lab4
 
 ## Optional resources
 
