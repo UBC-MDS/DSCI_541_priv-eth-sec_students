@@ -2,7 +2,10 @@
 
 In this course we will be exploring ethical considerations in topics related to data science and technology. The main areas we will focus on include the spreading of disinformation through recommendation systems, privacy concerns in collected data sets, and the issues with not controlling for bias and unfairness in models and datasets.
 
-Most of this course is discussion-based and your assignments will largely consist of reflecting on questions that we have discussed in class and in lab. The writing part of each lab is individual and you should not collaborate on your written answers. The will be no quizzes.
+Most of this course is discussion-based and your assignments will largely consist of reflecting on questions that we have discussed in class and in lab. You can chose to do the writing part of the lab individually or in a group (you must attend the in-person lab discussion to work in a group). There are participation points for both labs and lectures. There will be no quizzes.
+
+This README contains detailed learning outcomes and optional reading resources, course assessment breakdown, as well as instructor and TA information. Lectures slides will be published in this repo and there are no lecture notes in Jupyter Book format for this course.
+
 
 ## Course Learning Outcomes
 
@@ -28,21 +31,24 @@ See the MDS Calendar.
 | Position           | Name             |
 | :------:           | :---:            |
 | Instructor         | Joel Ostblom     |
-| Teaching assistant | Andy Tai         |
-| Teaching assistant | Negar Sadr       |
+| Teaching assistant | Atabak Eghbal    |
+| Teaching assistant | Jeremy Thomas   |
 | Teaching assistant | Pavan Khiani     |
 | Teaching assistant | Zac Warham       |
 | Teaching assistant | Eric Lee         |
 
 ## Assessments
 
-| Assessment                  | Weight  | Due Date             | Location             |
-|-----------------------------|---------|----------------------|----------------------|
-| Lab 1 - Disinformation      | 24%     | 2023-04-01 18:00 PT  | Github & Gradescope  |
-| Lab 2 - Privacy             | 24%     | 2023-04-08 18:00 PT  | Github & Gradescope  |
-| Lab 3 - Bias                | 24%     | 2023-04-15 18:00 PT  | Github & Gradescope  |
-| Lab 4 - Bias                | 24%     | 2023-04-22 18:00 PT  | Github & Gradescope  |
-| Participation points        | 4%      | Every lecture        | iClicker             |
+Note that you are not allowed to use generative AI tools to write your answers for you or simply paraphrase answer that you generate from these tools, but you can use them to further understand the topics we teach in the course.
+
+| Assessment                  | Weight  |
+|-----------------------------|---------|
+| Lab 1 - Disinformation      | 22%     |
+| Lab 2 - Privacy             | 22%     |
+| Lab 3 - Bias/Fairness       | 22%     |
+| Lab 4 - Bias/Fairness       | 22%     |
+| Lecture participation       | 4%      |
+| Lab participation           | 8%      |
 
 ## Lectures and labs
 
