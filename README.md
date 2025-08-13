@@ -28,14 +28,7 @@ See the MDS Calendar.
 
 ## Teaching team
 
-| Position           | Name             |
-| :------:           | :---:            |
-| Instructor         | Joel Ostblom     |
-| Teaching assistant | Atabak Eghbal    |
-| Teaching assistant | Jeremy Thomas   |
-| Teaching assistant | Pavan Khiani     |
-| Teaching assistant | Zac Warham       |
-| Teaching assistant | Eric Lee         |
+See Slack for your section.
 
 ## Assessments
 
@@ -54,6 +47,8 @@ Note that you are not allowed to use generative AI tools to write your answers f
 
 Lectures include many in-class discussions and videos from experts in the field.
 Labs are focused on discussion and short essay questions.
+You can chose to do the writing part of the lab individually or in a group
+(you must attend the in-person lab discussion to work in a group).
 
 - Week 1
     - Lec1: Intro to ethics and disinformation
