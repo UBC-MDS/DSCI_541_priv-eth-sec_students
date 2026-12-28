@@ -1,0 +1,75 @@
+/* Shared styles for every deck (same base as the DSCI 522 decks). Reuse these before adding new ones. */
+
+/* Bigger text than the theme's 32px, so the back row can read it */
+.reveal {
+  --r-main-font-size: 37px;
+  --r-heading2-size: 1.5em;
+}
+
+/* Title slide heading, 85% of the theme default (2.5em) */
+.reveal #title-slide .title { font-size: 2.0em; }
+
+/* Observable Inputs (sliders, checkboxes, toggles, radios) inside reveal slides */
+.reveal form[class*="oi-"] { font-size: 0.55em; align-items: center; margin: 0.2em 0; }
+.reveal form[class*="oi-"] > label { width: auto !important; margin-right: 0.8em; white-space: nowrap; }
+.reveal form[class*="oi-"] input[type="range"] { width: 320px; }
+.reveal form[class*="oi-"] input[type="number"] { width: 4.5em; }
+.reveal form[class*="oi-"] input[type="checkbox"],
+.reveal form[class*="oi-"] input[type="radio"] { width: 1em; height: 1em; }
+
+/* Observable Plot legends */
+.reveal div[class*="-swatches"] { font-size: 16px !important; --swatchWidth: 18px !important; --swatchHeight: 18px !important; }
+
+/* A footer that sits on top of a busy background image: a soft backing so it stays readable. */
+.reveal .footer.footer-on-image {
+  width: fit-content;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  padding: 0 10px;
+  background: color-mix(in srgb, var(--tang-bg) 85%, transparent);
+  border-radius: 6px;
+}
+
+/* Coloured words that match the chart colours */
+.reveal .c-blue   { color: #2a78d6; font-weight: bold; }
+.reveal .c-orange { color: #eb6834; font-weight: bold; }
+
+/* Smaller live code cells, so the output fits under the code. Add .small-code to the slide title. */
+.reveal .small-code .cm-editor { font-size: 0.8em; }
+
+/* Round portraits, cropped to the face. Add .portrait to the image. */
+.reveal img.portrait { width: 210px; height: 210px; object-fit: cover; object-position: center 30%; border-radius: 50%; margin: 0 auto; display: block; }
+
+/* Comic slides: a big character on top, a speech bubble below. */
+.reveal .comic-face p { margin: 0; }
+.reveal .comic-face img { height: 190px; max-width: 100%; object-fit: contain; }
+.reveal .bubble {
+  position: relative;
+  margin: 0.7em 0.3em 0;
+  padding: 0.6em 0.7em;
+  background: white;
+  border: 3px solid var(--tang-heading);
+  border-radius: 18px;
+  text-align: left;
+}
+.reveal .bubble::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-left: 3px solid var(--tang-heading);
+  border-top: 3px solid var(--tang-heading);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* Circle maps: how a family of theories, its thinkers and its tests fit together. Use as inline SVG with class "map". */
+.reveal .comic-face.small-face img { height: 140px; }
+.reveal svg.map { width: 100%; height: auto; display: block; margin-top: 0.3em; }
+.reveal svg.map text { font-size: 18px; text-anchor: middle; fill: var(--r-main-color); }
+.reveal svg.map .mt { font-size: 20px; font-weight: bold; }
+.reveal svg.map ellipse { stroke: var(--tang-heading); stroke-width: 2; fill: white; fill-opacity: 0.45; }
+.reveal svg.map .m4 { stroke: #2a78d6; stroke-dasharray: 7 5; fill: #2a78d6; fill-opacity: 0.12; }

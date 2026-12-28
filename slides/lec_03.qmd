@@ -1,0 +1,7 @@
+---
+title: '3. Measuring fairness'
+description: 'Should an AI system see your gender or race?'
+description-short: 'If we hide race from an AI system, does that make it fair? We look at COMPAS, a tool used in US courts, and find out why three ways to measure fairness usually can''t all be true at once. You also meet the AI judge you will test in Lab 2.'
+---
+
+Slides coming soon.

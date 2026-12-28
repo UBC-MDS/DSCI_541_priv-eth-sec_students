@@ -1,0 +1,9 @@
+---
+title: '1. Many truths through many lenses'
+description: 'How do large language models work, and should a magic hat pick your major?'
+description-short: 'Can there be more than one truth? We use breakfast as an example to see how a large language model works. We will also introduce 5 ethical frameworks when discussing AI ethics.'
+---
+
+## Slides
+
+{{< revealjs "slides/slides_01.html" height="600px" class="ratio ratio-16x9" >}}

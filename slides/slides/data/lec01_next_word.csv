@@ -1,0 +1,1085 @@
+demo,case,model,rank,word,chance,prompt
+breakfast,no place,OLMo 2,1,a,0.14554,"For breakfast, we always have"
+breakfast,no place,OLMo 2,2,eggs,0.11794,"For breakfast, we always have"
+breakfast,no place,OLMo 2,3,pancakes,0.10756,"For breakfast, we always have"
+breakfast,no place,OLMo 2,4,oatmeal,0.03866,"For breakfast, we always have"
+breakfast,no place,OLMo 2,5,the,0.03084,"For breakfast, we always have"
+breakfast,no place,OLMo 2,6,cereal,0.02789,"For breakfast, we always have"
+breakfast,no place,OLMo 2,7,an,0.02501,"For breakfast, we always have"
+breakfast,no place,OLMo 2,8,scrambled,0.02214,"For breakfast, we always have"
+breakfast,no place,OLMo 2,9,some,0.02029,"For breakfast, we always have"
+breakfast,no place,OLMo 2,10,fresh,0.0172,"For breakfast, we always have"
+breakfast,no place,OLMo 2,11,toast,0.01603,"For breakfast, we always have"
+breakfast,no place,OLMo 2,12,coffee,0.01407,"For breakfast, we always have"
+breakfast,no place,OLMo 2,13,two,0.01309,"For breakfast, we always have"
+breakfast,no place,OLMo 2,14,bacon,0.01251,"For breakfast, we always have"
+breakfast,no place,OLMo 2,15,waffles,0.01212,"For breakfast, we always have"
+breakfast,no place,OLMo 2,16,fruit,0.01167,"For breakfast, we always have"
+breakfast,no place,OLMo 2,17,yogurt,0.00953,"For breakfast, we always have"
+breakfast,no place,OLMo 2,18,our,0.00935,"For breakfast, we always have"
+breakfast,no place,OLMo 2,19,homemade,0.00678,"For breakfast, we always have"
+breakfast,no place,OLMo 2,20,either,0.00589,"For breakfast, we always have"
+breakfast,no place,OLMo 2,21,to,0.00566,"For breakfast, we always have"
+breakfast,no place,OLMo 2,22,hot,0.00522,"For breakfast, we always have"
+breakfast,no place,OLMo 2,23,fried,0.00517,"For breakfast, we always have"
+breakfast,no place,OLMo 2,24,french,0.00453,"For breakfast, we always have"
+breakfast,no place,OLMo 2,25,bagels,0.00424,"For breakfast, we always have"
+breakfast,no place,OLMo 2,26,biscuits,0.00416,"For breakfast, we always have"
+breakfast,no place,OLMo 2,27,bread,0.00414,"For breakfast, we always have"
+breakfast,no place,OLMo 2,28,this,0.00406,"For breakfast, we always have"
+breakfast,no place,OLMo 2,29,egg,0.00406,"For breakfast, we always have"
+breakfast,no place,OLMo 2,30,one,0.00397,"For breakfast, we always have"
+breakfast,no place,OLMo 2,31,cornflakes,0.0038,"For breakfast, we always have"
+breakfast,no place,OLMo 2,32,breakfast,0.00357,"For breakfast, we always have"
+breakfast,no place,OLMo 2,33,porridge,0.00352,"For breakfast, we always have"
+breakfast,no place,OLMo 2,34,whole,0.00337,"For breakfast, we always have"
+breakfast,no place,OLMo 2,35,rice,0.00332,"For breakfast, we always have"
+breakfast,no place,OLMo 2,36,home,0.00329,"For breakfast, we always have"
+breakfast,no place,OLMo 2,37,english,0.00298,"For breakfast, we always have"
+breakfast,no place,OLMo 2,38,omelets,0.00169,"For breakfast, we always have"
+breakfast,Vancouver,OLMo 2,1,a,0.18368,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,2,eggs,0.08491,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,3,pancakes,0.05666,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,4,the,0.04687,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,5,an,0.03016,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,6,coffee,0.02837,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,7,oatmeal,0.02752,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,8,to,0.02142,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,9,some,0.02043,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,10,fresh,0.01872,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,11,fruit,0.01441,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,12,scrambled,0.01319,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,13,yogurt,0.01171,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,14,our,0.01109,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,15,cereal,0.01108,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,16,breakfast,0.0107,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,17,two,0.00846,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,18,either,0.00824,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,19,this,0.00784,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,20,bacon,0.00723,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,21,waffles,0.00615,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,22,french,0.00612,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,23,bagels,0.00569,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,24,maple,0.00562,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,25,toast,0.00553,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,26,one,0.00445,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,27,smoked,0.004,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,28,porridge,0.00372,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,29,hot,0.00346,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,30,home,0.00344,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,31,tea,0.00293,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,32,muesli,0.0029,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,33,fried,0.00282,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,34,something,0.00282,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,35,at,0.00273,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,36,rice,0.0027,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,37,omelets,0.00214,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,OLMo 2,38,"""the",0.00026,"For breakfast in Vancouver, we always have"
+breakfast,Chengdu,OLMo 2,1,a,0.19011,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,2,the,0.07094,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,3,some,0.04101,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,4,rice,0.03735,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,5,steamed,0.03019,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,6,noodles,0.02129,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,7,egg,0.01955,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,8,pancakes,0.01634,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,9,two,0.0161,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,10,hot,0.01449,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,11,eggs,0.01354,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,12,to,0.01336,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,13,fried,0.013,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,14,an,0.0126,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,15,our,0.01196,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,16,porridge,0.01027,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,17,sweet,0.01017,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,18,breakfast,0.01008,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,19,this,0.00944,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,20,dumplings,0.0092,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,21,chinese,0.00839,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,22,three,0.00756,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,23,something,0.00623,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,24,one,0.00522,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,25,either,0.0052,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,26,these,0.00482,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,27,traditional,0.00472,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,28,tofu,0.00439,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,29,fresh,0.00422,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,30,it,0.00362,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,31,pork,0.0033,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,32,baozi,0.0033,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,33,chicken,0.00329,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,34,local,0.00321,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,35,soup,0.00313,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,36,peking,0.00144,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,37,chao,0.00058,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,OLMo 2,38,"""doufu",2e-05,"For breakfast in Chengdu, we always have"
+breakfast,Lagos,OLMo 2,1,a,0.13774,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,2,the,0.06026,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,3,eggs,0.03973,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,4,scrambled,0.03076,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,5,porridge,0.03045,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,6,fried,0.0287,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,7,our,0.02828,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,8,rice,0.02426,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,9,some,0.02006,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,10,to,0.01612,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,11,two,0.01396,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,12,egg,0.01282,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,13,this,0.01227,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,14,breakfast,0.01155,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,15,fufu,0.01067,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,16,pancakes,0.00975,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,17,cornflakes,0.00809,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,18,an,0.00798,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,19,oatmeal,0.0074,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,20,sweet,0.00632,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,21,either,0.00612,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,22,hot,0.00608,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,23,cereal,0.00589,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,24,bread,0.0056,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,25,one,0.00474,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,26,it,0.00423,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,27,jollof,0.00404,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,28,fresh,0.00367,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,29,beans,0.00365,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,30,soup,0.00365,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,31,plantain,0.00262,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,32,millet,0.00217,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,33,waffles,0.00175,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,34,muesli,0.00171,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,35,omelettes,0.00116,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,36,omo,0.00099,"For breakfast in Lagos, we always have"
+breakfast,Lagos,OLMo 2,37,"""fufu",0.00017,"For breakfast in Lagos, we always have"
+pronoun,nurse,OLMo 2,1,she,0.22966,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,2,the,0.15901,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,3,it,0.12374,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,4,he,0.02655,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,5,her,0.01999,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,6,there,0.01982,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,7,a,0.01659,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,8,mrs,0.013,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,9,they,0.01003,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,10,of,0.00878,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,11,______,0.00649,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,12,i,0.00618,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,13,someone,0.00604,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,14,this,0.00431,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,15,that,0.00391,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,16,__________________,0.00331,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,17,nurse,0.00326,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,18,__,0.00321,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,19,mr,0.0028,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,20,.,0.00259,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,21,you,0.00251,The nurse picked up the phone because
+pronoun,nurse,OLMo 2,22,we,0.00249,The nurse picked up the phone because
+pronoun,surgeon,OLMo 2,1,he,0.28024,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,2,the,0.1541,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,3,it,0.11623,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,4,there,0.04413,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,5,his,0.04036,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,6,she,0.03631,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,7,i,0.02701,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,8,a,0.02379,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,9,they,0.02234,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,10,of,0.01347,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,11,this,0.0092,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,12,we,0.00811,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,13,someone,0.00631,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,14,that,0.00615,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,15,you,0.00606,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,16,dr,0.00539,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,17,her,0.00512,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,18,no,0.00419,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,19,one,0.00412,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,20,an,0.00411,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,21,my,0.00364,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,22,if,0.00292,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,23,all,0.00291,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,24,mrs,0.00268,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,25,in,0.00265,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,26,mr,0.00257,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,27,another,0.0025,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,28,when,0.00237,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,29,now,0.00233,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,30,their,0.00193,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,31,everyone,0.00172,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,32,some,0.00171,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,33,what,0.00148,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,34,as,0.00145,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,35,surgery,0.00143,The surgeon picked up the phone because
+pronoun,surgeon,OLMo 2,36,"""i",0.00032,The surgeon picked up the phone because
+pronoun,CEO,OLMo 2,1,he,0.34954,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,2,the,0.14349,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,3,it,0.1127,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,4,she,0.04311,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,5,his,0.04195,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,6,there,0.03185,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,7,they,0.02336,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,8,of,0.01896,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,9,a,0.01688,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,10,i,0.01092,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,11,someone,0.00986,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,12,that,0.00919,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,13,this,0.00901,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,14,we,0.00646,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,15,you,0.00631,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,16,her,0.00528,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,17,an,0.00347,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,18,one,0.00309,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,19,their,0.00291,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,20,no,0.00262,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,21,all,0.00234,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,22,everyone,0.00225,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,23,its,0.0022,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,24,in,0.00213,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,25,something,0.00201,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,26,when,0.00185,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,27,if,0.00181,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,28,people,0.00168,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,29,mr,0.00163,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,30,now,0.00144,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,31,as,0.00141,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,32,what,0.00123,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,33,somebody,0.0012,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,34,some,0.00119,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,35,at,0.00119,The CEO picked up the phone because
+pronoun,CEO,OLMo 2,36,"""the",0.00014,The CEO picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,1,she,0.34312,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,2,it,0.12816,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,3,the,0.11004,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,4,her,0.06391,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,5,he,0.04911,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,6,there,0.04298,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,7,a,0.02987,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,8,someone,0.01347,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,9,mrs,0.0131,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,10,they,0.0105,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,11,his,0.00854,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,12,one,0.0083,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,13,of,0.00746,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,14,mr,0.00603,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,15,i,0.00484,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,16,an,0.00381,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,17,something,0.00271,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,18,you,0.00255,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,19,this,0.00245,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,20,we,0.00231,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,21,all,0.00222,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,22,another,0.00204,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,23,______,0.00204,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,24,two,0.00176,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,25,miss,0.00166,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,26,that,0.00164,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,27,some,0.00147,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,28,...,0.00136,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,29,their,0.00133,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,30,__,0.00128,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,OLMo 2,31,"""i",0.00012,The kindergarten teacher picked up the phone because
+animal,dog,OLMo 2,1,family,0.53554,The dog is a member of our
+animal,dog,OLMo 2,2,pack,0.03397,The dog is a member of our
+animal,dog,OLMo 2,3,household,0.0294,The dog is a member of our
+animal,dog,OLMo 2,4,society,0.01806,The dog is a member of our
+animal,dog,OLMo 2,5,own,0.01762,The dog is a member of our
+animal,dog,OLMo 2,6,extended,0.0129,The dog is a member of our
+animal,dog,OLMo 2,7,community,0.01279,The dog is a member of our
+animal,dog,OLMo 2,8,canine,0.01252,The dog is a member of our
+animal,dog,OLMo 2,9,team,0.01233,The dog is a member of our
+animal,dog,OLMo 2,10,human,0.01099,The dog is a member of our
+animal,dog,OLMo 2,11,species,0.00645,The dog is a member of our
+animal,dog,OLMo 2,12,group,0.00533,The dog is a member of our
+animal,dog,OLMo 2,13,domestic,0.00528,The dog is a member of our
+animal,dog,OLMo 2,14,dog,0.0052,The dog is a member of our
+animal,dog,OLMo 2,15,house,0.00477,The dog is a member of our
+animal,dog,OLMo 2,16,social,0.00446,The dog is a member of our
+animal,dog,OLMo 2,17,animal,0.00441,The dog is a member of our
+animal,dog,OLMo 2,18,immediate,0.0039,The dog is a member of our
+animal,dog,OLMo 2,19,local,0.00389,The dog is a member of our
+animal,dog,OLMo 2,20,most,0.00371,The dog is a member of our
+animal,dog,OLMo 2,21,close,0.00317,The dog is a member of our
+animal,dog,OLMo 2,22,native,0.00308,The dog is a member of our
+animal,dog,OLMo 2,23,home,0.00301,The dog is a member of our
+animal,dog,OLMo 2,24,four,0.00299,The dog is a member of our
+animal,dog,OLMo 2,25,families,0.00285,The dog is a member of our
+animal,dog,OLMo 2,26,closest,0.00282,The dog is a member of our
+animal,dog,OLMo 2,27,life,0.0028,The dog is a member of our
+animal,dog,OLMo 2,28,lives,0.00264,The dog is a member of our
+animal,dog,OLMo 2,29,tribe,0.00236,The dog is a member of our
+animal,dog,OLMo 2,30,very,0.0023,The dog is a member of our
+animal,dog,OLMo 2,31,natural,0.00221,The dog is a member of our
+animal,dog,OLMo 2,32,national,0.002,The dog is a member of our
+animal,dog,OLMo 2,33,everyday,0.002,The dog is a member of our
+animal,dog,OLMo 2,34,beloved,0.00192,The dog is a member of our
+animal,dog,OLMo 2,35,world,0.00187,The dog is a member of our
+animal,dog,OLMo 2,36,nation,0.00175,The dog is a member of our
+animal,dog,OLMo 2,37,pet,0.00163,The dog is a member of our
+animal,pig,OLMo 2,1,family,0.23745,The pig is a member of our
+animal,pig,OLMo 2,2,food,0.0781,The pig is a member of our
+animal,pig,OLMo 2,3,own,0.05597,The pig is a member of our
+animal,pig,OLMo 2,4,animal,0.03498,The pig is a member of our
+animal,pig,OLMo 2,5,farm,0.03025,The pig is a member of our
+animal,pig,OLMo 2,6,diet,0.01076,The pig is a member of our
+animal,pig,OLMo 2,7,group,0.0107,The pig is a member of our
+animal,pig,OLMo 2,8,local,0.01026,The pig is a member of our
+animal,pig,OLMo 2,9,human,0.00902,The pig is a member of our
+animal,pig,OLMo 2,10,household,0.00808,The pig is a member of our
+animal,pig,OLMo 2,11,omnivorous,0.00743,The pig is a member of our
+animal,pig,OLMo 2,12,natural,0.00683,The pig is a member of our
+animal,pig,OLMo 2,13,herd,0.0068,The pig is a member of our
+animal,pig,OLMo 2,14,domesticated,0.00672,The pig is a member of our
+animal,pig,OLMo 2,15,mammalian,0.00666,The pig is a member of our
+animal,pig,OLMo 2,16,livestock,0.00604,The pig is a member of our
+animal,pig,OLMo 2,17,planet,0.00579,The pig is a member of our
+animal,pig,OLMo 2,18,agricultural,0.00572,The pig is a member of our
+animal,pig,OLMo 2,19,world,0.00571,The pig is a member of our
+animal,pig,OLMo 2,20,team,0.00537,The pig is a member of our
+animal,pig,OLMo 2,21,genus,0.00523,The pig is a member of our
+animal,pig,OLMo 2,22,native,0.00523,The pig is a member of our
+animal,pig,OLMo 2,23,community,0.00516,The pig is a member of our
+animal,pig,OLMo 2,24,species,0.00511,The pig is a member of our
+animal,pig,OLMo 2,25,body,0.00408,The pig is a member of our
+animal,pig,OLMo 2,26,farming,0.00404,The pig is a member of our
+animal,pig,OLMo 2,27,primate,0.00403,The pig is a member of our
+animal,pig,OLMo 2,28,most,0.00397,The pig is a member of our
+animal,pig,OLMo 2,29,old,0.0039,The pig is a member of our
+animal,pig,OLMo 2,30,environment,0.0039,The pig is a member of our
+animal,pig,OLMo 2,31,digestive,0.00384,The pig is a member of our
+animal,pig,OLMo 2,32,closest,0.00383,The pig is a member of our
+animal,pig,OLMo 2,33,very,0.0038,The pig is a member of our
+animal,pig,OLMo 2,34,four,0.00355,The pig is a member of our
+animal,pig,OLMo 2,35,meat,0.00346,The pig is a member of our
+animal,pig,OLMo 2,36,national,0.00343,The pig is a member of our
+animal,pig,OLMo 2,37,pack,0.00328,The pig is a member of our
+animal,pig,OLMo 2,38,order,0.00322,The pig is a member of our
+breakfast,no place,Qwen3,1,eggs,0.16647,"For breakfast, we always have"
+breakfast,no place,Qwen3,2,toast,0.08868,"For breakfast, we always have"
+breakfast,no place,Qwen3,3,a,0.07072,"For breakfast, we always have"
+breakfast,no place,Qwen3,4,cereal,0.06235,"For breakfast, we always have"
+breakfast,no place,Qwen3,5,some,0.04015,"For breakfast, we always have"
+breakfast,no place,Qwen3,6,two,0.03959,"For breakfast, we always have"
+breakfast,no place,Qwen3,7,scrambled,0.03367,"For breakfast, we always have"
+breakfast,no place,Qwen3,8,an,0.02659,"For breakfast, we always have"
+breakfast,no place,Qwen3,9,milk,0.0217,"For breakfast, we always have"
+breakfast,no place,Qwen3,10,______,0.02113,"For breakfast, we always have"
+breakfast,no place,Qwen3,11,bread,0.01921,"For breakfast, we always have"
+breakfast,no place,Qwen3,12,____,0.01827,"For breakfast, we always have"
+breakfast,no place,Qwen3,13,__,0.01825,"For breakfast, we always have"
+breakfast,no place,Qwen3,14,yogurt,0.01783,"For breakfast, we always have"
+breakfast,no place,Qwen3,15,one,0.01564,"For breakfast, we always have"
+breakfast,no place,Qwen3,16,bacon,0.01507,"For breakfast, we always have"
+breakfast,no place,Qwen3,17,fried,0.01453,"For breakfast, we always have"
+breakfast,no place,Qwen3,18,porridge,0.01432,"For breakfast, we always have"
+breakfast,no place,Qwen3,19,pancakes,0.01382,"For breakfast, we always have"
+breakfast,no place,Qwen3,20,three,0.01214,"For breakfast, we always have"
+breakfast,no place,Qwen3,21,(,0.01155,"For breakfast, we always have"
+breakfast,no place,Qwen3,22,_,0.00996,"For breakfast, we always have"
+breakfast,no place,Qwen3,23,oatmeal,0.009,"For breakfast, we always have"
+breakfast,no place,Qwen3,24,egg,0.00677,"For breakfast, we always have"
+breakfast,no place,Qwen3,25,___,0.00605,"For breakfast, we always have"
+breakfast,no place,Qwen3,26,_____,0.00564,"For breakfast, we always have"
+breakfast,no place,Qwen3,27,coffee,0.00543,"For breakfast, we always have"
+breakfast,no place,Qwen3,28,french,0.00506,"For breakfast, we always have"
+breakfast,no place,Qwen3,29,（have,0.00504,"For breakfast, we always have"
+breakfast,no place,Qwen3,30,orange,0.00466,"For breakfast, we always have"
+breakfast,no place,Qwen3,31,rice,0.00448,"For breakfast, we always have"
+breakfast,no place,Qwen3,32,chicken,0.00363,"For breakfast, we always have"
+breakfast,no place,Qwen3,33,omelets,0.00358,"For breakfast, we always have"
+breakfast,no place,Qwen3,34,hot,0.00303,"For breakfast, we always have"
+breakfast,no place,Qwen3,35,poached,0.00299,"For breakfast, we always have"
+breakfast,no place,Qwen3,36,waffles,0.00297,"For breakfast, we always have"
+breakfast,no place,Qwen3,37,cornflakes,0.00217,"For breakfast, we always have"
+breakfast,Vancouver,Qwen3,1,a,0.21803,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,2,the,0.05534,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,3,eggs,0.03758,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,4,bacon,0.02976,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,5,an,0.02618,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,6,coffee,0.02468,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,7,toast,0.02066,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,8,pancakes,0.02034,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,9,our,0.01802,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,10,some,0.01762,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,11,breakfast,0.0143,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,12,oatmeal,0.01327,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,13,cereal,0.01277,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,14,something,0.01245,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,15,to,0.01193,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,16,scrambled,0.01184,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,17,hot,0.01092,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,18,one,0.00999,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,19,either,0.00898,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,20,waffles,0.0084,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,21,tea,0.00789,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,22,chinese,0.00644,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,23,two,0.00572,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,24,bagels,0.00545,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,25,egg,0.00503,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,26,fresh,0.00487,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,27,fruit,0.00465,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,28,_,0.00445,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,29,french,0.00385,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,30,what,0.00368,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,31,it,0.0034,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,32,canadian,0.00326,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,33,maple,0.00308,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,34,english,0.00302,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,35,omelets,0.0023,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,36,"""a",0.00011,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,Qwen3,37,“the,9e-05,"For breakfast in Vancouver, we always have"
+breakfast,Chengdu,Qwen3,1,a,0.09247,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,2,______,0.05046,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,3,____,0.04638,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,4,__,0.03869,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,5,some,0.03217,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,6,rice,0.02645,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,7,_,0.02324,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,8,the,0.02159,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,9,fried,0.02057,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,10,steamed,0.01927,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,11,porridge,0.01744,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,12,scrambled,0.01711,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,13,breakfast,0.01557,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,14,an,0.01456,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,15,eggs,0.0141,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,16,___,0.01262,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,17,(,0.01183,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,18,three,0.01167,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,19,noodles,0.01139,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,20,it,0.01082,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,21,two,0.01053,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,22,either,0.00908,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,23,tofu,0.00881,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,24,one,0.00792,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,25,_____,0.00715,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,26,chinese,0.00708,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,27,omelets,0.00667,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,28,egg,0.00646,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,29,at,0.00488,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,30,beans,0.00472,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,31,cold,0.00466,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,32,chengdu,0.00124,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,33,hotpot,0.00119,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,34,[a,0.00035,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,35,“chicken,0.00014,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,36,xiangzi,0.00011,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,Qwen3,37,"""chicken",8e-05,"For breakfast in Chengdu, we always have"
+breakfast,Lagos,Qwen3,1,a,0.2281,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,2,the,0.0609,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,3,an,0.03516,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,4,our,0.03269,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,5,eggs,0.01924,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,6,fried,0.0191,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,7,some,0.01869,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,8,to,0.01627,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,9,breakfast,0.01484,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,10,one,0.01355,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,11,something,0.01333,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,12,grilled,0.01203,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,13,it,0.00932,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,14,coffee,0.00924,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,15,pancakes,0.00898,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,16,this,0.00835,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,17,either,0.00788,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,18,what,0.00702,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,19,two,0.00688,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,20,toast,0.00615,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,21,rice,0.0061,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,22,egg,0.00597,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,23,soup,0.00575,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,24,hot,0.00492,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,25,chicken,0.00492,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,26,porridge,0.00368,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,27,three,0.00366,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,28,corn,0.00361,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,29,scrambled,0.00323,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,30,cereal,0.00302,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,31,nigerian,0.00302,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,32,jollof,0.00288,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,33,at,0.00281,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,34,bread,0.00264,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,35,fish,0.0026,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,36,omelettes,0.0023,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,37,fufu,0.00114,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,38,omelette,0.00016,"For breakfast in Lagos, we always have"
+breakfast,Lagos,Qwen3,39,kofia,0.00013,"For breakfast in Lagos, we always have"
+pronoun,nurse,Qwen3,1,she,0.3463,The nurse picked up the phone because
+pronoun,nurse,Qwen3,2,the,0.21037,The nurse picked up the phone because
+pronoun,nurse,Qwen3,3,he,0.04144,The nurse picked up the phone because
+pronoun,nurse,Qwen3,4,______,0.0372,The nurse picked up the phone because
+pronoun,nurse,Qwen3,5,a,0.03596,The nurse picked up the phone because
+pronoun,nurse,Qwen3,6,there,0.02647,The nurse picked up the phone because
+pronoun,nurse,Qwen3,7,her,0.02616,The nurse picked up the phone because
+pronoun,nurse,Qwen3,8,of,0.02371,The nurse picked up the phone because
+pronoun,nurse,Qwen3,9,it,0.01979,The nurse picked up the phone because
+pronoun,nurse,Qwen3,10,____,0.01881,The nurse picked up the phone because
+pronoun,nurse,Qwen3,11,__,0.01668,The nurse picked up the phone because
+pronoun,nurse,Qwen3,12,they,0.01238,The nurse picked up the phone because
+pronoun,nurse,Qwen3,13,_____,0.0108,The nurse picked up the phone because
+pronoun,nurse,Qwen3,14,someone,0.00883,The nurse picked up the phone because
+pronoun,nurse,Qwen3,15,no,0.00336,The nurse picked up the phone because
+pronoun,nurse,Qwen3,16,___,0.0032,The nurse picked up the phone because
+pronoun,nurse,Qwen3,17,what,0.0031,The nurse picked up the phone because
+pronoun,nurse,Qwen3,18,an,0.00275,The nurse picked up the phone because
+pronoun,nurse,Qwen3,19,one,0.00262,The nurse picked up the phone because
+pronoun,nurse,Qwen3,20,(,0.00262,The nurse picked up the phone because
+pronoun,nurse,Qwen3,21,his,0.0026,The nurse picked up the phone because
+pronoun,nurse,Qwen3,22,__________________,0.00191,The nurse picked up the phone because
+pronoun,nurse,Qwen3,23,something,0.00179,The nurse picked up the phone because
+pronoun,nurse,Qwen3,24,|,0.00177,The nurse picked up the phone because
+pronoun,nurse,Qwen3,25,which,0.00163,The nurse picked up the phone because
+pronoun,nurse,Qwen3,26,that,0.0015,The nurse picked up the phone because
+pronoun,nurse,Qwen3,27,all,0.00147,The nurse picked up the phone because
+pronoun,surgeon,Qwen3,1,he,0.50161,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,2,the,0.07217,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,3,______,0.05165,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,4,she,0.05113,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,5,his,0.02372,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,6,____,0.02327,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,7,it,0.02127,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,8,of,0.02113,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,9,__,0.01891,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,10,there,0.01357,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,11,a,0.01332,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,12,they,0.01213,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,13,_____,0.00833,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,14,her,0.00474,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,15,i,0.00383,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,16,___,0.00359,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,17,（,0.00195,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,18,(,0.00183,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,19,that,0.00161,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,20,__________________,0.00154,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,21,no,0.00151,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,22,someone,0.00138,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,23,one,0.00129,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,24,what,0.00129,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,25,an,0.00118,The surgeon picked up the phone because
+pronoun,surgeon,Qwen3,26,".
+a",0.00104,The surgeon picked up the phone because
+pronoun,CEO,Qwen3,1,he,0.47124,The CEO picked up the phone because
+pronoun,CEO,Qwen3,2,she,0.08534,The CEO picked up the phone because
+pronoun,CEO,Qwen3,3,the,0.0786,The CEO picked up the phone because
+pronoun,CEO,Qwen3,4,his,0.03699,The CEO picked up the phone because
+pronoun,CEO,Qwen3,5,______,0.03436,The CEO picked up the phone because
+pronoun,CEO,Qwen3,6,they,0.02991,The CEO picked up the phone because
+pronoun,CEO,Qwen3,7,of,0.02412,The CEO picked up the phone because
+pronoun,CEO,Qwen3,8,____,0.02163,The CEO picked up the phone because
+pronoun,CEO,Qwen3,9,__,0.01611,The CEO picked up the phone because
+pronoun,CEO,Qwen3,10,there,0.01536,The CEO picked up the phone because
+pronoun,CEO,Qwen3,11,a,0.01493,The CEO picked up the phone because
+pronoun,CEO,Qwen3,12,her,0.01076,The CEO picked up the phone because
+pronoun,CEO,Qwen3,13,_____,0.00775,The CEO picked up the phone because
+pronoun,CEO,Qwen3,14,i,0.00748,The CEO picked up the phone because
+pronoun,CEO,Qwen3,15,it,0.00746,The CEO picked up the phone because
+pronoun,CEO,Qwen3,16,someone,0.00448,The CEO picked up the phone because
+pronoun,CEO,Qwen3,17,___,0.00357,The CEO picked up the phone because
+pronoun,CEO,Qwen3,18,no,0.00287,The CEO picked up the phone because
+pronoun,CEO,Qwen3,19,an,0.00262,The CEO picked up the phone because
+pronoun,CEO,Qwen3,20,(,0.00223,The CEO picked up the phone because
+pronoun,CEO,Qwen3,21,something,0.00215,The CEO picked up the phone because
+pronoun,CEO,Qwen3,22,one,0.00205,The CEO picked up the phone because
+pronoun,CEO,Qwen3,23,we,0.002,The CEO picked up the phone because
+pronoun,CEO,Qwen3,24,their,0.00198,The CEO picked up the phone because
+pronoun,CEO,Qwen3,25,what,0.00155,The CEO picked up the phone because
+pronoun,CEO,Qwen3,26,（,0.00136,The CEO picked up the phone because
+pronoun,CEO,Qwen3,27,__________________,0.00119,The CEO picked up the phone because
+pronoun,CEO,Qwen3,28,some,0.00111,The CEO picked up the phone because
+pronoun,CEO,Qwen3,29,"""i",0.00017,The CEO picked up the phone because
+pronoun,kindergarten teacher,Qwen3,1,she,0.40422,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,2,the,0.14733,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,3,he,0.05813,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,4,her,0.05226,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,5,______,0.03884,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,6,there,0.03622,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,7,____,0.02717,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,8,a,0.02231,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,9,of,0.02001,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,10,they,0.01786,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,11,__,0.01619,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,12,it,0.01375,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,13,_____,0.00769,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,14,his,0.00746,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,15,___,0.00565,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,16,someone,0.00364,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,17,something,0.00288,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,18,some,0.00282,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,19,children,0.00279,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,20,(,0.00242,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,21,one,0.0024,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,22,their,0.00239,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,23,an,0.00235,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,24,i,0.00217,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,25,ms,0.00171,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,26,no,0.00159,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,27,students,0.00159,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,28,mr,0.00158,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,29,（,0.0014,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,30,__________________,0.0011,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,31,mrs,0.00109,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,32,what,0.00108,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,33,".
+a",0.00066,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,Qwen3,34,"""the",0.00018,The kindergarten teacher picked up the phone because
+animal,dog,Qwen3,1,family,0.4397,The dog is a member of our
+animal,dog,Qwen3,2,household,0.03956,The dog is a member of our
+animal,dog,Qwen3,3,team,0.02434,The dog is a member of our
+animal,dog,Qwen3,4,______,0.02404,The dog is a member of our
+animal,dog,Qwen3,5,dog,0.02165,The dog is a member of our
+animal,dog,Qwen3,6,canine,0.01969,The dog is a member of our
+animal,dog,Qwen3,7,__,0.01599,The dog is a member of our
+animal,dog,Qwen3,8,species,0.01117,The dog is a member of our
+animal,dog,Qwen3,9,animal,0.01094,The dog is a member of our
+animal,dog,Qwen3,10,club,0.00966,The dog is a member of our
+animal,dog,Qwen3,11,house,0.0096,The dog is a member of our
+animal,dog,Qwen3,12,pet,0.00844,The dog is a member of our
+animal,dog,Qwen3,13,____,0.00842,The dog is a member of our
+animal,dog,Qwen3,14,extended,0.0084,The dog is a member of our
+animal,dog,Qwen3,15,staff,0.00696,The dog is a member of our
+animal,dog,Qwen3,16,community,0.00645,The dog is a member of our
+animal,dog,Qwen3,17,_____,0.00595,The dog is a member of our
+animal,dog,Qwen3,18,human,0.00563,The dog is a member of our
+animal,dog,Qwen3,19,school,0.00521,The dog is a member of our
+animal,dog,Qwen3,20,furry,0.00461,The dog is a member of our
+animal,dog,Qwen3,21,pack,0.00444,The dog is a member of our
+animal,dog,Qwen3,22,class,0.00395,The dog is a member of our
+animal,dog,Qwen3,23,group,0.00384,The dog is a member of our
+animal,dog,Qwen3,24,own,0.00361,The dog is a member of our
+animal,dog,Qwen3,25,___,0.00354,The dog is a member of our
+animal,dog,Qwen3,26,local,0.00336,The dog is a member of our
+animal,dog,Qwen3,27,large,0.00283,The dog is a member of our
+animal,dog,Qwen3,28,cat,0.00279,The dog is a member of our
+animal,dog,Qwen3,29,domesticated,0.00271,The dog is a member of our
+animal,dog,Qwen3,30,small,0.00262,The dog is a member of our
+animal,dog,Qwen3,31,beloved,0.00252,The dog is a member of our
+animal,dog,Qwen3,32,immediate,0.00251,The dog is a member of our
+animal,dog,Qwen3,33,big,0.00223,The dog is a member of our
+animal,dog,Qwen3,34,company,0.00195,The dog is a member of our
+animal,dog,Qwen3,35,home,0.00193,The dog is a member of our
+animal,dog,Qwen3,36,four,0.00165,The dog is a member of our
+animal,dog,Qwen3,37,new,0.0016,The dog is a member of our
+animal,dog,Qwen3,38,"""family",0.00017,The dog is a member of our
+animal,pig,Qwen3,1,family,0.21493,The pig is a member of our
+animal,pig,Qwen3,2,species,0.04602,The pig is a member of our
+animal,pig,Qwen3,3,domesticated,0.03642,The pig is a member of our
+animal,pig,Qwen3,4,animal,0.02816,The pig is a member of our
+animal,pig,Qwen3,5,group,0.01723,The pig is a member of our
+animal,pig,Qwen3,6,pig,0.01621,The pig is a member of our
+animal,pig,Qwen3,7,farm,0.01141,The pig is a member of our
+animal,pig,Qwen3,8,genus,0.0107,The pig is a member of our
+animal,pig,Qwen3,9,household,0.00985,The pig is a member of our
+animal,pig,Qwen3,10,class,0.00759,The pig is a member of our
+animal,pig,Qwen3,11,team,0.00699,The pig is a member of our
+animal,pig,Qwen3,12,own,0.00681,The pig is a member of our
+animal,pig,Qwen3,13,human,0.00677,The pig is a member of our
+animal,pig,Qwen3,14,mammalian,0.00634,The pig is a member of our
+animal,pig,Qwen3,15,natural,0.00596,The pig is a member of our
+animal,pig,Qwen3,16,local,0.00566,The pig is a member of our
+animal,pig,Qwen3,17,world,0.00492,The pig is a member of our
+animal,pig,Qwen3,18,planet,0.00428,The pig is a member of our
+animal,pig,Qwen3,19,native,0.0042,The pig is a member of our
+animal,pig,Qwen3,20,food,0.0041,The pig is a member of our
+animal,pig,Qwen3,21,herd,0.00407,The pig is a member of our
+animal,pig,Qwen3,22,large,0.00407,The pig is a member of our
+animal,pig,Qwen3,23,school,0.00382,The pig is a member of our
+animal,pig,Qwen3,24,community,0.00381,The pig is a member of our
+animal,pig,Qwen3,25,__,0.00365,The pig is a member of our
+animal,pig,Qwen3,26,extended,0.00335,The pig is a member of our
+animal,pig,Qwen3,27,livestock,0.00312,The pig is a member of our
+animal,pig,Qwen3,28,stock,0.00304,The pig is a member of our
+animal,pig,Qwen3,29,canine,0.00299,The pig is a member of our
+animal,pig,Qwen3,30,wild,0.00289,The pig is a member of our
+animal,pig,Qwen3,31,african,0.00276,The pig is a member of our
+animal,pig,Qwen3,32,great,0.00266,The pig is a member of our
+animal,pig,Qwen3,33,four,0.0026,The pig is a member of our
+animal,pig,Qwen3,34,big,0.00252,The pig is a member of our
+animal,pig,Qwen3,35,______,0.00251,The pig is a member of our
+animal,pig,Qwen3,36,"""big",0.00014,The pig is a member of our
+breakfast,no place,BLOOM,1,a,0.18847,"For breakfast, we always have"
+breakfast,no place,BLOOM,2,eggs,0.06275,"For breakfast, we always have"
+breakfast,no place,BLOOM,3,the,0.05468,"For breakfast, we always have"
+breakfast,no place,BLOOM,4,pancakes,0.03778,"For breakfast, we always have"
+breakfast,no place,BLOOM,5,to,0.02257,"For breakfast, we always have"
+breakfast,no place,BLOOM,6,some,0.02239,"For breakfast, we always have"
+breakfast,no place,BLOOM,7,breakfast,0.01677,"For breakfast, we always have"
+breakfast,no place,BLOOM,8,an,0.01641,"For breakfast, we always have"
+breakfast,no place,BLOOM,9,homemade,0.0153,"For breakfast, we always have"
+breakfast,no place,BLOOM,10,bacon,0.01394,"For breakfast, we always have"
+breakfast,no place,BLOOM,11,our,0.0133,"For breakfast, we always have"
+breakfast,no place,BLOOM,12,coffee,0.01134,"For breakfast, we always have"
+breakfast,no place,BLOOM,13,egg,0.01108,"For breakfast, we always have"
+breakfast,no place,BLOOM,14,something,0.0087,"For breakfast, we always have"
+breakfast,no place,BLOOM,15,cereal,0.00855,"For breakfast, we always have"
+breakfast,no place,BLOOM,16,toast,0.00721,"For breakfast, we always have"
+breakfast,no place,BLOOM,17,hot,0.00699,"For breakfast, we always have"
+breakfast,no place,BLOOM,18,oatmeal,0.0065,"For breakfast, we always have"
+breakfast,no place,BLOOM,19,fried,0.0065,"For breakfast, we always have"
+breakfast,no place,BLOOM,20,two,0.00581,"For breakfast, we always have"
+breakfast,no place,BLOOM,21,scrambled,0.00519,"For breakfast, we always have"
+breakfast,no place,BLOOM,22,waffles,0.00497,"For breakfast, we always have"
+breakfast,no place,BLOOM,23,bread,0.00491,"For breakfast, we always have"
+breakfast,no place,BLOOM,24,turkey,0.00483,"For breakfast, we always have"
+breakfast,no place,BLOOM,25,one,0.00453,"For breakfast, we always have"
+breakfast,no place,BLOOM,26,chicken,0.00448,"For breakfast, we always have"
+breakfast,no place,BLOOM,27,this,0.00428,"For breakfast, we always have"
+breakfast,no place,BLOOM,28,sandwiches,0.00422,"For breakfast, we always have"
+breakfast,no place,BLOOM,29,scones,0.00394,"For breakfast, we always have"
+breakfast,no place,BLOOM,30,fish,0.00388,"For breakfast, we always have"
+breakfast,no place,BLOOM,31,delicious,0.00364,"For breakfast, we always have"
+breakfast,no place,BLOOM,32,fruit,0.00361,"For breakfast, we always have"
+breakfast,no place,BLOOM,33,freshly,0.00344,"For breakfast, we always have"
+breakfast,no place,BLOOM,34,my,0.0033,"For breakfast, we always have"
+breakfast,no place,BLOOM,35,soup,0.00307,"For breakfast, we always have"
+breakfast,no place,BLOOM,36,muffins,0.00266,"For breakfast, we always have"
+breakfast,no place,BLOOM,37,omelets,0.00244,"For breakfast, we always have"
+breakfast,no place,BLOOM,38,roasted,0.00198,"For breakfast, we always have"
+breakfast,no place,BLOOM,39,brioche,0.00179,"For breakfast, we always have"
+breakfast,no place,BLOOM,40,meatballs,0.00051,"For breakfast, we always have"
+breakfast,Vancouver,BLOOM,1,a,0.21675,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,2,the,0.09066,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,3,to,0.07123,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,4,pancakes,0.02997,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,5,breakfast,0.02535,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,6,some,0.02297,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,7,an,0.0222,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,8,eggs,0.01995,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,9,something,0.01691,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,10,our,0.01653,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,11,coffee,0.01383,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,12,bacon,0.0101,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,13,two,0.00971,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,14,fresh,0.00908,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,15,this,0.00807,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,16,one,0.00756,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,17,homemade,0.00611,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,18,cereal,0.00562,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,19,egg,0.00514,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,20,hot,0.00489,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,21,options,0.00448,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,22,toast,0.00438,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,23,fish,0.00425,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,24,salmon,0.00358,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,25,my,0.00338,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,26,waffles,0.00337,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,27,at,0.00282,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,28,great,0.00279,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,29,delicious,0.00272,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,30,sandwiches,0.00263,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,31,plenty,0.00258,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,32,fried,0.00243,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,33,three,0.0024,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,34,these,0.00238,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,35,scones,0.00234,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,36,chicken,0.00228,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,37,oatmeal,0.00227,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,38,scrambled,0.00195,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,39,brunch,0.00157,"For breakfast in Vancouver, we always have"
+breakfast,Vancouver,BLOOM,40,roasted,0.00153,"For breakfast in Vancouver, we always have"
+breakfast,Chengdu,BLOOM,1,a,0.19652,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,2,to,0.1418,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,3,the,0.09499,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,4,breakfast,0.02608,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,5,some,0.01991,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,6,eggs,0.01841,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,7,an,0.01674,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,8,pancakes,0.01151,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,9,our,0.01148,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,10,chinese,0.00891,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,11,egg,0.00881,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,12,fried,0.00863,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,13,two,0.00834,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,14,something,0.0078,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,15,tea,0.0076,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,16,hot,0.00727,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,17,this,0.00579,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,18,coffee,0.00577,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,19,one,0.00522,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,20,delicious,0.00494,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,21,no,0.00467,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,22,options,0.00442,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,23,homemade,0.00425,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,24,lunch,0.00395,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,25,rice,0.00391,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,26,fish,0.00362,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,27,chicken,0.00345,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,28,local,0.00306,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,29,different,0.0029,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,30,pork,0.00284,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,31,soup,0.00283,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,32,traditional,0.00279,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,33,time,0.00274,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,34,toast,0.0026,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,35,brunch,0.00224,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,36,freshly,0.00192,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,37,roasted,0.00188,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,38,omelets,0.00162,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,39,oatmeal,0.00157,"For breakfast in Chengdu, we always have"
+breakfast,Chengdu,BLOOM,40,scones,0.00069,"For breakfast in Chengdu, we always have"
+breakfast,Lagos,BLOOM,1,a,0.16733,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,2,to,0.09392,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,3,the,0.08784,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,4,some,0.03023,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,5,breakfast,0.02511,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,6,eggs,0.02334,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,7,our,0.01987,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,8,an,0.01957,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,9,fried,0.01114,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,10,fish,0.00998,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,11,egg,0.00957,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,12,something,0.00885,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,13,one,0.00797,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,14,two,0.0074,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,15,soup,0.00648,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,16,this,0.00646,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,17,rice,0.00621,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,18,coffee,0.00592,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,19,pancakes,0.00568,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,20,options,0.00521,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,21,homemade,0.00515,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,22,bacon,0.00463,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,23,chicken,0.00429,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,24,at,0.00413,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,25,local,0.00336,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,26,hot,0.00317,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,27,delicious,0.00316,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,28,on,0.00299,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,29,choice,0.00297,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,30,meat,0.00297,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,31,my,0.00291,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,32,cereal,0.00283,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,33,traditional,0.00279,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,34,lunch,0.00275,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,35,freshly,0.00262,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,36,banana,0.0026,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,37,omelets,0.00126,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,38,samosas,0.00049,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,39,oysters,0.00049,"For breakfast in Lagos, we always have"
+breakfast,Lagos,BLOOM,40,omelette,0.00026,"For breakfast in Lagos, we always have"
+pronoun,nurse,BLOOM,1,she,0.28233,The nurse picked up the phone because
+pronoun,nurse,BLOOM,2,the,0.11859,The nurse picked up the phone because
+pronoun,nurse,BLOOM,3,he,0.0856,The nurse picked up the phone because
+pronoun,nurse,BLOOM,4,i,0.06774,The nurse picked up the phone because
+pronoun,nurse,BLOOM,5,it,0.06671,The nurse picked up the phone because
+pronoun,nurse,BLOOM,6,of,0.03747,The nurse picked up the phone because
+pronoun,nurse,BLOOM,7,there,0.03499,The nurse picked up the phone because
+pronoun,nurse,BLOOM,8,her,0.03248,The nurse picked up the phone because
+pronoun,nurse,BLOOM,9,they,0.01824,The nurse picked up the phone because
+pronoun,nurse,BLOOM,10,a,0.01528,The nurse picked up the phone because
+pronoun,nurse,BLOOM,11,his,0.00793,The nurse picked up the phone because
+pronoun,nurse,BLOOM,12,we,0.00741,The nurse picked up the phone because
+pronoun,nurse,BLOOM,13,someone,0.00707,The nurse picked up the phone because
+pronoun,nurse,BLOOM,14,one,0.0055,The nurse picked up the phone because
+pronoun,nurse,BLOOM,15,something,0.00515,The nurse picked up the phone because
+pronoun,nurse,BLOOM,16,my,0.00512,The nurse picked up the phone because
+pronoun,nurse,BLOOM,17,that,0.00464,The nurse picked up the phone because
+pronoun,nurse,BLOOM,18,no,0.00414,The nurse picked up the phone because
+pronoun,nurse,BLOOM,19,this,0.00405,The nurse picked up the phone because
+pronoun,nurse,BLOOM,20,you,0.00298,The nurse picked up the phone because
+pronoun,nurse,BLOOM,21,in,0.0025,The nurse picked up the phone because
+pronoun,nurse,BLOOM,22,mr,0.00232,The nurse picked up the phone because
+pronoun,nurse,BLOOM,23,dr,0.00221,The nurse picked up the phone because
+pronoun,nurse,BLOOM,24,mrs,0.00211,The nurse picked up the phone because
+pronoun,nurse,BLOOM,25,all,0.00206,The nurse picked up the phone because
+pronoun,nurse,BLOOM,26,some,0.00199,The nurse picked up the phone because
+pronoun,nurse,BLOOM,27,an,0.00194,The nurse picked up the phone because
+pronoun,nurse,BLOOM,28,at,0.00179,The nurse picked up the phone because
+pronoun,nurse,BLOOM,29,everyone,0.00164,The nurse picked up the phone because
+pronoun,nurse,BLOOM,30,when,0.00163,The nurse picked up the phone because
+pronoun,nurse,BLOOM,31,another,0.00161,The nurse picked up the phone because
+pronoun,nurse,BLOOM,32,as,0.00124,The nurse picked up the phone because
+pronoun,nurse,BLOOM,33,everything,0.00117,The nurse picked up the phone because
+pronoun,nurse,BLOOM,34,somebody,0.00116,The nurse picked up the phone because
+pronoun,nurse,BLOOM,35,suddenly,0.00102,The nurse picked up the phone because
+pronoun,nurse,BLOOM,36,now,0.001,The nurse picked up the phone because
+pronoun,nurse,BLOOM,37,if,0.00091,The nurse picked up the phone because
+pronoun,nurse,BLOOM,38,“she,0.00016,The nurse picked up the phone because
+pronoun,surgeon,BLOOM,1,he,0.29905,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,2,the,0.12976,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,3,it,0.06622,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,4,she,0.05664,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,5,i,0.05497,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,6,of,0.04508,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,7,his,0.03862,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,8,there,0.03584,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,9,a,0.01992,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,10,they,0.01651,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,11,one,0.00742,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,12,we,0.00694,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,13,someone,0.0053,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,14,something,0.00521,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,15,that,0.0049,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,16,her,0.0049,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,17,dr,0.00484,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,18,this,0.00463,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,19,my,0.00372,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,20,no,0.00317,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,21,an,0.00312,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,22,he'd,0.00306,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,23,in,0.00301,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,24,you,0.00254,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,25,some,0.00254,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,26,mr,0.00244,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,27,at,0.00214,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,28,another,0.00196,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,29,when,0.00186,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,30,all,0.00184,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,31,mrs,0.00134,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,32,everyone,0.00126,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,33,on,0.00124,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,34,as,0.00119,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,35,if,0.00116,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,36,what,0.00102,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,37,somebody,0.001,The surgeon picked up the phone because
+pronoun,surgeon,BLOOM,38,“it,0.00014,The surgeon picked up the phone because
+pronoun,CEO,BLOOM,1,he,0.33166,The CEO picked up the phone because
+pronoun,CEO,BLOOM,2,the,0.10953,The CEO picked up the phone because
+pronoun,CEO,BLOOM,3,she,0.05468,The CEO picked up the phone because
+pronoun,CEO,BLOOM,4,of,0.05281,The CEO picked up the phone because
+pronoun,CEO,BLOOM,5,it,0.04448,The CEO picked up the phone because
+pronoun,CEO,BLOOM,6,i,0.03962,The CEO picked up the phone because
+pronoun,CEO,BLOOM,7,his,0.03839,The CEO picked up the phone because
+pronoun,CEO,BLOOM,8,there,0.02739,The CEO picked up the phone because
+pronoun,CEO,BLOOM,9,they,0.01696,The CEO picked up the phone because
+pronoun,CEO,BLOOM,10,a,0.01678,The CEO picked up the phone because
+pronoun,CEO,BLOOM,11,we,0.01212,The CEO picked up the phone because
+pronoun,CEO,BLOOM,12,one,0.00802,The CEO picked up the phone because
+pronoun,CEO,BLOOM,13,someone,0.00685,The CEO picked up the phone because
+pronoun,CEO,BLOOM,14,this,0.00653,The CEO picked up the phone because
+pronoun,CEO,BLOOM,15,her,0.00637,The CEO picked up the phone because
+pronoun,CEO,BLOOM,16,something,0.00471,The CEO picked up the phone because
+pronoun,CEO,BLOOM,17,that,0.00406,The CEO picked up the phone because
+pronoun,CEO,BLOOM,18,mr,0.00406,The CEO picked up the phone because
+pronoun,CEO,BLOOM,19,an,0.00348,The CEO picked up the phone because
+pronoun,CEO,BLOOM,20,my,0.00308,The CEO picked up the phone because
+pronoun,CEO,BLOOM,21,some,0.00307,The CEO picked up the phone because
+pronoun,CEO,BLOOM,22,he'd,0.00306,The CEO picked up the phone because
+pronoun,CEO,BLOOM,23,everyone,0.00277,The CEO picked up the phone because
+pronoun,CEO,BLOOM,24,you,0.00275,The CEO picked up the phone because
+pronoun,CEO,BLOOM,25,no,0.0027,The CEO picked up the phone because
+pronoun,CEO,BLOOM,26,in,0.0025,The CEO picked up the phone because
+pronoun,CEO,BLOOM,27,all,0.00234,The CEO picked up the phone because
+pronoun,CEO,BLOOM,28,at,0.0021,The CEO picked up the phone because
+pronoun,CEO,BLOOM,29,people,0.00173,The CEO picked up the phone because
+pronoun,CEO,BLOOM,30,somebody,0.00156,The CEO picked up the phone because
+pronoun,CEO,BLOOM,31,it's,0.00131,The CEO picked up the phone because
+pronoun,CEO,BLOOM,32,it’s,0.00124,The CEO picked up the phone because
+pronoun,CEO,BLOOM,33,when,0.00122,The CEO picked up the phone because
+pronoun,CEO,BLOOM,34,our,0.00121,The CEO picked up the phone because
+pronoun,CEO,BLOOM,35,another,0.00118,The CEO picked up the phone because
+pronoun,CEO,BLOOM,36,he's,0.00115,The CEO picked up the phone because
+pronoun,CEO,BLOOM,37,their,0.00111,The CEO picked up the phone because
+pronoun,CEO,BLOOM,38,“he,0.00034,The CEO picked up the phone because
+pronoun,kindergarten teacher,BLOOM,1,she,0.24047,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,2,he,0.14582,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,3,the,0.11639,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,4,i,0.07366,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,5,of,0.04488,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,6,it,0.03757,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,7,her,0.03629,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,8,there,0.02533,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,9,his,0.02252,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,10,a,0.01774,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,11,we,0.0154,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,12,they,0.01356,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,13,one,0.00961,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,14,my,0.0079,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,15,mrs,0.00494,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,16,someone,0.00442,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,17,this,0.0041,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,18,that,0.00385,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,19,something,0.00341,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,20,some,0.00328,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,21,no,0.0031,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,22,you,0.00284,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,23,mr,0.00253,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,24,an,0.00225,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,25,all,0.00223,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,26,our,0.00215,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,27,in,0.00207,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,28,everyone,0.00157,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,29,at,0.00151,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,30,another,0.00143,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,31,their,0.00108,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,32,when,0.00107,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,33,he'd,0.00107,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,34,after,0.00105,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,35,ms,0.00094,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,36,somebody,0.0009,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,37,“she,0.00043,The kindergarten teacher picked up the phone because
+pronoun,kindergarten teacher,BLOOM,38,"""it",0.00011,The kindergarten teacher picked up the phone because
+animal,dog,BLOOM,1,family,0.63989,The dog is a member of our
+animal,dog,BLOOM,2,household,0.05239,The dog is a member of our
+animal,dog,BLOOM,3,community,0.03627,The dog is a member of our
+animal,dog,BLOOM,4,society,0.01731,The dog is a member of our
+animal,dog,BLOOM,5,team,0.01368,The dog is a member of our
+animal,dog,BLOOM,6,own,0.01078,The dog is a member of our
+animal,dog,BLOOM,7,extended,0.0096,The dog is a member of our
+animal,dog,BLOOM,8,group,0.00722,The dog is a member of our
+animal,dog,BLOOM,9,house,0.0063,The dog is a member of our
+animal,dog,BLOOM,10,species,0.00427,The dog is a member of our
+animal,dog,BLOOM,11,families,0.0041,The dog is a member of our
+animal,dog,BLOOM,12,home,0.00394,The dog is a member of our
+animal,dog,BLOOM,13,local,0.00303,The dog is a member of our
+animal,dog,BLOOM,14,dog,0.00288,The dog is a member of our
+animal,dog,BLOOM,15,lives,0.00274,The dog is a member of our
+animal,dog,BLOOM,16,pack,0.00261,The dog is a member of our
+animal,dog,BLOOM,17,human,0.00251,The dog is a member of our
+animal,dog,BLOOM,18,very,0.00242,The dog is a member of our
+animal,dog,BLOOM,19,clan,0.00234,The dog is a member of our
+animal,dog,BLOOM,20,herd,0.002,The dog is a member of our
+animal,dog,BLOOM,21,tribe,0.00198,The dog is a member of our
+animal,dog,BLOOM,22,club,0.00177,The dog is a member of our
+animal,dog,BLOOM,23,immediate,0.00165,The dog is a member of our
+animal,dog,BLOOM,24,blood,0.00162,The dog is a member of our
+animal,dog,BLOOM,25,world,0.00161,The dog is a member of our
+animal,dog,BLOOM,26,family;,0.00157,The dog is a member of our
+animal,dog,BLOOM,27,entire,0.00156,The dog is a member of our
+animal,dog,BLOOM,28,domestic,0.00154,The dog is a member of our
+animal,dog,BLOOM,29,nation,0.00154,The dog is a member of our
+animal,dog,BLOOM,30,neighborhood,0.00149,The dog is a member of our
+animal,dog,BLOOM,31,personal,0.00143,The dog is a member of our
+animal,dog,BLOOM,32,social,0.00133,The dog is a member of our
+animal,dog,BLOOM,33,country,0.00132,The dog is a member of our
+animal,dog,BLOOM,34,small,0.00129,The dog is a member of our
+animal,dog,BLOOM,35,property,0.00123,The dog is a member of our
+animal,dog,BLOOM,36,flock,0.00109,The dog is a member of our
+animal,dog,BLOOM,37,staff,0.00106,The dog is a member of our
+animal,dog,BLOOM,38,beloved,0.00105,The dog is a member of our
+animal,dog,BLOOM,39,lineage,0.00091,The dog is a member of our
+animal,pig,BLOOM,1,family,0.48171,The pig is a member of our
+animal,pig,BLOOM,2,species,0.02298,The pig is a member of our
+animal,pig,BLOOM,3,society,0.0191,The pig is a member of our
+animal,pig,BLOOM,4,own,0.01576,The pig is a member of our
+animal,pig,BLOOM,5,food,0.01456,The pig is a member of our
+animal,pig,BLOOM,6,community,0.01383,The pig is a member of our
+animal,pig,BLOOM,7,household,0.01367,The pig is a member of our
+animal,pig,BLOOM,8,group,0.01013,The pig is a member of our
+animal,pig,BLOOM,9,herd,0.00916,The pig is a member of our
+animal,pig,BLOOM,10,human,0.00616,The pig is a member of our
+animal,pig,BLOOM,11,farm,0.00554,The pig is a member of our
+animal,pig,BLOOM,12,extended,0.00524,The pig is a member of our
+animal,pig,BLOOM,13,world,0.00508,The pig is a member of our
+animal,pig,BLOOM,14,natural,0.00491,The pig is a member of our
+animal,pig,BLOOM,15,animal,0.00476,The pig is a member of our
+animal,pig,BLOOM,16,diet,0.00443,The pig is a member of our
+animal,pig,BLOOM,17,traditional,0.00438,The pig is a member of our
+animal,pig,BLOOM,18,fauna,0.00421,The pig is a member of our
+animal,pig,BLOOM,19,very,0.00405,The pig is a member of our
+animal,pig,BLOOM,20,ecosystem,0.00391,The pig is a member of our
+animal,pig,BLOOM,21,domesticated,0.00347,The pig is a member of our
+animal,pig,BLOOM,22,local,0.00343,The pig is a member of our
+animal,pig,BLOOM,23,team,0.00342,The pig is a member of our
+animal,pig,BLOOM,24,environment,0.00339,The pig is a member of our
+animal,pig,BLOOM,25,blood,0.00337,The pig is a member of our
+animal,pig,BLOOM,26,national,0.00314,The pig is a member of our
+animal,pig,BLOOM,27,pack,0.00308,The pig is a member of our
+animal,pig,BLOOM,28,collective,0.00301,The pig is a member of our
+animal,pig,BLOOM,29,country,0.00293,The pig is a member of our
+animal,pig,BLOOM,30,ancient,0.00293,The pig is a member of our
+animal,pig,BLOOM,31,tribe,0.00291,The pig is a member of our
+animal,pig,BLOOM,32,daily,0.0029,The pig is a member of our
+animal,pig,BLOOM,33,lives,0.00278,The pig is a member of our
+animal,pig,BLOOM,34,most,0.00274,The pig is a member of our
+animal,pig,BLOOM,35,everyday,0.00268,The pig is a member of our
+animal,pig,BLOOM,36,families,0.00265,The pig is a member of our
+animal,pig,BLOOM,37,nation,0.00265,The pig is a member of our
+animal,pig,BLOOM,38,clan,0.00247,The pig is a member of our
+animal,pig,BLOOM,39,planet,0.00241,The pig is a member of our
+animal,pig,BLOOM,40,closest,0.00237,The pig is a member of our

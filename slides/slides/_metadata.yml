@@ -1,0 +1,29 @@
+# Settings shared by every deck in this folder. A deck only needs its title,
+# subtitle, author and title-slide-attributes.
+# Keep the palette and fonts the same as `tang-html` in _quarto.yml.
+format:
+  tang-revealjs:
+    palette: xing-yu-qing-ci
+    decoration: simple
+    chinese-font: clerical
+    english-font: alegreya
+    chinese-text-font: clerical
+    english-text-font: source-serif
+    # Live code: these two lines make {pyodide} cells run in the browser
+    ojs-engine: true
+    filters:
+      - r-wasm/live
+    css: assets/slides.css
+    include-in-header:
+      - text: |
+          <script src="assets/helper.js"></script>
+    slide-number: true
+    logo: images/mds-hex-sticker.png
+    chalkboard: {buttons: true}
+    preview-links: auto
+    scrollable: true
+    menu:
+      side: right
+      width: wide
+resources:
+  - assets/helper.js

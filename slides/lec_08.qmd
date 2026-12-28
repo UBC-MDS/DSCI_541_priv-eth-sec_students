@@ -1,0 +1,7 @@
+---
+title: '8. Keeping the social license'
+description: 'Cars became safer. Can AI do the same?'
+description-short: 'Cars used to be much more dangerous. How did they become safer, and can AI do the same? We look at who holds the power, AI rules in Europe, what animal welfare can teach us, and jobs in AI evaluation. Is not using AI also an option?'
+---
+
+Slides coming soon.

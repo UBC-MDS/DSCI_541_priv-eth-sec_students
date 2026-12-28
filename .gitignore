@@ -1,0 +1,24 @@
+.DS_Store
+.Rproj.user
+.Rhistory
+CLAUDE.md
+
+# OpenAI API key for scripts/generate_images.py: never commit it
+.env
+
+# Python environment (rebuild it with: uv sync)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Quarto build output
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+/index.html
+/slides/**/*.html
+/slides/**/*_files/
+/slides/*-listing.json
+
+# Student data: never commit it
+/data/

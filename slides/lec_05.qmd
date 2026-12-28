@@ -1,0 +1,7 @@
+---
+title: '5. Privacy, security and data governance'
+description: 'Did anyone ask you before using your data?'
+description-short: 'Did you say yes to your data being used? We look at what a model can remember about you, how a chatbot can leak its secrets, and how Indigenous communities govern their own data. Content note: we talk about sexual deepfakes in this lecture.'
+---
+
+Slides coming soon.

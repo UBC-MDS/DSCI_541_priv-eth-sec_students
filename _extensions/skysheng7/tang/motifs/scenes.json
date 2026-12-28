@@ -1,0 +1,25 @@
+{
+  "tang": {
+    "default": "baoxiang",
+    "corner": "baoxiang",
+    "subjects": {
+      "baoxiang": "horse",
+      "horse": "palace",
+      "palace": "baoxiang",
+      "peony": "palace",
+      "plum": "horse",
+      "lotus": "baoxiang",
+      "mountains": "palace"
+    }
+  },
+  "song": {
+    "default": "mountains",
+    "corner": "plum",
+    "subjects": {
+      "mountains": "crane",
+      "plum": "mountains",
+      "crane": "lotus",
+      "lotus": "plum"
+    }
+  }
+}

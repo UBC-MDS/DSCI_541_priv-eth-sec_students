@@ -1,0 +1,51 @@
+# The course website. A lecture is released when its deck is listed under
+# `project: render:`. The others show as "coming soon" on slides/lecture.qmd.
+
+project:
+  type: website
+  render:
+    - index.qmd
+    - overview.qmd
+    - slides/*.qmd
+    - "slides/slides/slides_01.qmd"
+
+website:
+  title: "DSCI 541: Privacy, Ethics, and Security"
+  navbar:
+    logo: images/logo.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: overview.qmd
+        text: "Course Overview"
+      - href: slides/lecture.qmd
+        text: "Lectures"
+  sidebar:
+    - id: course
+      style: floating
+      search: true
+      contents:
+        - href: index.qmd
+          text: Syllabus
+        - href: overview.qmd
+          text: Course Overview
+    - id: lectures
+      title: "Lectures"
+      contents:
+        - slides/lecture.qmd
+        - slides/lec_01.qmd
+
+format:
+  tang-html:
+    palette: xing-yu-qing-ci
+    decoration: simple
+    chinese-font: clerical
+    english-font: alegreya
+    chinese-text-font: clerical
+    english-text-font: source-serif
+    css: styles.css
+    toc: true
+
+# Decks with {python} cells keep their results in _freeze/.
+execute:
+  freeze: auto

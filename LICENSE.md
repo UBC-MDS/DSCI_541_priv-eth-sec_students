@@ -1,26 +1,31 @@
 # LICENSE
 
+**This license applies only to a single year's version of this course. Material from previous years is in the `archive` folder and is not covered by this license. Where a license exists for an archived version, it is kept in that year's folder.**
+
+## Copyright and Credits
+
+Copyright © 2026 Sky Sheng.
+
+This course is adapted from earlier versions of DSCI 541 in the UBC Master of Data Science program. It is derived from work that is Copyright © Joel Ostblom, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [`archive/2025/LICENSE.md`](archive/2025/LICENSE.md)), and has been substantially revised.
+
+It also builds on contributions from Mike Gelbart, Ed Knorr, Firas Moosvi, Varada Kolhatkar, Giulio Valentino Dalla Riva, Tiffany Timbers, Tomas Beuzen, and others.
+
+Third-party material remains under its original terms.
+
 ## Instructional Material
 
-All instructional material in this repository is made available under the **Attribution 4.0 International** ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). 
-
-This is a human-readable summary of (and not a substitute for) the [license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
+Except where otherwise noted, the instructional material for this version of the course is made available under the **Attribution 4.0 International** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). This is a human-readable summary of (and not a substitute for) the [license](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 You are free to:
-* **Share** — copy and redistribute the material in any medium or format
-* **Adapt** — remix, transform, and build upon the material
+* **Share** -- copy and redistribute the material in any medium or format
+* **Adapt** -- remix, transform, and build upon the material
+    for any purpose, even commercially.
 
-The licensor cannot revoke these freedoms as long as you follow the license terms.
+The licensor cannot revoke these freedoms as long as you follow the license terms. In brief:
 
-Under the following terms:
+- **Attribution** -- You must give appropriate credit (mentioning that your work is derived from work that is Copyright © Sky Sheng and Joel Ostblom), provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 
-- **Attribution** — You must give appropriate credit (mentioning that your work is derived from work that is Copyrighted), provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-
-- **NonCommercial** - You may not use the material for commercial purposes.
-
-- **ShareAlike** - If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
-
-- **No additional restrictions** — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+- **No additional restrictions** -- You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
 
 Notices:
 
@@ -30,11 +35,12 @@ Notices:
 
 ## Software
 
-Except where otherwise noted, the example programs and other software provided in this repository are made available under the MIT license.
+Except where otherwise noted, the example programs and other software provided for this version of the course are made available under the MIT license.
 
 MIT License
 
-© 2026 Joel Östblom, Hedayat Zarkoob
+Copyright (c) 2026 Sky Sheng
+Copyright (c) 2021 Joel Ostblom
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 

@@ -1,0 +1,7 @@
+---
+title: '7. What is "safety", and safe for whom?'
+description: 'Everyone wants AI to be safe. Safe for whom?'
+description-short: 'What does "safe" mean, and who gets to decide? We look at AI that cheats to get a high score, and at attacks on AI agents. We hear from altruists, then from their critics.'
+---
+
+Slides coming soon.

@@ -1,0 +1,7 @@
+---
+title: '4. The coded gaze'
+description: 'Who does AI leave out, and is that image real?'
+description-short: 'You draw a farm, and we compare it with what AI draws. Who gets left out, and whose English and culture does AI know best? We also look at fake images, and why they spread.'
+---
+
+Slides coming soon.

@@ -1,0 +1,7 @@
+---
+title: '6. Transparency and accountability'
+description: 'Can you trust what an AI says about itself?'
+description-short: 'An AI can tell you how it got its answer. Should you believe it? We look at model cards, chain of thought and AI judges. When something goes wrong, who is accountable?'
+---
+
+Slides coming soon.
