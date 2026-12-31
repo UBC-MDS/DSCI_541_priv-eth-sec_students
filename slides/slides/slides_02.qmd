@@ -52,7 +52,6 @@ Engraving: Joseph Friedrich zu Racknitz, [Wikimedia Commons](https://commons.wik
 ::: {.notes}
 Built by Wolfgang von Kempelen to impress Empress Maria Theresa. It also beat Benjamin Franklin. It lasted until a fire in 1854.
 
-The engraving is in the public domain.
 :::
 
 ## Somebody was hiding in there {style="font-size: 0.8em;"}
@@ -92,7 +91,7 @@ The player who climbed out was William Schlumberger, in Baltimore.
 The engraving has no known copyright.
 :::
 
-## Amazon borrowed the name: Mechanical Turk {style="font-size: 0.7em;"}
+## Amazon borrowed the name: Mechanical Turk {style="font-size: 0.64em;"}
 
 ::::::: {.columns}
 :::::: {.column width="27%"}
@@ -115,8 +114,14 @@ Why would a company pick **this** name?
 ::::::
 :::::::
 
+:::: {.fragment}
+::: {.callout-note appearance="simple"}
+MTurk workers checked the photos in [ImageNet](https://www.image-net.org/), the famous dataset from Fei-Fei Li's team. A neural network won the ImageNet competition in 2012. By 2014, all the top teams used neural networks.
+:::
+::::
+
 ::: footer
-[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Kellogg et al. (2020).
+[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Kellogg et al. (2020). ImageNet: [Deng et al. (2009)](https://doi.org/10.1109/CVPR.2009.5206848), [Russakovsky et al. (2015)](https://arxiv.org/abs/1409.0575).
 :::
 
 ::: {.notes}
@@ -125,8 +130,6 @@ My own story: I used MTurk too, in my PhD, to ask people which cow walks worse.
 Only if someone asks about pay: we paid above the platform average, and never rejected any work. That didn't fix the bigger problems with the platform.
 
 The 500,000 is Amazon's own number.
-
-The photo is in the public domain.
 :::
 
 ## Have you ever worked for an AI company for free? {style="font-size: 0.72em;"}
@@ -161,7 +164,7 @@ Did you know? Does it bother you?
 :::::::
 
 ::: footer
-[Searles et al. (2025)](https://ndss-symposium.org/wp-content/uploads/usec25-21.pdf). History: [reCAPTCHA](https://en.wikipedia.org/wiki/ReCAPTCHA), Wikipedia, and [Cloudflare](https://www.cloudflare.com/learning/bots/how-captchas-work/). The 90,000 years is my own calculation. Pictures: [words](https://commons.wikimedia.org/wiki/File:Recaptcha.png) and [box](https://commons.wikimedia.org/wiki/File:CAPTCHA_-_I%27m_not_a_robot.png), Wikimedia Commons. Street photo: Fraser Highway in Surrey, BC, [waferboard](https://commons.wikimedia.org/wiki/File:Fraser_Highway_at_88_Avenue_(6787369786).jpg), 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
+[Searles et al. (2025)](https://ndss-symposium.org/wp-content/uploads/usec25-21.pdf). History: [reCAPTCHA](https://en.wikipedia.org/wiki/ReCAPTCHA), Wikipedia, and [Cloudflare](https://www.cloudflare.com/learning/bots/how-captchas-work/). Pictures: [words](https://commons.wikimedia.org/wiki/File:Recaptcha.png) and [box](https://commons.wikimedia.org/wiki/File:CAPTCHA_-_I%27m_not_a_robot.png), Wikimedia Commons. Street photo: Fraser Highway in Surrey, BC, [waferboard](https://commons.wikimedia.org/wiki/File:Fraser_Highway_at_88_Avenue_(6787369786).jpg), 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
 :::
 
 ::: {.notes}
@@ -169,21 +172,18 @@ These puzzles are called reCAPTCHA. Google owns them.
 
 Some people think the clicks also trained self-driving cars. Google said in 2021 that they were only used for Google Maps.
 
-The hours count all the time spent on the puzzles, including the ones that only have a box to tick.
-
 The researchers did not count every puzzle. They assumed 100 million puzzles a day over about 14 years, and multiplied by the time one takes. So it is a rough estimate. They call $7.50 the US minimum wage, but the federal one is $7.25.
 
-The blurry words and the "not a robot" box are in the public domain.
 :::
 
-# Now you are in the box
+# So we were all in the Turk's cabinet all along!
 
 ## You got an email from your boss {style="font-size: 0.8em;"}
 
-You graduated from MDS, and you love your new job. (I made this email up.)
+You graduated from MDS, and got a job that pays really well in an AI company. You love your new job.
 
 ::: {.bubble}
-"Hi team! For the next six months, we will record your clicks, your typing and your screen. We will use it to train an AI that can do your job. Thanks for being part of this exciting journey!"
+"Hi team! For the next six months, we will record your clicks, your typing and your screen. We will use these valuable data to train an AI agent that can help people in their daily life all over the world! Thanks for being part of this exciting journey!"
 :::
 
 ::: {.fragment}
@@ -227,8 +227,8 @@ Is any price high enough? Would you sign if it was your teammate's job, not your
 :::::: {.column width="69%"}
 ::: {.incremental}
 - Meta started recording clicks, typing and screens on the work laptops of its US staff, to train AI. It said it won't use the data to judge how well they work.
-- An employee asked: "How do we opt out?" Meta's chief technology officer answered that on a work laptop, they can't.
-- **More than 1,500 workers** signed a petition. In June, Meta let them pause it, for 30 minutes at a time.
+- An employee asked: "This makes me super uncomfortable. How do we opt out?" Meta's chief technology officer answered that "there is no option to opt out of this on your work provided laptop,"
+- More than **1,500** workers signed a petition. In June, Meta let employees pause the tracking, for 30 minutes at a time.
 - Later in June, the data leaked inside the company. Meta paused the whole program.
 :::
 
@@ -243,13 +243,6 @@ What **changed** Meta's mind? Should a company be allowed to track what you do o
 Based on reports by Reuters and Business Insider<br>[Entrepreneur](https://www.entrepreneur.com/business-news/meta-will-track-every-click-and-keystroke-employees-make-backlash), [The Next Web](https://thenextweb.com/news/meta-will-let-employees-stop-being-tracked-for-30-minutes-at-a-time), [Moneywise](https://finance.yahoo.com/technology/ai/articles/metas-ai-program-tracked-employees-134500770.html), 2026. Tracking question adapted from Kevin Leyton-Brown, CPSC 430, UBC. Photo: [LPS.1](https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg)
 :::
 
-::: {.notes}
-Meta said it was to train AI models. It didn't say "to replace you".
-
-Staff could also ask to be left out completely, but Meta didn't say who would be approved.
-
-The photo is CC0.
-:::
 
 ## Can a company fire you and use AI instead? {style="font-size: 0.72em;"}
 
@@ -261,13 +254,13 @@ The photo is CC0.
 Zhou worked for a tech company in Hangzhou, China. The job was checking if an AI's answers were right.
 
 ::: {.incremental}
-- The company offered Zhou a lower job, with a **40% pay cut**.
+- The company offered Zhou a lower-level job, with a **40% pay cut**.
 - Zhou said no, and was fired. Later, the company said it was because AI could do the work.
-- Two courts said firing Zhou was **illegal**. Saving money with AI wasn't a good enough legal reason. The company had to pay about US$38,000.
+- The court said firing Zhou was **illegal**. Saving money with AI wasn't a good enough legal reason. The company had to pay about US$38,000.
 :::
 
 ::: {.fragment}
-This isn't a new law about AI. The courts used China's normal labour law, and companies can still let people go for other legal reasons.
+This isn't a new law about AI. The court used China's normal labour law, and companies can still let people go for other legal reasons.
 :::
 
 ::: {.fragment}
@@ -282,13 +275,13 @@ Who should carry the **risk** when a company switches to AI?
 :::
 
 ::: {.notes}
-The pay would have gone from 25,000 to 15,000 yuan a month, about US$3,700 to $2,200.
 
-The company said it was reorganizing and needed fewer people. It had also offered Zhou money to leave, about 312,000 yuan. The second court's decision was made public in April 2026.
+"The termination grounds cited by the company did not fall under negative circumstances such as business downsizing or operational difficulties, nor did they meet the legal condition that made it 'impossible to continue the employment contract,'" the court said in a published article.
+
+The company said it was reorganizing and needed fewer people. It had also offered Zhou money to leave, about 312,000 yuan. 
 
 There was a similar case in Beijing, made public in December 2025. Liu had typed in map data by hand since 2009, and won too. There, they said that switching to AI was the company's own choice.
 
-Would the answer be the same where you come from?
 :::
 
 ## Who else works behind AI? {style="font-size: 0.64em;"}
@@ -323,8 +316,6 @@ OpenAI said this work is a necessary step to keep harmful content out. What woul
 :::
 
 ::: {.notes}
-TIME used a picture made by DALL-E 2, an AI from OpenAI, for this story. It showed African workers at computers.
-
 Sama says it was never told that its work fell short.
 
 A study in Nigeria found that some people turned these small tasks into long-term work. Who gets to say if a job is good? See the bonus slides.
@@ -1159,7 +1150,6 @@ Reporters described the post as a joke. Musk also runs SpaceX, a rocket company.
 
 The 1.5% is all data centres, not only AI. It includes Netflix and your email.
 
-The photo is CC0.
 :::
 
 ## (Bonus Slide) Where does it go when we throw it away? {style="font-size: 0.74em;"}
