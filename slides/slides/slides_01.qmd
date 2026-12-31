@@ -1074,7 +1074,7 @@ If you want to read more about the 5 ethical framework: Videos, readings and cri
 ```{ojs}
 //| echo: false
 //| output: false
-// The exact chance of each next word, made by scripts/llm_next_word.py
+// The exact chance of each next word
 nextWord = await FileAttachment("data/lec01_next_word.csv").csv({typed: true})
 models = ["OLMo 2", "Qwen3", "BLOOM"]
 chance = (demo, one, model, word) =>

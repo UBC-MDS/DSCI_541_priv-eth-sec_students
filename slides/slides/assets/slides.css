@@ -1,4 +1,4 @@
-/* Shared styles for every deck (same base as the DSCI 522 decks). Reuse these before adding new ones. */
+/* Shared styles for every deck. Reuse these before adding new ones. */
 
 /* Bigger text than the theme's 32px, so the back row can read it */
 .reveal {
@@ -73,3 +73,64 @@
 .reveal svg.map .mt { font-size: 20px; font-weight: bold; }
 .reveal svg.map ellipse { stroke: var(--tang-heading); stroke-width: 2; fill: white; fill-opacity: 0.45; }
 .reveal svg.map .m4 { stroke: #2a78d6; stroke-dasharray: 7 5; fill: #2a78d6; fill-opacity: 0.12; }
+
+/* Hover definitions, as on the website: [metadata]{.term tabindex="0" data-tip="..."} */
+.reveal .term {
+  position: relative;
+  cursor: help;
+  text-decoration: underline dotted var(--tang-link, #2f7a65);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  outline: none;
+}
+.reveal .term::after {
+  content: "?";
+  display: inline-block;
+  margin-left: 0.15em;
+  width: 1.05em;
+  height: 1.05em;
+  border-radius: 50%;
+  background: var(--tang-link, #2f7a65);
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 0.6em;
+  font-weight: 700;
+  line-height: 1.05em;
+  text-align: center;
+  vertical-align: super;
+}
+.reveal .term::before {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 0.3em);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 14em;
+  padding: 0.5em 0.7em;
+  border-radius: 0.4em;
+  background: var(--tang-text, #1f3d35);
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 0.7em;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  white-space: normal;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 1000;
+}
+.reveal .term:hover::before,
+.reveal .term:focus::before {
+  opacity: 1;
+  visibility: visible;
+}
+/* Near the top of a slide, add .below so the explanation opens under the word */
+.reveal .term.below::before {
+  top: calc(100% + 0.3em);
+  bottom: auto;
+}

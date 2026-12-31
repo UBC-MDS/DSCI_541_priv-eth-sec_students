@@ -2,8 +2,6 @@
 title: "Course Overview"
 page-layout: full
 toc: false
-# No sidebar here: Quarto underlines the first menu item it finds in the sidebar,
-# so with the shared one "Home" stayed underlined on this page.
 sidebar: false
 css: course_map/course_map.css
 resources:

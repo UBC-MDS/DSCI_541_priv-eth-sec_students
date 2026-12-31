@@ -1,7 +1,4 @@
-// The interactive course map: the only copy.
-// Used by overview.qmd here, and by map.html in the local planning site.
-// Students can read this file, so keep it free of private notes.
-// Planning notes live in map.html, which passes them in as window.COURSE_MAP_NOTES.
+// The interactive course map, used by overview.qmd.
 //
 // To change the map, edit NODES (the boxes), XEDGES (the dashed links),
 // WEEKS and SESS (lectures and labs) below.
@@ -140,7 +137,7 @@ root.querySelectorAll('.sess').forEach(b=>b.addEventListener('click',()=>select(
 
 let cur=null;
 const nice=id=>id.startsWith('Lab')?id.replace('Lab','Lab '):id.replace('L','Lecture ');
-const note=id=>NOTES[id]?`<p class="tag">Planning note</p><p>${esc(NOTES[id])}</p>`:'';
+const note=id=>NOTES[id]?`<p class="tag">Note</p><p>${esc(NOTES[id])}</p>`:'';
 function sessBtns(list){return `<div class="cm-links">${list.map(s=>`<button class="sbtn" data-go="${s}">${nice(s)}</button>`).join('')}</div>`}
 function overview(){
   return `<span class="tag">The big question</span><h2>Is AI an extractive industry?</h2><p>Does it keep its social license to operate only if it respects the values of the society it affects?</p><p>We come back to this question every week. Your answer may change along the way.</p>`;

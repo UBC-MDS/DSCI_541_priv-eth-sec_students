@@ -1,7 +1,6 @@
 /* The interactive course map. Everything is scoped under #course-map.
-   On the course website, colours and fonts come from the site theme (--tang-*).
-   A page that defines --surface, --ink and so on (the local planning site does)
-   gets its own colours instead. */
+   Colours and fonts come from the site theme (--tang-*), unless the page
+   defines --surface, --ink and so on. */
 #course-map {
   --cm-surface: var(--surface, color-mix(in oklab, var(--tang-bg, #f3ebdd) 45%, #ffffff));
   --cm-line: var(--line, color-mix(in oklab, var(--tang-heading, #915141) 22%, var(--tang-bg, #f3ebdd)));

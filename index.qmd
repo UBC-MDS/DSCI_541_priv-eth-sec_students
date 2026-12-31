@@ -1,6 +1,8 @@
 ---
 title: "DSCI 541: Privacy, Ethics, and Security"
-subtitle: "AI Ethics, Fairness, Safety and Policy"
+subtitle: |-
+  AI Ethics, Fairness, Safety and Policy\
+  [Instructor: [Sky (Kehan) Sheng](https://www.skysheng.io/)]{.instructor}
 title-block-banner: images/banner.png
 body-classes: home
 ---
@@ -12,7 +14,7 @@ You will test AI systems for fairness, privacy and safety, and discuss questions
 
 - [Lecture slides](slides/lecture.qmd)
 - Labs and grades: [PrairieLearn](https://us.prairielearn.com/pl/course_instance/241414)
-- Slack Channel: [#541_priv-eth-sec](https://ubc-mds.slack.com/messages/541_priv-eth-sec) on Slack
+- Slack Channel: [#541_priv-eth-sec](https://ubc-mds.slack.com/messages/541_priv-eth-sec) on Slack. To message Sky, use `@Sky`
 - iClicker: [Section 1](https://join.iclicker.com/KZRE) or [Section 2](https://join.iclicker.com/BTTO)
 
 ## Our logo
@@ -55,19 +57,9 @@ The logo was generated with OpenAI GPT 6.3-Astra, using this prompt:
 :::
 
 
-## Your teaching team
-
-|      Position      |                     Name                      |      Slack Handle       |
-| :----------------: | :-------------------------------------------: | :---------------------: |
-|     Instructor     | [Sky (Kehan) Sheng](https://www.skysheng.io/) |         `@Sky`          |
-| Teaching Assistant |                Baraa Abdelsamad               |      `@Baraa (TA)`      |
-| Teaching Assistant |                  Jiyoung Han                  |   `@Jiyoung Han (TA)`   |
-| Teaching Assistant |                Kate Manskaia                  | `@Kate Manskaia - TA`   |
-| Teaching Assistant |             Puria Azadi Moghadam              |      `@Puria (TA)`      |
-| Teaching Assistant |                Yasamin Medghalchi             |     `@Yasamin (TA)`     |
-
-
 ## What you hand in
+
+::: {.hand-in}
 
 | Assessment | Week | Weight | Marked on | Deadline |
 |---|---|---|---|---|
@@ -79,6 +71,8 @@ The logo was generated with OpenAI GPT 6.3-Astra, using this prompt:
 | iClicker | All | 4% | Completion | In class |
 | Oral check-ins | 2, 3, 4 | 12% (3 × 4%) | Accuracy | During your lab |
 | Weekly reflections | All | 8% (4 × 2%) | Completion | Same time as that week's lab assignment deadline |
+
+:::
 
 ### Oral check-ins
 
@@ -117,6 +111,8 @@ Raise your hand to ask, answer, or share what your pair discussed. Your answer d
 
 ## Schedule
 
+Please do the pre-readings and videos before class. Everything under "Optional" is extra. To open a UBC ebook, log in with your CWL.
+
 ::: {.schedule-scroll}
 
 <table class="striped schedule">
@@ -136,10 +132,15 @@ Raise your hand to ask, answer, or share what your pair discussed. Your answer d
         <li>Consequences (consequentialism): [Utilitarianism](https://www.youtube.com/watch?v=-a739VjqdSI) (10 min)</li>
       </ul>
       <details class="optional-reading">
-      <summary>Optional (9)</summary>
+      <summary>Optional (12)</summary>
+      <p class="reading-group">How a large language model works</p>
+      <ul>
+        <li>Video: [How AI models are trained](https://www.youtube.com/watch?v=I7zvCSGMkoc&t=1738s), Cynthia Bailey, CS 193T, 28:58 to 39:31 (11 min)</li>
+      </ul>
       <p class="reading-group">Indigenous perspectives</p>
       <ul>
         <li>[Indigenous Perspectives in AI](https://learning-s-site-12cb.thinkific.com/courses/indigenous-ai-post-graduate), a free online course from CIFAR (about 2 hours)</li>
+        <li>Podcast: [Indigenous AI](https://dohadebates.com/science-and-technology/indigenous-ai/), Quelemia Sparrow, Doha Debates (33 min)</li>
       </ul>
       <p class="reading-group">Duty (deontology)</p>
       <ul>
@@ -152,6 +153,7 @@ Raise your hand to ask, answer, or share what your pair discussed. Your answer d
       <p class="reading-group">Ethics of care</p>
       <ul>
         <li>Video: [Carol Gilligan on Women and Moral Development](https://www.youtube.com/watch?v=2W_9MozRoKE), Big Think (6 min)</li>
+        <li>Book chapter: Chapter 2, "Images of Relationship", in [*In a Different Voice*](https://go.exlibris.link/zb5sSQVd), Carol Gilligan (UBC ebook)</li>
         <li>Paper: [Moral distance, AI, and the ethics of care](https://doi.org/10.1007/s00146-023-01642-z), Carolina Villegas-Galaviz and Kirsten Martin</li>
       </ul>
       <p class="reading-group">Practical ethic</p>
@@ -165,7 +167,7 @@ Raise your hand to ask, answer, or share what your pair discussed. Your answer d
       </ul>
       <p class="reading-group">Confucian ethics (China)</p>
       <ul>
-        <li>Reading: [Should Robots Have Rights or Rites?](https://cacm.acm.org/magazines/2023/6/273225-should-robots-have-rights-or-rites/fulltext), Communications of the ACM</li>
+        <li>Reading: [Should Robots Have Rights or Rites?](https://cacm.acm.org/research/should-robots-have-rights-or-rites/), Communications of the ACM</li>
       </ul>
       </details>
     </td>
@@ -173,37 +175,279 @@ Raise your hand to ask, answer, or share what your pair discussed. Your answer d
   <tr>
     <td>2</td>
     <td>[Is AI an extractive industry?](slides/lec_02.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Explore: [Anatomy of an AI System](https://anatomyof.ai), a map of everything behind one smart speaker. Find one thing that surprises you (5 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (12)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>Chapter 1, "Earth", and Chapter 2, "Labor", in [*Atlas of AI*](https://go.exlibris.link/G4kdlBb0), Kate Crawford (UBC ebook)</li>
+      </ul>
+      <p class="reading-group">Work</p>
+      <ul>
+        <li>News: [OpenAI Used Kenyan Workers on Less Than $2 Per Hour](https://time.com/6247678/openai-chatgpt-kenya-workers/), TIME. Content note: describes sexual abuse and violence</li>
+        <li>Paper: [Crowdwork, digital liminality and the enactment of culturally recognised alternatives to Western precarity](https://doi.org/10.1080/0960085X.2021.1981779), Elbanna and Idowu. Why some people value this work</li>
+      </ul>
+      <p class="reading-group">Creators</p>
+      <ul>
+        <li>News: [Anthropic pays authors $1.5 billion to settle copyright infringement lawsuit](https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai), NPR</li>
+      </ul>
+      <p class="reading-group">Energy and environment</p>
+      <ul>
+        <li>Report: [Energy and AI, executive summary](https://www.iea.org/reports/energy-and-ai/executive-summary), International Energy Agency</li>
+        <li>Video: [AI data centers in the 2026 US elections](https://www.youtube.com/watch?v=l07K2cdLofM&t=2540s), Cynthia Bailey, CS 193T, 42:20 to the end (7 min)</li>
+        <li>Paper: [Climate change and lithium mining influence flamingo abundance in the Lithium Triangle](https://pmc.ncbi.nlm.nih.gov/articles/PMC8905151/), Gutiérrez et al.</li>
+        <li>Paper: [Harm to Nonhuman Animals from AI](https://link.springer.com/article/10.1007/s13347-023-00627-6), Coghlan and Parker</li>
+      </ul>
+      <p class="reading-group">Indigenous communities and AI</p>
+      <ul>
+        <li>Article: [Māori Text-to-Speech Model Spurns Big Tech's Values](https://spectrum.ieee.org/indigenous-ai-voice-models-maori), IEEE Spectrum</li>
+        <li>Article: [Indigenous data stewardship stands against extractivist AI](https://www.arts.ubc.ca/news/indigenous-data-stewardship-stands-against-extractivist-ai/), UBC Arts</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Video: [Electricity and water use of AI](https://www.youtube.com/watch?v=l07K2cdLofM&t=800s), Cynthia Bailey, CS 193T, 13:20 to 18:39 (5 min)</li>
+        <li>News: [A tech worker in China is laid off and replaced by AI. Is it legal?](https://www.npr.org/2026/05/01/nx-s1-5807131/tech-worker-china-ai), NPR</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>3</td>
     <td>[Measuring fairness](slides/lec_03.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Interactive article: [Measuring Fairness](https://pair.withgoogle.com/explorables/measuring-fairness/), Google PAIR (10 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (12)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>Chapters 1, 5 and 6 in [*Weapons of Math Destruction*](https://go.exlibris.link/1bf551Vs), Cathy O'Neil (UBC ebook): what makes a model dangerous, predictive policing, and hiring</li>
+      </ul>
+      <p class="reading-group">COMPAS</p>
+      <ul>
+        <li>News: [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), ProPublica</li>
+        <li>Slides: [Lecture 5](https://web.stanford.edu/class/cs182/lectures/Lecture5.pdf), Rob Reich and Mehran Sahami, CS 182. Should an algorithm help decide who stays in jail before trial?</li>
+      </ul>
+      <p class="reading-group">The math of fairness</p>
+      <ul>
+        <li>Video: [21 fairness definitions and their politics](https://www.youtube.com/watch?v=jIXIuYdnyyk), Arvind Narayanan (55 min)</li>
+        <li>Book chapter: [Classification](https://fairmlbook.org/classification.html), *Fairness and Machine Learning*, Barocas, Hardt and Narayanan (free online)</li>
+        <li>Book chapter: [SHAP](https://christophm.github.io/interpretable-ml-book/shap.html), *Interpretable Machine Learning*, Christoph Molnar (free online)</li>
+      </ul>
+      <p class="reading-group">AI judges, for Lab 2</p>
+      <ul>
+        <li>Video: [AI judges and ground truth](https://www.youtube.com/watch?v=0Uk4uLjuEeY&t=3063s), Cynthia Bailey, CS 193T, 51:03 to the end (18 min)</li>
+        <li>Video: [How lawyers rate AI answers](https://www.youtube.com/watch?v=PeRJkvzIEts&t=640s), Megan Ma, CS 193T guest panel, 10:40 to 13:17 (3 min)</li>
+        <li>Paper: [Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685), Zheng et al.</li>
+        <li>Paper: [Gender, Race, and Intersectional Bias in Resume Screening](https://arxiv.org/abs/2407.20371), Wilson and Caliskan</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Paper: [The accuracy, fairness, and limits of predicting recidivism](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777393/), Dressel and Farid</li>
+        <li>Paper: [The limits of human predictions of recidivism](https://pmc.ncbi.nlm.nih.gov/articles/PMC7021503/), Lin et al. They repeated the study above, and added to it</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>4</td>
     <td>[The coded gaze](slides/lec_04.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Video: [How I'm fighting bias in algorithms](https://www.youtube.com/watch?v=UG_X_7g63rY), Joy Buolamwini, TED (9 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (12)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>Chapter 5, "Defaults Are Not Neutral", and Chapter 11, "Gender Shades", in [*Unmasking AI*](https://go.exlibris.link/XHlyQGTj), Joy Buolamwini (UBC ebook)</li>
+        <li>Chapter 13, "AI, Ain't I a Woman?", in the same book, and the [poem as a video](https://www.youtube.com/watch?v=QxuyfWoVV98) (4 min)</li>
+        <li>Chapter 4, "Classification", in [*Atlas of AI*](https://go.exlibris.link/G4kdlBb0), Kate Crawford (UBC ebook)</li>
+      </ul>
+      <p class="reading-group">Where bias comes from</p>
+      <ul>
+        <li>Paper: [A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle](https://arxiv.org/abs/1901.10002), Suresh and Guttag</li>
+        <li>Paper: [Actionable Auditing](https://dspace.mit.edu/handle/1721.1/123456), Raji and Buolamwini. What companies did after Gender Shades</li>
+        <li>Paper: [Speciesism in AI](https://arxiv.org/abs/2508.11534), Jotautaitė et al.</li>
+      </ul>
+      <p class="reading-group">Real or fake?</p>
+      <ul>
+        <li>News: [AI deepfakes target Canadian influencers](https://www.cp24.com/news/canada/2026/11/16/ai-deepfakes-use-canadian-influencers-faces-to-spread-political-disinformation/), CP24</li>
+        <li>Paper: [The spread of true and false news online](https://politics.media.mit.edu/papers/Vosoughi_Science.pdf), Vosoughi, Roy and Aral</li>
+        <li>Paper summary: [The Liar's Dividend](https://isps.yale.edu/resource/the-liars-dividend-can-politicians-claim-misinformation-to-evade-accountability), Schiff, Schiff and Bueno</li>
+        <li>Paper: [AI models collapse when trained on recursively generated data](https://www.nature.com/articles/s41586-024-07566-y), Shumailov et al.</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Paper: [The erasure of intensive livestock farming in text-to-image generative AI](https://arxiv.org/abs/2502.19771), Sheng, Tuyttens and von Keyserlingk</li>
+        <li>News: [With AI slop, Canadian wildfire misinformation is mutating online](https://thenarwhal.ca/wildfire-misinformation-2026/), The Narwhal</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>5</td>
     <td>[Privacy, security and data governance](slides/lec_05.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Video: [Do your chats train AI models?](https://www.youtube.com/watch?v=8Ok6ZYILp2Q&t=947s), Cynthia Bailey, CS 193T, 15:47 to 18:41 (3 min)</li>
+        <li>Reading: [The CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples) (5 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (13)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>Chapter 3, "Data", in [*Atlas of AI*](https://go.exlibris.link/G4kdlBb0), Kate Crawford (UBC ebook)</li>
+        <li>Chapter 16, "Brooklyn Tenants", in [*Unmasking AI*](https://go.exlibris.link/XHlyQGTj), Joy Buolamwini (UBC ebook)</li>
+        <li>Chapter 8, "Collateral Damage", in [*Weapons of Math Destruction*](https://go.exlibris.link/1bf551Vs), Cathy O'Neil (UBC ebook)</li>
+      </ul>
+      <p class="reading-group">Consent and data</p>
+      <ul>
+        <li>Reading: [The First Nations Principles of OCAP](https://fnigc.ca/ocap-training/), First Nations Information Governance Centre</li>
+        <li>Statement: [Investigation into the Grok chatbot](https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/s-d_260611/), Privacy Commissioner of Canada. Content note: sexual deepfakes</li>
+        <li>Video: [The golden rule for AI and personal data](https://www.youtube.com/watch?v=0Uk4uLjuEeY&t=2584s), Cynthia Bailey, CS 193T, 43:04 to 51:03 (8 min)</li>
+        <li>Paper: [Extracting Training Data from Large Language Models](https://arxiv.org/abs/2012.07805), Carlini et al.</li>
+        <li>Paper: [Apertus](https://aclanthology.org/2026.acl-long.2172/), an open model. Its makers say they left out websites that said no to AI</li>
+      </ul>
+      <p class="reading-group">Security, for Lab 3</p>
+      <ul>
+        <li>Video: [Red teaming and prompt injection](https://www.youtube.com/watch?v=8Ok6ZYILp2Q&t=2687s), Cynthia Bailey, CS 193T, 44:47 to the end (19 min)</li>
+        <li>Reading: [System Prompt Leakage](https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/), OWASP</li>
+        <li>Video: [How an API key leaks](https://www.youtube.com/watch?v=l07K2cdLofM&t=1794s), Cynthia Bailey, CS 193T, 29:54 to 42:20 (12 min)</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Reading: [How your personal information is handled at UBC](https://privacymatters.ubc.ca/yourdata)</li>
+        <li>Slides: [Lecture 8](https://web.stanford.edu/class/cs182/lectures/Lecture8.pdf), Rob Reich and Mehran Sahami, CS 182. Why removing names is not enough, and what differential privacy does</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>6</td>
     <td>[Transparency and accountability](slides/lec_06.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Video: [Saying you used AI, and model cards](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=2983s), Cynthia Bailey, CS 193T, 49:43 to the end (11 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (10)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>The introduction, and Chapter 3, "Arms Race", in [*Weapons of Math Destruction*](https://go.exlibris.link/1bf551Vs), Cathy O'Neil (UBC ebook): a teacher fired by a score, and colleges chasing a ranking</li>
+      </ul>
+      <p class="reading-group">Can we see inside?</p>
+      <ul>
+        <li>Paper: [Reasoning Models Don't Always Say What They Think](https://arxiv.org/abs/2505.05410), Chen et al., Anthropic</li>
+        <li>Paper: [Datasheets for Datasets](https://arxiv.org/abs/1803.09010), Gebru et al.</li>
+      </ul>
+      <p class="reading-group">Who is accountable?</p>
+      <ul>
+        <li>Database: [AI Incident Database](https://incidentdatabase.ai), real cases where AI went wrong</li>
+        <li>Reading: [Canada's national AI strategy](https://ised-isde.canada.ca/site/ised/en/artificial-intelligence-ecosystem/overview-canadas-national-artificial-intelligence-strategy), Government of Canada</li>
+        <li>Bills: [C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34) on online safety and [C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36) on privacy, with their current status, Parliament of Canada</li>
+        <li>Tool: [Algorithmic Impact Assessment](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html), Government of Canada</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Book: [*Clever Hans*](https://gutenberg.org/files/33936/33936-h/33936-h.htm), Oskar Pfungst (free online)</li>
+        <li>Paper: [Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs](https://pmc.ncbi.nlm.nih.gov/articles/PMC6219764/), Zech et al.</li>
+        <li>Slides: [Lecture 6](https://web.stanford.edu/class/cs182/lectures/Lecture6.pdf), Rob Reich and Mehran Sahami, CS 182. Five ways to audit an algorithm</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>7</td>
     <td>[What is "safety", and safe for whom?](slides/lec_07.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Video: [What is an AI agent made of?](https://www.youtube.com/watch?v=ho00IesajkY&t=1085s), Cynthia Bailey, CS 193T, 18:05 to 29:34 (11 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (10)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>Chapter 6, "State", in [*Atlas of AI*](https://go.exlibris.link/G4kdlBb0), Kate Crawford (UBC ebook)</li>
+      </ul>
+      <p class="reading-group">What could go wrong?</p>
+      <ul>
+        <li>Database: [MIT AI Risk Repository](https://airisk.mit.edu/risks)</li>
+        <li>Report: [International AI Safety Report 2026](https://arxiv.org/abs/2602.21012), Bengio et al. Start with the executive summary</li>
+        <li>Reading: [Top 10 for Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/), OWASP</li>
+      </ul>
+      <p class="reading-group">Two views on what matters most</p>
+      <ul>
+        <li>Book chapter: [Overview of Catastrophic AI Risks](https://www.aisafetybook.com/textbook/overview-of-catastrophic-ai-risks), *Introduction to AI Safety, Ethics, and Society*, Dan Hendrycks (free online)</li>
+        <li>Paper: [The TESCREAL bundle](https://firstmonday.org/ojs/index.php/fm/article/view/13636), Timnit Gebru and Émile Torres</li>
+      </ul>
+      <p class="reading-group">AI in health care</p>
+      <ul>
+        <li>Study summary: [AI in breast cancer screening, the MASAI trial](https://associationofbreastsurgery.org.uk/professionals/information-hub/publications/2026/interval-cancer-sensitivity-and-specificity-comparing-ai-supported-mammography-screening-with-standard-double-reading-without-ai-in-the-masai-study-a-randomised-controlled-non-inferiority-single-blinded-population-based-screening-accuracy-t), Gommers et al.</li>
+      </ul>
+      <p class="reading-group">A whole course on AI safety</p>
+      <ul>
+        <li>Slides, recordings and readings: [CS 120 Introduction to AI Safety](https://web.stanford.edu/class/cs120/), Max Lamparth, Stanford University</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Video: [Agent safety: what's the worst that could happen?](https://www.youtube.com/watch?v=ho00IesajkY&t=2513s), Cynthia Bailey, CS 193T, 41:53 to the end (17 min)</li>
+        <li>Article: [Faulty reward functions in the wild](https://openai.com/index/faulty-reward-functions/), OpenAI, with a video of the boat race</li>
+      </ul>
+      </details>
+    </td>
   </tr>
   <tr>
     <td>8</td>
     <td>[Keeping the social license](slides/lec_08.qmd)</td>
-    <td>To be announced</td>
+    <td>
+      <p class="reading-group">Pre-readings and videos</p>
+      <ul>
+        <li>Video: [What won't you hand over to AI?](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=2047s), Cynthia Bailey, CS 193T, 34:07 to 49:43 (16 min)</li>
+      </ul>
+      <details class="optional-reading">
+      <summary>Optional (14)</summary>
+      <p class="reading-group">Books</p>
+      <ul>
+        <li>The conclusion, "Power", in [*Atlas of AI*](https://go.exlibris.link/G4kdlBb0), Kate Crawford (UBC ebook)</li>
+        <li>Part One and Part Four in [*Enshittification*](https://go.exlibris.link/SqBGFMZg), Cory Doctorow (print book, Woodward Library), or his [free essay](https://pluralistic.net/2023/01/21/potemkin-ai/) on the same idea</li>
+      </ul>
+      <p class="reading-group">Rules for AI</p>
+      <ul>
+        <li>Reading: [AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), European Commission</li>
+        <li>Reading: [Canadian Artificial Intelligence Safety Institute](https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute), Government of Canada</li>
+        <li>Slides: [Lecture 17](https://web.stanford.edu/class/cs182/lectures/Lecture17.pdf), Rob Reich and Mehran Sahami, CS 182. Policy choices for the newest AI</li>
+      </ul>
+      <p class="reading-group">Who counts?</p>
+      <ul>
+        <li>Paper: [AI ethics: the case for including animals](https://link.springer.com/article/10.1007/s43681-022-00187-z), Peter Singer and Yip Fai Tse</li>
+        <li>Paper: [AI for One Welfare](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1645901/full), Foris, Sheng et al.</li>
+        <li>Reading: [The 3Rs](https://nc3rs.org.uk/who-we-are/3rs), NC3Rs. How animal research is reviewed</li>
+        <li>Paper: [Taking AI Welfare Seriously](https://arxiv.org/abs/2411.00986), Long, Sebo et al.</li>
+      </ul>
+      <p class="reading-group">Keep learning</p>
+      <ul>
+        <li>Report: [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report), Stanford University</li>
+        <li>Slides: [Artificial Intelligence, part 3](https://www.cs.ubc.ca/~kevinlb/teaching/cs430/lectures/Lect11-3.pdf), Kevin Leyton-Brown, CPSC 430, UBC. Creators, education, relationships, climate and more</li>
+        <li>Free course: [AI for All: Essentials for Canadians](https://canadians.ailiteracyforall.ca/), Amii. Good to share with family and friends</li>
+      </ul>
+      <p class="reading-group">After class</p>
+      <ul>
+        <li>Video: [What can go wrong after launch](https://www.youtube.com/watch?v=0Uk4uLjuEeY&t=992s), Cynthia Bailey, CS 193T, 16:32 to 43:04 (27 min)</li>
+        <li>Study summary: [Improving Third-Party Audits and Regulatory Compliance in India](https://www.povertyactionlab.org/evaluation/improving-third-party-audits-and-regulatory-compliance-india), J-PAL</li>
+      </ul>
+      </details>
+    </td>
   </tr>
 </table>
 
@@ -318,9 +562,6 @@ This course stands on the shoulder of many generous giants.
 - [Cynthia Bailey](https://profiles.stanford.edu/cynthia-bailey), Stanford University: *[CS 121 Equity and Governance for Artificial Intelligence](https://bulletin.stanford.edu/courses/cs-121)* and [*CS 193T Thinking with AI*](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/)
 - [Geoffrey Rockwell](https://apps.ualberta.ca/directory/person/grockwel), University of Alberta: *DH 510 Ethics of Artificial Intelligence*
 - [Kevin Leyton-Brown](https://www.cs.ubc.ca/~kevinlb/), UBC: *[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*
-
-Thank you to Joel, Cynthia, Geoffrey and Kevin for sharing their course materials. Some ideas also come from two courses with public websites:
-
 - Rob Reich and Mehran Sahami, Stanford University: *[CS 182 Ethics, Public Policy, and Technological Change](https://web.stanford.edu/class/cs182/)*
 - Max Lamparth, Stanford University: *[CS 120 Introduction to AI Safety](https://web.stanford.edu/class/cs120/)*
 

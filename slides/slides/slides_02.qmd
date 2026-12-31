@@ -116,7 +116,7 @@ Why would a company pick **this** name?
 :::::::
 
 ::: footer
-[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Kellogg et al. (2020), as discussed in [Sheng (2026)](https://open.library.ubc.ca/collections/ubctheses/24/items/1.0455818)
+[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Kellogg et al. (2020).
 :::
 
 ::: {.notes}
@@ -150,7 +150,7 @@ The photo is in the public domain.
 ::: {.incremental}
 - Some showed you two blurry words. Your typing helped turn old books and newspapers into digital text.
 - Then came photos from Google Street View. Your clicks helped improve Google Maps.
-- Researchers estimate that people have spent **819 million hours** on these puzzles. That is more than 90,000 years. At the US minimum wage, it is worth $6.1 billion.
+- Researchers estimate that people have spent **819 million hours** on these puzzles. That is more than 90,000 years. At $7.50 an hour, that is worth $6.1 billion.
 :::
 
 ::: {.fragment}
@@ -161,7 +161,7 @@ Did you know? Does it bother you?
 :::::::
 
 ::: footer
-[Searles et al. (2023)](https://arxiv.org/abs/2311.10911). History: [reCAPTCHA](https://en.wikipedia.org/wiki/ReCAPTCHA), Wikipedia, and [Cloudflare](https://www.cloudflare.com/learning/bots/how-captchas-work/). The 90,000 years is my own calculation. Pictures: [words](https://commons.wikimedia.org/wiki/File:Recaptcha.png) and [box](https://commons.wikimedia.org/wiki/File:CAPTCHA_-_I%27m_not_a_robot.png), Wikimedia Commons. Letters and street puzzle: made for this class. Street photo: Fraser Highway in Surrey, BC, [waferboard](https://commons.wikimedia.org/wiki/File:Fraser_Highway_at_88_Avenue_(6787369786).jpg), 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
+[Searles et al. (2025)](https://ndss-symposium.org/wp-content/uploads/usec25-21.pdf). History: [reCAPTCHA](https://en.wikipedia.org/wiki/ReCAPTCHA), Wikipedia, and [Cloudflare](https://www.cloudflare.com/learning/bots/how-captchas-work/). The 90,000 years is my own calculation. Pictures: [words](https://commons.wikimedia.org/wiki/File:Recaptcha.png) and [box](https://commons.wikimedia.org/wiki/File:CAPTCHA_-_I%27m_not_a_robot.png), Wikimedia Commons. Street photo: Fraser Highway in Surrey, BC, [waferboard](https://commons.wikimedia.org/wiki/File:Fraser_Highway_at_88_Avenue_(6787369786).jpg), 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
 :::
 
 ::: {.notes}
@@ -170,6 +170,8 @@ These puzzles are called reCAPTCHA. Google owns them.
 Some people think the clicks also trained self-driving cars. Google said in 2021 that they were only used for Google Maps.
 
 The hours count all the time spent on the puzzles, including the ones that only have a box to tick.
+
+The researchers did not count every puzzle. They assumed 100 million puzzles a day over about 14 years, and multiplied by the time one takes. So it is a rough estimate. They call $7.50 the US minimum wage, but the federal one is $7.25.
 
 The blurry words and the "not a robot" box are in the public domain.
 :::
@@ -246,7 +248,7 @@ Meta said it was to train AI models. It didn't say "to replace you".
 
 Staff could also ask to be left out completely, but Meta didn't say who would be approved.
 
-The photo is CC0, so it needs no licence in the footer.
+The photo is CC0.
 :::
 
 ## Can a company fire you and use AI instead? {style="font-size: 0.72em;"}
@@ -337,7 +339,7 @@ A study in Nigeria found that some people turned these small tasks into long-ter
 ![](images/book_atlas_of_ai.jpg){fig-alt="Book cover of Atlas of AI by Kate Crawford" width="88%"}
 ::::::
 :::::: {.column width="65%"}
-Mining and logging are [extractive industries]{.term tabindex="0" data-tip="An extractive industry takes something valuable out of the earth to sell it, such as gold, oil or wood. Here we ask if AI does the same with minerals, work and data."}. Kate Crawford says AI is one too:
+Mining and logging are [extractive industries]{.term .below tabindex="0" data-tip="An extractive industry takes something valuable out of the earth to sell it, such as gold, oil or wood. Here we ask if AI does the same with minerals, work and data."}. Kate Crawford says AI is one too:
 
 > "The creation of contemporary AI systems depends on exploiting energy and mineral resources from the planet, cheap labor, and data at scale."
 
@@ -395,7 +397,7 @@ Writers sued Anthropic, the company that makes Claude, for training on their boo
 
 ::: {.incremental}
 - **The judge said the training was allowed.** It was "exceedingly transformative", so it was [fair use]{.term tabindex="0" data-tip="Fair use is a rule in US law. It lets you use someone's work without permission in some cases, such as quoting a book in a review. Here the judge said training an AI on books can count too."}.
-- **But millions of the books were pirated copies.** That part was not allowed.
+- **But millions of the books were [pirated]{.term tabindex="0" data-tip="A pirated book is an illegal copy, shared without permission from the author or publisher."} copies.** That part was not allowed.
 - Anthropic agreed to pay **$1.5 billion**, about $3,000 for each book, before legal fees. It didn't admit it did anything wrong. A judge approved the deal in July 2026.
 :::
 
@@ -1157,7 +1159,7 @@ Reporters described the post as a joke. Musk also runs SpaceX, a rocket company.
 
 The 1.5% is all data centres, not only AI. It includes Netflix and your email.
 
-The photo is CC0, so it needs no licence in the footer.
+The photo is CC0.
 :::
 
 ## (Bonus Slide) Where does it go when we throw it away? {style="font-size: 0.74em;"}

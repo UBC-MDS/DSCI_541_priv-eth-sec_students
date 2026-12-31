@@ -271,6 +271,64 @@ body.home #title-block-header .quarto-title-banner {
   background-position: right center;
 }
 
+/* Under the title on the home page: a larger subtitle, then a quieter line with Sky's name */
+body.home .quarto-title-banner .subtitle {
+  font-size: clamp(1.45rem, 1.1rem + 1.3vw, 2rem);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.quarto-title-banner .subtitle .instructor {
+  display: block;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+
+#title-block-header .quarto-title-banner .subtitle .instructor a {
+  white-space: nowrap;
+  text-decoration: underline 1px !important;
+  text-underline-offset: 4px;
+}
+
+/* "What you hand in" on a phone: each row becomes a small block, so the page never scrolls sideways */
+@media (max-width: 767px) {
+  .hand-in :is(table, tbody, td) { display: block; }
+  .hand-in :is(thead, colgroup) { display: none; }
+
+  .hand-in tr {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+    padding: 0.7rem 0.5rem;
+    border-bottom: 1px solid var(--tang-line, #dee2e6);
+  }
+
+  .hand-in td {
+    padding: 0.1rem 0;
+    border: 0;
+  }
+
+  .hand-in td:nth-child(1) { width: 100%; font-weight: 600; }
+  .hand-in td:nth-child(5) { width: 100%; }
+  .hand-in td:nth-child(2)::before { content: "Week: "; }
+  .hand-in td:nth-child(5)::before { content: "Deadline: "; }
+}
+
+/* On a phone, the ? bubbles open along the bottom of the screen, so they are never cut off
+   and don't make the page wider than the screen */
+@media (max-width: 767px) {
+  .term::before,
+  .spot::before {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    width: auto;
+    max-width: none;
+    transform: none !important;
+  }
+}
+
 /* On a phone the art would sit behind the title */
 @media (max-width: 767px) {
   #title-block-header .quarto-title-banner,
