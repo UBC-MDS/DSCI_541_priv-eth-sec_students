@@ -8,6 +8,7 @@ project:
     - overview.qmd
     - slides/*.qmd
     - "slides/slides/slides_01.qmd"
+    - "slides/slides/slides_02.qmd"
 
 website:
   title: "DSCI 541: Privacy, Ethics, and Security"
@@ -34,6 +35,7 @@ website:
       contents:
         - slides/lecture.qmd
         - slides/lec_01.qmd
+        - slides/lec_02.qmd
 
 format:
   tang-html:

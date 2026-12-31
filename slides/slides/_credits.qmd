@@ -3,3 +3,4 @@ Some slides and activities are adapted from:
 - Joel Ostblom and other UBC MDS instructors, earlier versions of *DSCI 541*
 - Cynthia Bailey, *CS 121 Equity and Governance for Artificial Intelligence* and *CS 193T Thinking with AI*, Stanford University
 - Geoffrey Rockwell, *DH 510 Ethics of Artificial Intelligence*, University of Alberta (2026)
+- Kevin Leyton-Brown, *CPSC 430 Computers and Society*, University of British Columbia

@@ -4,4 +4,6 @@ description: 'What is AI made of, and who pays for it?'
 description-short: 'What is AI made of? We follow the data, the workers, the minerals, the water and the energy behind it. Who benefits, and who gets hurt?'
 ---
 
-Slides coming soon.
+## Slides
+
+{{< revealjs "slides/slides_02.html" height="600px" class="ratio ratio-16x9" >}}

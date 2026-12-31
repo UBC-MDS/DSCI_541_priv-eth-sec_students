@@ -80,11 +80,11 @@ Quoted from CIFAR, [Indigenous Perspectives in AI](https://learning-s-site-12cb.
 :::
 
 
-## This course stands on the shoulder of many giants, THANK YOU!! {style="font-size: 0.8em;"}
+## This course stands on the shoulder of many giants, THANK YOU!! {style="font-size: 0.68em;"}
 
 
 ::::: {.columns style="text-align: center;"}
-::: {.column width="33%"}
+::: {.column width="25%"}
 ![](images/joel_ostblom.png){.portrait fig-alt="Portrait of Joel Ostblom"}
 
 **[Joel Ostblom](https://joelostblom.com)**
@@ -94,7 +94,7 @@ Adjunct Professor, Master of Data Science, UBC
 *DSCI 541 Privacy, Ethics, and Security: 2021-2024*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 ![](images/cynthia_bailey.jpg){.portrait fig-alt="Portrait of Cynthia Bailey"}
 
 **[Cynthia Bailey](https://profiles.stanford.edu/cynthia-bailey)**
@@ -104,7 +104,7 @@ Senior Lecturer of Computer Science, Stanford University
 *[CS 121 Equity and Governance for Artificial Intelligence](https://bulletin.stanford.edu/courses/cs-121)*<br>*[CS 193T Thinking with AI](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/)*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 ![](images/geoffrey_rockwell.jpg){.portrait fig-alt="Portrait of Geoffrey Rockwell"}
 
 **[Geoffrey Rockwell](https://apps.ualberta.ca/directory/person/grockwel)**
@@ -113,10 +113,20 @@ Professor of Philosophy and Digital Humanities, University of Alberta<br>Canada 
 
 *DH 510 Ethics of Artificial Intelligence*
 :::
+
+::: {.column width="25%"}
+![](images/kevin_leyton_brown.jpg){.portrait fig-alt="Portrait of Kevin Leyton-Brown"}
+
+**[Kevin Leyton-Brown](https://www.cs.ubc.ca/~kevinlb/)**
+
+Professor of Computer Science, UBC<br>Canada CIFAR AI Chair
+
+*[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*
+:::
 :::::
 
 ::: footer
-Photos: UBC Statistics, Stanford University, Amii
+Photos: UBC Statistics, Stanford University, Amii, UBC Computer Science
 :::
 
 
@@ -1050,9 +1060,6 @@ Texas: [Inside Higher Ed](https://www.insidehighered.com/admissions/article/2020
 
 - [ ] Read the syllabus on the course website
 - [ ] Join PrairieLearn and iClicker
-- [ ] Pick one AI tool you already use, and open its privacy page. Bring:
-    - one opportunity and one worry
-    - your guess: **what is it made of?**
 
 If you want to read more about the 5 ethical framework: Videos, readings and critics are under Lecture 1 in the [syllabus](../../index.html){target="_blank"}.
 

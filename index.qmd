@@ -317,6 +317,12 @@ This course stands on the shoulder of many generous giants.
 - [Joel Ostblom](https://joelostblom.com), UBC: earlier versions of *DSCI 541*, with contributions from other MDS instructors
 - [Cynthia Bailey](https://profiles.stanford.edu/cynthia-bailey), Stanford University: *[CS 121 Equity and Governance for Artificial Intelligence](https://bulletin.stanford.edu/courses/cs-121)* and [*CS 193T Thinking with AI*](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/)
 - [Geoffrey Rockwell](https://apps.ualberta.ca/directory/person/grockwel), University of Alberta: *DH 510 Ethics of Artificial Intelligence*
+- [Kevin Leyton-Brown](https://www.cs.ubc.ca/~kevinlb/), UBC: *[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*
+
+Thank you to Joel, Cynthia, Geoffrey and Kevin for sharing their course materials. Some ideas also come from two courses with public websites:
+
+- Rob Reich and Mehran Sahami, Stanford University: *[CS 182 Ethics, Public Policy, and Technological Change](https://web.stanford.edu/class/cs182/)*
+- Max Lamparth, Stanford University: *[CS 120 Introduction to AI Safety](https://web.stanford.edu/class/cs120/)*
 
 **Organizations and researchers**
 
