@@ -95,6 +95,16 @@ Adjunct Professor, Master of Data Science, UBC
 :::
 
 ::: {.column width="25%"}
+![](images/kevin_leyton_brown.jpg){.portrait fig-alt="Portrait of Kevin Leyton-Brown"}
+
+**[Kevin Leyton-Brown](https://www.cs.ubc.ca/~kevinlb/)**
+
+Professor of Computer Science, UBC<br>Canada CIFAR AI Chair
+
+*[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*
+:::
+
+::: {.column width="25%"}
 ![](images/cynthia_bailey.jpg){.portrait fig-alt="Portrait of Cynthia Bailey"}
 
 **[Cynthia Bailey](https://profiles.stanford.edu/cynthia-bailey)**
@@ -113,20 +123,10 @@ Professor of Philosophy and Digital Humanities, University of Alberta<br>Canada 
 
 *DH 510 Ethics of Artificial Intelligence*
 :::
-
-::: {.column width="25%"}
-![](images/kevin_leyton_brown.jpg){.portrait fig-alt="Portrait of Kevin Leyton-Brown"}
-
-**[Kevin Leyton-Brown](https://www.cs.ubc.ca/~kevinlb/)**
-
-Professor of Computer Science, UBC<br>Canada CIFAR AI Chair
-
-*[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*
-:::
 :::::
 
 ::: footer
-Photos: UBC Statistics, Stanford University, Amii, UBC Computer Science
+Photos: UBC Statistics, UBC Computer Science, Stanford University, Amii
 :::
 
 
