@@ -91,7 +91,7 @@ The player who climbed out was William Schlumberger, in Baltimore.
 The engraving has no known copyright.
 :::
 
-## Amazon borrowed the name: Mechanical Turk {style="font-size: 0.64em;"}
+## Amazon borrowed the name: Mechanical Turk {style="font-size: 0.61em;"}
 
 ::::::: {.columns}
 :::::: {.column width="27%"}
@@ -103,12 +103,9 @@ In 2005, Amazon opened **Amazon Mechanical Turk (MTurk)**. You post a small task
 > "artificial artificial intelligence"
 
 ::: {.incremental}
-- A study in Nigeria found that people turned small online tasks like these into long-term work. On MTurk, if your work is rejected, there is very little you can do about it.
-- At one point it had more than 500,000 workers. Amazon closed it on September 30, 2026.
-:::
-
-::: {.fragment}
-Why would a company pick **this** name?
+- On MTurk, if your work is rejected, there is very little you can do about it. Most workers earned less than the US minimum wage.
+- However, a study in Nigeria found that people turned small online tasks like these into long-term work. The researchers say critics often use **Western** ideas of what a good job looks like, without asking the workers who actually do the work. Who gets to say if a job is good?
+- At one point MTurk had more than 500,000 workers. Amazon closed it on September 30, 2026.
 :::
 
 ::::::
@@ -121,7 +118,7 @@ MTurk workers are the ones who labeled the photos in [ImageNet](https://www.imag
 ::::
 
 ::: footer
-[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Kellogg et al. (2020). ImageNet: [Deng et al. (2009)](https://doi.org/10.1109/CVPR.2009.5206848), [Russakovsky et al. (2015)](https://arxiv.org/abs/1409.0575).
+[CNBC](https://www.cnbc.com/2026/08/25/amazon-service-that-jeff-bezos-called-artificial-ai-is-shutting-down.html), August 25, 2026. Photo: [James Duncan Davidson](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg), 2005. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). [Hara et al. (2018)](https://arxiv.org/abs/1712.05796). Kellogg et al. (2020)<br>ImageNet: [Deng et al. (2009)](https://doi.org/10.1109/CVPR.2009.5206848), [Russakovsky et al. (2015)](https://arxiv.org/abs/1409.0575).
 :::
 
 ::: {.notes}
@@ -130,6 +127,8 @@ My own story: I used MTurk too, in my PhD, to ask people which cow walks worse.
 Only if someone asks about pay: we paid above the platform average, and never rejected any work. That didn't fix the bigger problems with the platform.
 
 The 500,000 is Amazon's own number.
+
+The pay study: the median was about US$2 an hour, and only 4% of workers earned more than $7.25, the US federal minimum wage. The average requester paid more than $11, but the low-paying ones posted much more work.
 :::
 
 ## Have you ever worked for an AI company for free? {style="font-size: 0.72em;"}
@@ -318,7 +317,7 @@ OpenAI said this work is a necessary step to keep harmful content out. Can we ma
 ::: {.notes}
 Sama says it was never told that its work fell short.
 
-A study in Nigeria found that some people turned these small tasks into long-term work. Who gets to say if a job is good? See the bonus slides.
+A study in Nigeria found that some people turned these small tasks into long-term work.
 :::
 
 # What else does AI need?
@@ -345,43 +344,40 @@ Not everyone agrees. What do **you** think?
 Crawford, *Atlas of AI* (2021), page 15
 :::
 
-## What goes into AI? {style="font-size: 0.74em;"}
+## What goes into AI? {style="font-size: 0.9em;"}
 
 ::::: {style="width:82%; margin:0 auto;"}
 ![](images/lec02_three_icons.png){.nostretch style="max-width:100%; margin:0;" fig-alt="Three pictures side by side. Seven smiling people: people's data. Many small blue figures: people's work. A painted globe: the planet" width="100%"}
 
 ::: {style="margin-top:-0.9em; display:grid; grid-template-columns:repeat(3,1fr); gap:0 1em; text-align:center;"}
 :::: {}
-Words, pictures, clicks
+Words, pictures, arts
 ::::
 
 :::: {}
-Labelling, checking, writing
+Labelling, checking, clicking
 ::::
 
 :::: {}
-Electricity, water, minerals
+Limited natural resources, water, minerals
 ::::
 :::
 :::::
 
-::: {.fragment}
-For each one, let's ask:
-
-1. What does AI **use**, and where does it come from?
-2. Were the people there **asked**?
-3. Who **benefits**?
-:::
 
 ::: footer
 Pictures: Canva
 :::
 
-## Whose words trained it? {style="font-size: 0.72em;"}
+## Whose words trained it? {style="font-size: 0.64em;"}
 
 ::::::: {.columns}
 :::::: {.column width="42%"}
 ![](images/lec02_npr_headline.jpg){fig-alt="NPR headline, September 5, 2025: Anthropic settles with authors in first-of-its-kind AI copyright infringement lawsuit" width="100%"}
+
+![](images/lec02_book_cutting_1928.jpg){fig-alt="Black and white photo from 1928: a worker cuts stacks of books with a large machine, with strips of cut paper on the floor" width="100%"}
+
+[Cutting books in a print shop in 1928. This is not Anthropic.]{style="font-size: 0.72em;"}
 ::::::
 :::::: {.column width="56%"}
 Writers sued Anthropic, the company that makes Claude, for training on their books.
@@ -390,6 +386,7 @@ Writers sued Anthropic, the company that makes Claude, for training on their boo
 - **The judge said the training was allowed.** It was "exceedingly transformative", so it was [fair use]{.term tabindex="0" data-tip="Fair use is a rule in US law. It lets you use someone's work without permission in some cases, such as quoting a book in a review. Here the judge said training an AI on books can count too."}.
 - **But millions of the books were [pirated]{.term tabindex="0" data-tip="A pirated book is an illegal copy, shared without permission from the author or publisher."} copies.** That part was not allowed.
 - Anthropic agreed to pay **$1.5 billion**, about $3,000 for each book, before legal fees. It didn't admit it did anything wrong. A judge approved the deal in July 2026.
+- Anthropic also bought **millions of print books**. Anthropic hired other companies to cut them apart and scanned the pages, so that they can use those as training data, then they threw the paper away. The judge said this was allowed.
 :::
 
 ::: {.fragment}
@@ -400,11 +397,14 @@ You learned to write by reading other people's books. Is it **different** when a
 :::::::
 
 ::: footer
-[NPR](https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai), September 2025. [Authors Guild](https://authorsguild.org/?p=47189), July 2026. [BetaNews](https://betanews.com/article/anthropic-copyright-settlement-approved/), 2026. The case is Bartz v. Anthropic
+[NPR](https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai), September 2025. [Authors Guild](https://authorsguild.org/?p=47189), July 2026. [BetaNews](https://betanews.com/article/anthropic-copyright-settlement-approved/), 2026. [Court ruling](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf), Bartz v. Anthropic, June 2025. Photo: [Agence Rol](https://commons.wikimedia.org/wiki/File:Le_massicot_%C3%A0_double_tranchant_(dans_une_imprimerie)_-_btv1b531953110.jpg), 1928, cropped
 :::
 
 ::: {.notes}
 This is one US judge. Many other cases are still open.
+
+Were any of the books the last copy? Nobody outside the company knows. Some news stories worry about it. 
+
 :::
 
 ## iClicker: How much water does AI use? {style="font-size: 0.66em;"}
@@ -460,10 +460,10 @@ Numbers: [OpenAI](https://openai.com/index/how-much-water-and-electricity-does-a
 :::
 
 ::: {.notes}
-This is also for a typical (median) question, 0.33 Wh. The dryer is an electric one.
+This is also for a typical (median) question, 0.33 watt-hour. The dryer is an electric one.
 :::
 
-## Typical, or average? {style="font-size: 0.72em;"}
+## Typical, or average?
 
 Those charts used the **typical** question. OpenAI also gave us the average, from the same questions in July 2026:
 
@@ -474,18 +474,13 @@ Those charts used the **typical** question. OpenAI also gave us the average, fro
 </div>
 ```
 
-Heating one bath is like asking about 13,000 typical questions, or 1,500 average ones.
-
 ::: {.fragment}
 Why is the average almost **9 times** bigger? Which one would you put in the news?
 :::
 
-::: {.fragment}
-From March to July 2026, the electricity for OpenAI's average question fell by **27%**.
-:::
 
 ::: footer
-[OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), December 2026, reporting on itself. Bath: 4.4 kWh, to heat 150 litres from 15 to 40 °C. Geoffrey Rockwell, DH 510, gives 3 to 5 kWh. Bath and number of questions: my own calculation
+[OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), December 2026, reporting on itself. 
 :::
 
 ::: {.notes}
@@ -493,74 +488,36 @@ A few people use it for long, hard tasks, and they pull the average up. The medi
 
 OpenAI chose the median for its headline. Google also gave a median: 0.24 Wh.
 
-The data covers a bit more than a quarter of the computers OpenAI uses to answer questions. An outside expert checked the method, but didn't see the data.
-:::
-
-## One shower, four answers {style="font-size: 0.7em;"}
-
-Back to our shower. How many questions is it? It depends on who is counting, and **what** they count:
-
-```{=html}
-<div style="display:grid; grid-template-columns:repeat(4,1fr); gap:0 1em; text-align:center; align-items:end; margin-top:0.3em;">
-<div title="OpenAI, typical question: <strong>30 million</strong> questions"><div style="width:170.0px; height:170.0px; min-width:2px; min-height:2px; background:#6fa8a0; margin:0 auto;"></div></div>
-<div title="Google, typical question: 230,000 questions"><div style="width:14.9px; height:14.9px; min-width:2px; min-height:2px; background:#6fa8a0; margin:0 auto;"></div></div>
-<div title="OpenAI, average question: 5,500 to 10,500 questions"><div style="width:3.2px; height:3.2px; min-width:2px; min-height:2px; background:#6fa8a0; margin:0 auto;"></div></div>
-<div title="Mistral, one page answer: 1,300 questions"><div style="width:1.1px; height:1.1px; min-width:2px; min-height:2px; background:#6fa8a0; margin:0 auto;"></div></div>
-<div style="align-self:start; line-height:1.25;"><strong>30 million</strong> questions<br><span style="font-size:0.8em;"><strong>OpenAI, typical question</strong><br>Water at the data centre</span></div>
-<div style="align-self:start; line-height:1.25;">230,000 questions<br><span style="font-size:0.8em;"><strong>Google, typical question</strong><br>Water at the data centre</span></div>
-<div style="align-self:start; line-height:1.25;">5,500 to 10,500 questions<br><span style="font-size:0.8em;"><strong>OpenAI, average question</strong><br>Water to make the electricity</span></div>
-<div style="align-self:start; line-height:1.25;">1,300 questions<br><span style="font-size:0.8em;"><strong>Mistral, one page answer</strong><br>More steps, such as making the servers</span></div>
-</div>
-```
-
-::: {.fragment}
-All of these can be true at the same time, and please keep showering. Who should decide what gets **counted**?
-:::
-
-::: footer
-[OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), 2026, US only for the electricity. [Google](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference/), 2025. [Mistral](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai), 2025. Shower and first number: OpenAI. The others: my own calculation.<br>The size of each square is to scale
-:::
-
-::: {.notes}
-Water for one question: 0.002 mL (OpenAI, a sesame seed), 0.26 mL (Google, 5 drops), 5.7 to 11 mL (OpenAI, electricity), 45 mL (Mistral).
-
-The 11 mL includes water that evaporates behind hydropower dams, and the 5.7 mL doesn't. OpenAI says the truth is probably in between.
-
-All three are companies counting their own water. They didn't count the same things, so we can't use this to say which AI is better.
-
-Some data centres use the same water again and again. That saves water there, but it can need more electricity.
+The data covers a bit more than a quarter of the computers OpenAI uses at inference time. An outside expert checked the method, but didn't see the data.
 :::
 
 ## What did OpenAI leave out? {style="font-size: 0.8em;"}
 
-OpenAI tells us this itself, on the same page. Its numbers don't count:
+Those are **inference**-time water and electricity numbers, for the *middle* (median) ChatGPT or Codex query! They leave out:
 
 ::: {.incremental}
 - **Training** the AI, before anybody can ask it a question
 - **Building** the data centres, and making the chips
-- Questions that come from other companies' apps
 - What a data centre does to the **town** next to it
+- The **heavy users**: the *average* query uses about 9× more electricity than the middle one
+- The **power plant's** water: about 450× more than the "sesame seed" used onsite
+- The **total**: OpenAI doesn't say how many queries it answers in total
+- API usage: OpenAI doesn't count the electricity and water used by other apps that send queries through API
 :::
 
-::: {.fragment}
-For one new model, OpenAI says training works out to about **2.4 Wh** for each question asked so far. A typical question uses 0.33 Wh. The 2.4 goes down every time somebody asks another question.
-:::
-
-::: {.fragment}
-So the small numbers are true, and they are one part of the story. Let's look at the other parts.
-:::
 
 ::: footer
 [OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), December 2026
 :::
 
 ::: {.notes}
-Because the 2.4 Wh keeps changing, OpenAI says not to add it to the other numbers.
+- One flagship model's pretraining came to 2.43 Wh per query, about 7 times the 0.33 Wh median. That figure shrinks as the model answers more queries. Post-training and fine-tuning aren't counted at all
 
-It is only for pretraining, the biggest part of training. It was counted up to October 7, 2026.
-
-The data covers a bit more than a quarter of the computers OpenAI uses to answer questions.
+- Training: OpenAI estimates pretraining for one model at 2.43 Wh per query, but keeps it out of the headline. Fine-tuning isn't counted at all.
+- Heavy users: median 0.33 Wh, mean 2.9 Wh. 
+- Power plant water: median 0.91 mL, U.S. sites only, vs 0.002 mL onsite. It is in the report, but not in the sesame seed comparison.
 :::
+
 
 ## How much electricity and water does it take to train an AI? {style="font-size: 0.8em;"}
 
@@ -580,8 +537,8 @@ GPT-3 was trained in 2020, and Grok 4 in 2025. How much more do you think Grok 4
 
 ```{=html}
 <div style="display:grid; grid-template-columns:6em 1fr; gap:0.35em 0.8em; align-items:center; margin:0.4em 0;">
-<div>GPT-3</div><div title="700,000 litres, about 4,700 baths" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:0.06%; min-width:2px; height:1.2em; background:#6fa8a0; border-radius:0 4px 4px 0;"></div><div>700,000 litres, about 4,700 baths</div></div>
-<div>Grok 4</div><div title="750 million litres, about <strong>5 million baths</strong>" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:58%; min-width:2px; height:1.2em; background:#6fa8a0; border-radius:0 4px 4px 0;"></div><div>750 million litres, about <strong>5 million baths</strong></div></div>
+<div>GPT-3</div><div title="700,000 litres, about 12,000 showers" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:0.05%; min-width:2px; height:1.2em; background:#6fa8a0; border-radius:0 4px 4px 0;"></div><div>700,000 litres, about 12,000 showers</div></div>
+<div>Grok 4</div><div title="750 million litres, about <strong>12.5 million showers</strong>" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:46%; min-width:2px; height:1.2em; background:#6fa8a0; border-radius:0 4px 4px 0;"></div><div>750 million litres, about <strong>12.5 million showers</strong></div></div>
 </div>
 ```
 :::
@@ -591,7 +548,7 @@ That is **240 times** more electricity. It is as much energy as a town of 4,000 
 :::
 
 ::: footer
-GPT-3: [Li et al.](https://arxiv.org/html/2304.03271v5) Grok 4: [Epoch AI](https://epoch.ai/data-insights/grok-4-training-resources), 2025, an outside estimate. One bath is 150 litres. Bars are drawn to scale. Inspired by Geoffrey Rockwell, DH 510
+GPT-3: [Li et al.](https://arxiv.org/html/2304.03271v5) Grok 4: [Epoch AI](https://epoch.ai/data-insights/grok-4-training-resources), 2025, an outside estimate. One shower is 60 litres, as on OpenAI's chart. Showers: my own calculation. Bars are drawn to scale. Inspired by Geoffrey Rockwell, DH 510
 :::
 
 ::: {.notes}
@@ -602,155 +559,8 @@ The introduction on Epoch AI's page says 1.2 billion litres, but its chart and i
 The water is what the data centre used for cooling. If you also count the water used to make the electricity, GPT-3 goes up to 5.4 million litres.
 :::
 
-## Training: how much greenhouse gas? {style="font-size: 0.7em;"}
 
-Tonnes of CO2 equivalent. Look at **who counted**:
-
-```{=html}
-<div style="display:grid; grid-template-columns:15em 1fr; gap:0.3em 0.8em; align-items:center; margin:0.4em 0; line-height:1.2;">
-<div>GPT-3, 2020<br><span style="font-size:0.75em;">outside estimate</span></div><div title="GPT-3, 2020: 588" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:0.27%; min-width:2px; height:1.2em; background:#8f5140; border-radius:0 4px 4px 0;"></div><div>588</div></div>
-<div>Llama 3.1 405B, 2024<br><span style="font-size:0.75em;">Meta counted it</span></div><div title="Llama 3.1 405B, 2024: 8,930" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:4.17%; min-width:2px; height:1.2em; background:#8f5140; border-radius:0 4px 4px 0;"></div><div>8,930</div></div>
-<div>Mistral Large 2, 2025<br><span style="font-size:0.75em;">Mistral, checked by two outside firms</span></div><div title="Mistral Large 2, 2025: 20,400, with the servers and 18 months of use" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:9.52%; min-width:2px; height:1.2em; background:#8f5140; border-radius:0 4px 4px 0;"></div><div>20,400, with the servers and 18 months of use</div></div>
-<div>Grok 4, 2025<br><span style="font-size:0.75em;">outside estimate, Stanford</span></div><div title="Grok 4, 2025: 72,816" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:33.98%; min-width:2px; height:1.2em; background:#8f5140; border-radius:0 4px 4px 0;"></div><div>72,816</div></div>
-<div>Grok 4, 2025<br><span style="font-size:0.75em;">outside estimate, Epoch AI</span></div><div title="Grok 4, 2025: about 150,000" style="display:flex; align-items:center; gap:0.6em;"><div style="flex:none; width:70.00%; min-width:2px; height:1.2em; background:#8f5140; border-radius:0 4px 4px 0;"></div><div>about 150,000</div></div>
-</div>
-```
-
-::: {.fragment}
-One American makes about 18 tonnes a year. So training Grok 4 is like a whole year for **4,000 to 8,000 Americans**.
-:::
-
-::: {.fragment}
-Two teams looked at the same AI, and one number is **twice** the other. What would you ask them?
-:::
-
-::: footer
-GPT-3, Grok 4 and one American: [Stanford AI Index](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf), 2026. [Meta](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md), 2024. [Mistral](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai), 2025. [Epoch AI](https://epoch.ai/data-insights/grok-4-training-resources), 2025. Number of Americans: my own calculation
-:::
-
-::: {.notes}
-They didn't all count the same things, so this isn't a ranking.
-
-Meta also reports 0 tonnes for Llama, because it buys as much renewable electricity as it uses. The 8,930 is for the electricity grid where the training happened.
-
-Mistral's number is the only one here checked by outside firms, Resilio and Hubblo. It also says 281,000 cubic metres of water, about 1.9 million baths.
-:::
-
-## What about building it, and cooling it? {style="font-size: 0.72em;"}
-
-Google studied its own AI chips. Where do their greenhouse gases come from?
-
-```{=html}
-<div style="display:grid; grid-template-columns:13em 1fr; gap:0.3em 0.8em; align-items:center; margin:0.4em 0; line-height:1.2;">
-<div>Electricity to run them</div><div title="Electricity to run them: <strong>70 to 90%</strong>" style="display:flex; align-items:center;"><div style="flex:none; width:49.0%; height:1.2em; background:#6fa8a0;"></div><div style="flex:none; width:14.0%; height:1.2em; background:#6fa8a0; opacity:0.45; border-radius:0 4px 4px 0;"></div><div style="margin-left:0.6em;"><strong>70 to 90%</strong></div></div>
-<div>Making the machines</div><div title="Making the machines: under 25%" style="display:flex; align-items:center;"><div style="flex:none; width:0.0%; height:1.2em; background:#6fa8a0;"></div><div style="flex:none; width:17.5%; height:1.2em; background:#6fa8a0; opacity:0.45; border-radius:0 4px 4px 0;"></div><div style="margin-left:0.6em;">under 25%</div></div>
-<div>Building the data centre</div><div title="Building the data centre: under 5%" style="display:flex; align-items:center;"><div style="flex:none; width:0.0%; height:1.2em; background:#6fa8a0;"></div><div style="flex:none; width:3.5%; height:1.2em; background:#6fa8a0; opacity:0.45; border-radius:0 4px 4px 0;"></div><div style="margin-left:0.6em;">under 5%</div></div>
-</div>
-```
-
-::: {.incremental}
-- **Building:** a small share can still be a big number. Building data centres made 2.3 million tonnes for Google in 2025, about a year for 130,000 Americans.
-- **Cooling:** it takes about 7% of the electricity in the most efficient data centres, and more than 30% in others.
-- **Water:** Google used 41 billion litres in 2025, about 270 million baths. That is **34% more** than in 2024.
-:::
-
-::: {.fragment}
-I couldn't find a good number for the water and electricity it takes to **build** a data centre. Why do you think that is?
-:::
-
-::: footer
-Chips: [Schneider et al.](https://arxiv.org/abs/2502.01671), Google, 2025. Building and water: [Google](https://sustainability.google/files/google-2026-environmental-report.pdf), 2026, reporting on itself. Cooling: [International Energy Agency](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai), 2025. Baths and Americans: my own calculation
-:::
-
-::: {.notes}
-The light part of each bar shows the range.
-
-Google's building and water numbers are for everything it does, such as Search and YouTube, not only AI. The water includes its offices.
-:::
-
-## Where does the electricity come from? {style="font-size: 0.65em;"}
-
-**Today**, for all the data centres in each country:
-
-```{=html}
-<div style="display:grid; grid-template-columns:7em 1fr; gap:0.35em 0.8em; align-items:center; margin:0.4em 0;">
-<div><strong>China</strong></div><div style="display:flex; gap:2px;"><div title="Coal: about 70%" style="width:70%; line-height:1.15;"><div style="height:1.5em; background:#257de0;"></div><span style="font-size:0.8em;">Coal<br>about 70%</span></div><div title="Renewables: about 20%" style="width:20%; line-height:1.15;"><div style="height:1.5em; background:#00b894;"></div><span style="font-size:0.8em;">Renewables<br>about 20%</span></div><div title="Nuclear: about 10%" style="width:10%; line-height:1.15;"><div style="height:1.5em; background:#f2a600;"></div><span style="font-size:0.8em;">Nuclear<br>about 10%</span></div></div>
-<div><strong>United States</strong></div><div style="display:flex; gap:2px;"><div title="Coal: about 15%" style="width:15%; line-height:1.15;"><div style="height:1.5em; background:#257de0;"></div><span style="font-size:0.8em;">Coal<br>about 15%</span></div><div title="Gas: over 40%" style="width:41%; line-height:1.15;"><div style="height:1.5em; background:#f47230;"></div><span style="font-size:0.8em;">Gas<br>over 40%</span></div><div title="Renewables: 24%" style="width:24%; line-height:1.15;"><div style="height:1.5em; background:#00b894;"></div><span style="font-size:0.8em;">Renewables<br>24%</span></div><div title="Nuclear: about 20%" style="width:20%; line-height:1.15;"><div style="height:1.5em; background:#f2a600;"></div><span style="font-size:0.8em;">Nuclear<br>about 20%</span></div></div>
-</div>
-```
-
-::: {.fragment}
-**What's changing:**
-:::
-
-::: {.incremental}
-- China now asks new data centres to get 80% of their electricity from renewables, such as wind and solar.
-- In 2025, more than 80% of the new power capacity China built was renewable. In the US, it was 60%.
-- Ulanqab, a windy city in Inner Mongolia, is becoming an AI hub. The government says **67%** of the city's power is green. Alibaba Cloud's data centre there gets about 45%.
-- By 2030, about **half** of the electricity may still come from coal in China, and about 60% from gas in the US.
-:::
-
-::: {.fragment}
-Who is ahead? Does it change if you look at today, at 2030, or at **one city**?
-:::
-
-::: footer
-Chart: [International Energy Agency](https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai), 2025. 80% rule: [Oxford Institute for Energy Studies](https://www.oxfordenergy.org/wpcms/wp-content/uploads/2026/02/Comment-The-China-data-centre-advantage.pdf), 2026. New power: [Inside Climate News](https://insideclimatenews.org/news/02112026/china-renewable-energy-data-centers/), 2026. Ulanqab: [National Energy Administration](https://www.nea.gov.cn/20261023/ca152c25b4c34f549ab4a9d5d138b0b8/c.html) and [21jingji](https://www.21jingji.com/article/20260814/herald/f37641535c2a2ec3708b7d7c96342479.html), 2026, in Chinese. 2030: IEA forecast, in the [Taipei Times](https://www.taipeitimes.com/News/world/archives/2026/11/20/2003868084), 2026
-:::
-
-::: {.notes}
-The 80% is a target. Data centres in China mostly use the normal grid, and they can also buy green certificates to reach it. We don't have a measured number for how many reach it.
-
-China also uses a very small amount of gas, too small to show.
-
-Ulanqab: the 67% is for the whole city, and the page doesn't say if it means the power it makes or the power it uses. DeepSeek plans a very big data centre there. I found no source that says Chinese AI models are mostly trained on renewables.
-
-2030 is a forecast. The rest of China's would be mostly renewables, with some nuclear.
-
-New power in 2025: about 540 GW in China, and 54 GW in the US. This is for the whole country, not only data centres.
-
-Clean electricity and using less electricity are two different things. This slide is only about the first one.
-:::
-
-## iClicker: Which one heats the planet the most? {style="font-size: 0.74em;"}
-
-- \(A) Cars and vans
-- \(B) Farming animals for meat, milk and eggs
-- \(C) All the world's data centres
-
-::: {.fragment}
-```{=html}
-<div style="display:grid; grid-template-columns:7.5em 1fr; gap:0.45em 0.8em; align-items:center; margin:0.6em 0;">
-<div>Farm animals</div><div style="display:flex; align-items:center; gap:0.6em;"><div style="width:68%; height:1.3em; background:#8f5140;"></div>6.2 billion tonnes</div>
-<div>Cars and vans</div><div style="display:flex; align-items:center; gap:0.6em;"><div style="width:41.7%; height:1.3em; background:#8f5140;"></div>3.8 billion tonnes</div>
-<div>Data centres</div><div style="display:flex; align-items:center; gap:0.6em;"><div style="width:2%; height:1.3em; background:#6fa8a0;"></div>0.18 billion tonnes, and AI is only part of it</div>
-</div>
-```
-:::
-
-::: {.fragment}
-Cars are about **20 times** bigger than data centres, and farm animals about 34 times. Data centres used 17% more electricity in 2025 than the year before.
-:::
-
-::: {.fragment}
-What surprised you?
-:::
-
-::: footer
-Greenhouse gases in one year, as CO2 equivalent. [FAO](https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/), for 2015. Cars: [Project Drawdown](https://drawdown.org/explorer/increase-carpooling), for 2023, citing the IEA. IEA: [data centres](https://www.iea.org/reports/energy-and-ai/ai-and-climate-change), 2024, [growth](https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions). Inspired by Geoffrey Rockwell
-:::
-
-::: {.notes}
-These are rough comparisons. The years are different, and they didn't count the same things.
-
-Farm animals: includes growing their feed and clearing land for it. More than half is methane. About 12% of all greenhouse gases from people.
-
-Cars and vans: the CO2 from driving. Building the cars isn't counted.
-
-Data centres: only the electricity they use. Building them and making the chips isn't counted. AI was about a third of their electricity in 2025.
-:::
-
-## Many truths, many lenses {style="font-size: 0.72em;"}
+## Many truths, many lenses {style="font-size: 0.64em;"}
 
 So, does AI use a lot of electricity? It depends on where you stand:
 
@@ -758,12 +568,17 @@ So, does AI use a lot of electricity? It depends on where you stand:
 |:----------|:-------------|
 | **One question** | 0.33 Wh, like 15 seconds of TV |
 | **Training one AI** | Grok 4: as much energy as a town of 4,000 Americans uses in a year |
-| **The whole world** | All data centres: about 1.5% of the world's electricity, and AI is only part of it |
 | **Growing over time** | Data centres used 17% more electricity in 2025 than in 2024 |
-| **The town next door** | OpenAI says its study can't tell us |
+| **The town next door** | We do not know yet |
 
 ::: {.fragment}
 All of these are true. Which lens would you use if you worked at OpenAI? What if you **lived** next to the data centre?
+:::
+
+::: {.fragment}
+::: {.callout-tip icon=false title="💡"}
+Someone suggests that maybe we should just have 1 company train the AI model, and everyone else uses it. Would this be better?
+:::
 :::
 
 ::: footer
@@ -771,80 +586,117 @@ All of these are true. Which lens would you use if you worked at OpenAI? What if
 :::
 
 ::: {.notes}
-Remember Lecture 1: two people can look at the same thing, both be right, and still disagree.
+the world electricity demand overall rise by only 3%
+
+lec 1: two people can look at the same thing, both be right, and still disagree.
 :::
 
-## What is an AI chip made of? {style="font-size: 0.74em;"}
+## AI-powered robots and electric car? {style="font-size: 0.66em;"}
 
-Researchers took apart one Nvidia A100, a chip used to train many AIs. They found 32 elements.
+They say 2027 is the year of embodied intelligence: AI that drives cars, flies drones, and inside of robots. 
+
+::::::: {.columns}
+:::::: {.column width="30%"}
+![](images/lec02_waymo.jpg){fig-alt="A white Waymo robotaxi with sensors on its roof, on a street in San Francisco" width="100%"}
+::::::
+:::::: {.column width="68%"}
+
+::: {.fragment}
+A phone needs about 0.9 - 1.95 grams of lithium (depending on the battery capacity). An electric car needs about 8 **kilograms** (about 4,100 to 8,900 phones).
+:::
+
+::: {.fragment}
+Do we even have enough lithium to power the ever-growing industry of AI-powered robots and electric cars? 
+
+:::
+
+::: {.fragment}
+It's advertised that electric cars are powered by electricity and clean energy. 
+:::
+
+::::::
+:::::::
+
+::: {.fragment}
+So, where does the **electricity** come from? In 2025:
 
 ```{=html}
-<div style="display:grid; grid-template-columns:8em 1fr; gap:0.3em 0.8em; align-items:center; margin:0.4em 0; line-height:1.2;">
-<div>What it weighs</div><div style="display:flex; gap:2px;"><div title="Copper: 1,374 g" style="width:73.6%; line-height:1.2;"><div style="height:1.4em; background:#8f5140;"></div>Copper, about 1.4 kg</div><div title="Everything else: about 120 g" style="width:20%; line-height:1.2;"><div style="height:1.4em; width:32%; background:#6fa8a0;"></div>Everything else, about 0.1 kg</div></div>
+<div style="display:grid; grid-template-columns:8.5em 1fr; gap:0.3em 0.8em; align-items:start; margin:0.3em 0;">
+<div><strong>United States</strong></div><div style="display:flex; gap:2px;"><div title="United States: Fossil fuels (gas, coal) 58%" style="width:58%; line-height:1.15;"><div style="height:1.1em; background:#8f5140;"></div><span style="font-size:0.8em; white-space:nowrap;">Fossil fuels (gas, coal) 58%</span></div><div title="United States: Nuclear 18%" style="width:18%; line-height:1.15;"><div style="height:1.1em; background:#DFC3A5; box-shadow:inset 0 0 0 1px #8f5140;"></div><span style="font-size:0.8em; white-space:nowrap;">Nuclear 18%</span></div><div title="United States: Renewables 24%" style="width:24%; line-height:1.15;"><div style="height:1.1em; background:#6fa8a0;"></div><span style="font-size:0.8em; white-space:nowrap;">Renewables 24%</span></div></div>
+<div><strong>Canada</strong></div><div style="display:flex; gap:2px;"><div title="Canada: Fossil fuels 21%" style="width:21%; line-height:1.15;"><div style="height:1.1em; background:#8f5140;"></div><span style="font-size:0.8em; white-space:nowrap;">Fossil fuels 21%</span></div><div title="Canada: Nuclear 13%" style="width:13%; line-height:1.15;"><div style="height:1.1em; background:#DFC3A5; box-shadow:inset 0 0 0 1px #8f5140;"></div><span style="font-size:0.8em; white-space:nowrap;">Nuclear 13%</span></div><div title="Canada: Renewables 65%, mostly hydro (water power)" style="width:66%; line-height:1.15;"><div style="height:1.1em; background:#6fa8a0;"></div><span style="font-size:0.8em; white-space:nowrap;">Renewables 65%, mostly hydro (water power)</span></div></div>
+<div><strong>British Columbia</strong></div><div style="display:flex; gap:2px;"><div title="British Columbia: " style="width:3%; line-height:1.15;"><div style="height:1.1em; background:#8f5140;"></div><span style="font-size:0.8em; white-space:nowrap;"></span></div><div title="British Columbia: Renewables 97%, mostly hydro. Fossil fuels 3%" style="width:97%; line-height:1.15;"><div style="height:1.1em; background:#6fa8a0;"></div><span style="font-size:0.8em; white-space:nowrap;">Renewables 97%, mostly hydro. Fossil fuels 3%</span></div></div>
 </div>
 ```
-
-::: {.incremental}
-- They estimate that training GPT-4 once used up about 2,500 of these chips. That is about **3,750 kg** of material, as heavy as two or three cars.
-- By 2030, data centres could use more than **500,000 tonnes** of copper a year. With silicon, that is about 2% of what the world uses.
-:::
-
-::: {.fragment}
-Metals don't grow back like trees. We can recycle them, but less than a quarter of old electronics is recorded as properly recycled. For [rare earths]{.term tabindex="0" data-tip="Rare earths are a group of 17 metals. They are used in magnets, such as the ones in fans, hard drives and electric cars."}, recycling covers only about **1%** of what we need.
-:::
-
-::: {.fragment}
-Who should get the metal **first**: AI, electric cars, or hospitals?
 :::
 
 ::: footer
-Chip: [Falk et al.](https://www.nature.com/articles/s43247-026-03537-5), *Communications Earth & Environment*, 2026. 2030: [IMF](https://www.imf.org/en/publications/fandd/issues/2025/12/inside-the-ai-led-resource-race-thijs-van-de-graaf), 2025, citing the IEA. Recycling: [UN](https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx), 2024. Cars: my own calculation
+Car: [World Economic Forum](https://www.weforum.org/stories/2022/07/electric-vehicles-world-enough-lithium-resources/), from Argonne National Laboratory. Phone: my calculation for a 3,000-6,500 mAh battery, [Battery University](https://batteryuniversity.com/article/bu-704a-shipping-lithium-based-batteries-by-air). Electricity: [US Energy Information Administration](https://www.eia.gov/energyexplained/electricity/electricity-in-the-us-generation-capacity-and-sales.php) and [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501), 2025. Photo: a Waymo robotaxi, [4300streetcar](https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg), 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 :::
 
 ::: {.notes}
-The A100 is from 2020. GPT-4's real numbers are secret, so this is an outside estimate. It counts how much of each chip's life was used up, over two years.
+How clean is an electric car? It depends on where you charge it. Most of the electricity in the US comes from fossil fuels. Most of it in Canada doesn't.
 
-It only counts the chip unit, with its big copper cooler. Cables, buildings and cooling systems aren't in it. The rock dug up to get the metal isn't in it either.
+IEA report: 
 
-About 93% of the chip is made of elements that can be toxic if they are released, for example when it is mined or thrown away.
+"total global reserves of lithium are sufficient to produce just under 2.5 billion batteries. The IEA’s Net Zero by 2050 roadmap says the world will need 2 billion battery electric, plug‐in hybrid and fuel-cell electric light‐duty vehicles"
+
+"However, not all the world’s lithium can go into EV batteries. The metal is also used in batteries for a host of other items, such as laptops and mobile phones, as well as to make planes, trains and bikes."
 :::
 
-## How many phones is one electric car? {style="font-size: 0.76em;"}
+## Who owns the stars? {style="font-size: 0.82em;"}
 
 ::::::: {.columns}
-:::::: {.column width="38%"}
-![](images/lec02_waymo.jpg){fig-alt="A white Waymo robotaxi with sensors on its roof, on a street in San Francisco" width="100%"}
+:::::: {.column width="33%"}
+![](images/book_little_prince.jpg){fig-alt="Book cover of The Little Prince: a boy with yellow hair stands on a small planet, with stars around him" width="92%"}
 ::::::
-:::::: {.column width="60%"}
-Your phone battery needs **lithium**, and so does an electric car. How many phones could you make with the lithium in one car?
+:::::: {.column width="65%"}
+In *The Little Prince*, a businessman counts the stars all day. He says they are **his**.
 
-::: {.fragment}
-A phone has about 1.5 grams. An electric car has about 8 **kilograms**, so that is about 5,000 phones.
+> "Je les gère. Je les compte et je les recompte... C'est difficile. Mais je suis un homme sérieux !"
+
+*"I manage them. I count them, and I count them again... It's difficult. But I am a serious man!"*
+
+::::::
+:::::::
+
+::: footer
+Antoine de Saint-Exupéry, *Le Petit Prince* (1943), chapter 13. English translation made for this class. Cover: [Wikipedia](https://en.wikipedia.org/wiki/File:Littleprince.JPG)<br>Quote used by Cynthia Bailey, CS 193T Thinking with AI, Lecture 7, Stanford University
 :::
 
+
+## The little prince owns a flower {style="font-size: 0.82em;"}
+
+::::::: {.columns}
+:::::: {.column width="33%"}
+![](images/book_little_prince.jpg){fig-alt="Book cover of The Little Prince: a boy with yellow hair stands on a small planet, with stars around him" width="92%"}
+::::::
+:::::: {.column width="65%"}
+He waters his flower and cleans his volcanoes. So he **answers** the businessman:
+
+> "... je possède une fleur que j'arrose tous les jours... C'est utile à mes volcans, et c'est utile à ma fleur, que je les possède. Mais tu n'es pas utile aux étoiles..."
+
+*"I own a flower that I water every day... It is useful to my volcanoes, and it is useful to my flower, that I own them. But you are not useful to the stars..."*
+
 ::: {.fragment}
-Now imagine a city full of robotaxis, cars that drive themselves with AI. The battery is there because the car is electric, not because of the AI. Should we still count it as **AI's** lithium?
+Today we counted water, electricity and lithium, as if we own them. Who really **owns** them? Is nature ours to take?
 :::
 
 ::::::
 :::::::
 
 ::: footer
-Car: [World Economic Forum](https://www.weforum.org/stories/2022/07/electric-vehicles-world-enough-lithium-resources/), from Argonne National Laboratory. Phone: my calculation for a 5,000 mAh battery, [Battery University](https://batteryuniversity.com/article/bu-704a-shipping-lithium-based-batteries-by-air). Photo: a Waymo robotaxi, [4300streetcar](https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg), 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Antoine de Saint-Exupéry, *Le Petit Prince* (1943), chapter 13. English translation made for this class. Cover: [Wikipedia](https://en.wikipedia.org/wiki/File:Littleprince.JPG)
 :::
 
-::: {.notes}
-Lithium is in batteries, not in AI chips. Data centres also use batteries for backup power.
-:::
 
-## Whose lake is this? {style="font-size: 0.72em;"}
+## Whose lithium lake is this? {style="font-size: 0.72em;"}
 
 :::::: {.columns}
 ::::: {.column width="45%"}
 ![](images/lec02_flamingo_atacama.jpg){fig-alt="An Andean flamingo bends down to feed in shallow salty water in the Salar de Atacama, Chile" width="100%"}
 :::::
 ::::: {.column width="53%"}
-A lot of lithium comes from under salt lakes in Chile, where flamingos feed.
+A lot of lithium comes from salt lakes in Chile, where flamingos feed.
 
 ::: {.fragment}
 At the lake with the most mining, two of the three flamingo species went down by about **10% and 12%** in 11 years.
@@ -855,7 +707,7 @@ The authors warn that more mining and less water "could soon have **dramatic eff
 :::
 
 ::: {.fragment}
-Across the whole region, flamingo numbers showed no trend over 30 years. Lithium batteries also help us burn less oil.
+This is correlation, not causation. Lithium batteries also help us burn less fossil fuels.
 
 How would you weigh these?
 :::
@@ -866,11 +718,47 @@ How would you weigh these?
 [Gutiérrez et al. (2022)](https://doi.org/10.1098/rspb.2021.2388), Salar de Atacama. Photo: [Luca Galuzzi](https://commons.wikimedia.org/wiki/File:Andean_Flamingo_Salar_De_Atacama_Chile_Luca_Galuzzi_2006.jpg), 2006, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 :::
 
-::: {.notes}
-- This is a correlation. The lakes are also shrinking because of the climate.
-- The warning is about the future.
-- James' flamingos: about 10%. Andean: about 12%. Chilean flamingos were not affected, maybe because there are more of them worldwide.
+## Where does it go when we throw the used phones, laptops, electric cars away? {style="font-size: 0.7em;"}
+
+:::::: {.columns}
+::::: {.column width="48%"}
+![](images/lec02_agbogbloshie.jpg){fig-alt="Two men burn bundles of electric cables in the open, with thick smoke behind them" width="100%"}
+:::::
+::::: {.column width="50%"}
+In 2022, the world threw away **62 million tonnes** of electronics. Less than a quarter was recorded as properly recycled.
+
+::: {.fragment}
+At Agbogbloshie, in Accra, Ghana, people burned old cables to get the metal out and sell it.
 :::
+
+::: {.fragment}
+The government demolished the scrapyard in 2021. The unsafe work didn't stop, because people's **living depends on it**.
+:::
+
+::: {.fragment}
+> "we are extracting Earth's geological history to serve a split second of contemporary technological time." -- Kate Crawford, *Atlas of AI* (2021), chapter 1, "Earth"
+:::
+
+::: {.fragment}
+Who should pay for the clean-up?
+:::
+:::::
+::::::
+
+::: footer
+[Global E-waste Monitor 2024](https://ewastemonitor.info/the-global-e-waste-monitor-2024/), UN. [Njoku et al. (2023)](https://doi.org/10.3390/ijerph21010025). Quote: Crawford, *Atlas of AI* (2021), chapter 1, "Earth"<br>Photo: [Muntaka Chasant](https://commons.wikimedia.org/wiki/File:Agbogbloshie,_Ghana_-_September_2019.jpg), 2019, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+:::
+
+::: {.notes}
+If the discussion is slow, read this from Kate Crawford's *Atlas of AI*, page 26. She is writing about mining:
+
+"those who profit from mining do so only because the costs must be sustained by others, those living and those not yet born."
+
+
+Most of us never see where our old phone goes. Does that change how much we care?
+:::
+
+
 
 ## Would you let them build it here? {style="font-size: 0.68em;"}
 
@@ -887,22 +775,20 @@ A company wants to build a data centre right next to the Nashville Zoo, in the U
 :::
 
 ::: {.fragment}
-**iClicker: You are on the city's board. What do you decide?**
-
-- \(A) Let them build it
-- \(B) Stop it
-- \(C) Let them build it, with conditions
+On December 3, 2026, the board sided with the zoo, **5 to 0**. More than 600,000 people had signed a petition.
 :::
 
 ::: {.fragment}
-On December 3, 2026, the board sided with the zoo, **5 to 0**. More than 600,000 people had signed a petition.
+It's not only the zoo. On November 3, 2026, people in 10 US states held 41 local votes about data centres, and **40** of them voted for more limits on data centres. That night, Elon Musk posted:
+
+> "Data centers in space looking pretty appealing right now"
 :::
 
 ::::::
 :::::::
 
 ::: footer
-[NewsChannel 5](https://www.newschannel5.com/news/state/tennessee/davidson-county/nashville-zoo-wins-fight-against-proposed-data-center-in-metro-zoning-ruling), December 2026. [Nashville Zoo](https://www.nashvillezoo.org/our-blog/posts/say-no-to-the-proposed-data-center). Photo: a rhino at Perth Zoo, Australia, [Calistemon](https://commons.wikimedia.org/wiki/File:Southern_white_rhinoceros_(Ceratotherium_simum_simum)_in_Perth_Zoo,_June_2023_08.jpg), 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped
+[NewsChannel 5](https://www.newschannel5.com/news/state/tennessee/davidson-county/nashville-zoo-wins-fight-against-proposed-data-center-in-metro-zoning-ruling), December 2026. [Nashville Zoo](https://www.nashvillezoo.org/our-blog/posts/say-no-to-the-proposed-data-center). Votes: [Global Policy Watch](https://www.globalpolicywatch.com/2026/11/november-2026-local-ballot-measures-address-data-center-development/), November 2026. [Musk on X](https://x.com/elonmusk/status/2117862462976594112), quote used by Cynthia Bailey, CS 193T, Stanford<br>Photo: a rhino at Perth Zoo, Australia, [Calistemon](https://commons.wikimedia.org/wiki/File:Southern_white_rhinoceros_(Ceratotherium_simum_simum)_in_Perth_Zoo,_June_2023_08.jpg), 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped
 :::
 
 ::: {.notes}
@@ -911,32 +797,42 @@ Nothing was built, so this is what the zoo feared, not harm that happened.
 The company can still appeal. The board decided on the permit rules, not on animal welfare.
 
 If it moves to a place with no zoo, who speaks for the animals there?
+
+Reporters described the Musk post as a joke. Musk also runs SpaceX, a rocket company. Some towns want the jobs and the taxes.
 :::
 
-## Fraser's framework: Who gets hurt, and does anyone notice? {style="font-size: 0.62em;"}
 
-David Fraser is an animal welfare scientist at UBC. He was thinking about animals. Two researchers used his idea for AI.
+## The Practical Ethics framework: Who gets hurt, and does anyone notice? {style="font-size: 0.6em;"}
+
+David Fraser is an animal welfare scientist at UBC. He created the framework to help us think about the ethical implications of our actions on animals. Two researchers used his idea for AI.
 
 | | **Direct harm**<br>We hurt someone, even if we didn't mean to | **Indirect harm**<br>We change the world around them, and that hurts them |
 |---|---|---|
-| **Animals** | In October 2025, a Waymo robotaxi ran over KitKat, a cat who lived in a San Francisco shop. Waymo reported at least 9 crashes with animals in one year. Human drivers hit animals too | Lithium mining can use up water around the lakes where flamingos feed |
-| **People** | ? | ? |
+| **Animals** | In October 2025, a Waymo robotaxi ran over KitKat, a cat who lived in a San Francisco shop. Waymo reported at least 9 crashes with animals in one year. Human drivers hit animals too | ? |
+| **People** | ? | Old electronics are dumped or burned. This can pollute the air, soil and water, and that can harm the people who live nearby |
 
 : {tbl-colwidths="[14,43,43]"}
 
 ::: {.fragment}
-Think about everyone we met today. What would you write for **people**?
+Think about everyone we met today. What would you write in the **two empty boxes**?
 :::
 
 ::: {.fragment}
-Which kind of harm is easier to **notice**?
+> "It is a common practice of life to focus on the world immediately before us, the one we see and smell and touch every day." -- Kate Crawford, *Atlas of AI* (2021), page 38
 :::
 
 ::: footer
-[Fraser and MacRae (2011)](https://www.wellbeingintlstudiesrepository.org/ethnawel/1/). [Coghlan and Parker (2023)](https://doi.org/10.1007/s13347-023-00627-6). [Fox Business](https://www.foxbusiness.com/fox-news-tech/elon-musk-calls-waymo-cars-pet-destroyers-robotaxi-rivals-clash-over-safety), October 2026
+[Fraser (2012)](https://doi.org/10.1007/s10806-011-9353-z). [Coghlan and Parker (2023)](https://doi.org/10.1007/s13347-023-00627-6). [Fox Business](https://www.foxbusiness.com/fox-news-tech/elon-musk-calls-waymo-cars-pet-destroyers-robotaxi-rivals-clash-over-safety), October 2026. E-waste: [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)), 2024. Quote: Crawford, *Atlas of AI* (2021), page 38
 :::
 
 ::: {.notes}
+Ideas for the two empty boxes:
+
+- Animals, indirect harm: lithium mining can use up water around the lakes where flamingos feed.
+- People, direct harm: the workers in Kenya who had to read and label disturbing content.
+
+The same story can be both. The person who burns the cables breathes the smoke, which is direct. The neighbours are harmed through the air, soil and water around them, which is indirect.
+
 Should we expect more from a machine?
 
 The 9 crashes are from July 2025 to July 2026. Six were with domestic animals.
@@ -944,68 +840,10 @@ The 9 crashes are from July 2025 to July 2026. Six were with domestic animals.
 Fraser has four types: keeping animals, harming them on purpose, direct harm we didn't intend, and indirect harm. The table shows the last two.
 :::
 
-## Look at the yarn {style="font-size: 0.95em;"}
-
-Every piece of yarn goes from where something **comes from** to who **benefits**.
-
-::: {.incremental}
-- Who holds the most yarn?
-- Who benefits the most? Is it the same person?
-- Which places are missing from our map?
-:::
-
-::: {.notes}
-Cards: Nairobi, San Francisco, a desk at UBC, a writer's home, the Salar de Atacama in Chile, a car factory, a data centre in Virginia, Nashville Zoo, and you.
-
-One stop on each slide: MTurk, the traffic lights, Meta, Kenya, books, electricity, lithium, the zoo.
-:::
-
-## Done well? AI for the Māori language {style="font-size: 0.82em;"}
-
-Te Hiku Media is a Māori media organization in the far north of New Zealand. They built an AI that turns spoken Māori into text.
-
-::: {.incremental}
-- **They asked.** In 10 days, more than 2,500 people signed up to record their voices.
-- **They kept control.** Their license says the data can only be used for the benefit of the Māori people.
-- **It works:** the reported accuracy is 92%. It drops to 82% when people mix Māori and English.
-:::
-
-::: {.fragment}
-It still runs on chips, electricity and water. What did they **fix**, and what is still open?
-:::
-
-::: footer
-[IEEE Spectrum](https://spectrum.ieee.org/indigenous-ai-voice-models-maori), 2026. [NVIDIA](https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/), which made the tools and chips they used
-:::
-
-::: {.notes}
-It is called the Kaitiakitanga license. We come back to who owns data in Lecture 5.
-:::
-
-## Should "don't use AI" be an option? {style="font-size: 0.88em;"}
-
-Before we build an AI, we usually ask how to build it better. We don't always ask if we should build it at all.
-
-::: {.fragment}
-Think of one place where you **would** want AI, and one place where you would **not**, even if it works well. Why?
-:::
-
-::: {.fragment}
-**iClicker: So, is AI an extractive industry?**
-
-- \(A) Yes
-- \(B) No
-- \(C) Some AI is, some isn't
-:::
-
-::: {.notes}
-Someone who says no could argue: when you take gold, it is gone. When an AI reads my book, I still have my book.
-:::
-
 ## What would make this better?
 
 ::: {.fragment}
-Pick **one piece of yarn**. What is one thing that could change, and **who** could change it?
+Pick **one story from today**. What is one thing that could change, and **who** could change it?
 :::
 
 ::: {.fragment}
@@ -1019,7 +857,7 @@ What could **you** do as a data scientist?
 
 ::: {style="margin-top:-0.9em; display:grid; grid-template-columns:repeat(3,1fr); gap:0 1em; text-align:center;"}
 :::: {}
-Books, traffic lights, clicks at Meta, Māori voices
+Books, traffic lights, clicks at Meta
 ::::
 
 :::: {}
@@ -1043,23 +881,13 @@ Pictures: Canva
 ## Today's takeaways {style="font-size: 0.9em;"}
 
 ::: {.incremental}
-- AI looks automatic, but there are people, animals and places behind it.
-- Harm can be direct or indirect. Indirect harm can be harder to see.
-- When you see a number about AI, ask what was counted, and compare it with something you know.
-- Consent, credit and compensation are three things to ask about any dataset you use.
+- AI is not just a digital product that exists "in the cloud". It's built using limited natural resources from Earth, trained on people's work, often without consent, and labeled by workers who are often underpaid.
+- Some harm is easy to see, like a self-driving car hitting a cat. Some is harder to see, like flamingos losing water to lithium mining in a rural area far away.
+- Before you trust the environmental footprint given by a company, ask what goes into their calculation.
+- Before you use a dataset, ask did people say yes? Did they get credit? Did they get paid?
 :::
 
-## Before next class
-
-- [ ] Finish Lab 1. You can do the last questions now, including this week's reflection
-
-If you are curious: [Anatomy of an AI System](https://anatomyof.ai) is one huge map of everything behind one smart speaker.
-
 # Questions?
-
-## Credits
-
-{{< include _credits.qmd >}}
 
 ## {background-image="images/move_u.jpg" background-size="contain" background-position="center"}
 
@@ -1081,150 +909,6 @@ Would you take this job? Why, or why not?
 [The New York Times](https://www.thestar.com.my/tech/tech-news/2026/08/08/the-work-of-helping-ai-destroy-work), July 2026, reprinted in The Star. Amounts are in US dollars
 :::
 
-::: {.notes}
-Mercor was founded in 2023, and was valued at US$10 billion.
-:::
-
-## (Bonus Slide) You walk in, take your food, and walk out {style="font-size: 0.8em;"}
-
-::::::: {.columns}
-:::::: {.column width="42%"}
-![](images/lec02_just_walk_out.jpg){fig-alt="Two white mugs on a shop shelf. One says Just Walk Out Shopping, the other says Amazon Go" width="100%"}
-::::::
-:::::: {.column width="56%"}
-Some Amazon shops had no checkout. Cameras and AI saw what you took, and charged you.
-
-::: {.incremental}
-- News reports said that in 2022, people in **India** had to check about 700 of every 1,000 sales.
-- Amazon said this was misleading, and that its staff checked only a small part of the visits.
-:::
-
-::: {.fragment}
-If you were a shopper, would you want to know?
-:::
-
-::::::
-:::::::
-
-::: footer
-[USA TODAY](https://tech.yahoo.com/transportation/articles/does-amazons-cashless-just-walk-212303026.html), April 2024, citing Business Insider and The Information. Photo: [GoToVan](https://commons.wikimedia.org/wiki/File:The_first_Amazon_Go_store,_Downtown_Seattle_(49004645133).jpg), 2019, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
-:::
-
-::: {.notes}
-It is called Just Walk Out. In 2024, Amazon was taking it out of more than half of its 40 Amazon Fresh grocery shops. In January 2026, it said it was closing its own Go and Fresh shops.
-:::
-
-## (Bonus Slide) Would you vote for a data centre in your town? {style="font-size: 0.76em;"}
-
-::::::: {.columns}
-:::::: {.column width="40%"}
-![](images/lec02_data_centres.jpg){fig-alt="View from a plane of many large flat buildings, which are data centres, near roads and houses" width="100%"}
-
-::: {.fragment}
-> "Data centers in space looking pretty appealing right now"
-
-Elon Musk, the night of the vote
-:::
-::::::
-:::::: {.column width="58%"}
-::: {.incremental}
-- Data centres used about 485 TWh of electricity in 2025, about **1.5%** of the world's total. That may double by 2030. AI is the biggest reason.
-- They are built close together, so a few places feel it the most.
-- On November 3, 2026, towns in 10 US states held 41 votes about data centres. In **40**, people chose to limit them.
-:::
-
-::: {.fragment}
-Some towns want the jobs and the taxes. How would you vote?
-:::
-
-::::::
-:::::::
-
-::: footer
-[International Energy Agency](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), 2026. [Global Policy Watch](https://www.globalpolicywatch.com/2026/11/november-2026-local-ballot-measures-address-data-center-development/), November 2026. [Musk on X](https://x.com/elonmusk/status/2117862462976594112). Inspired by Cynthia Bailey, CS 193T.<br>Photo: data centres in Ashburn, Virginia, [Theodore Christopher](https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg), 2025
-:::
-
-::: {.notes}
-Reporters described the post as a joke. Musk also runs SpaceX, a rocket company.
-
-The 1.5% is all data centres, not only AI. It includes Netflix and your email.
-
-:::
-
-## (Bonus Slide) Where does it go when we throw it away? {style="font-size: 0.74em;"}
-
-:::::: {.columns}
-::::: {.column width="48%"}
-![](images/lec02_agbogbloshie.jpg){fig-alt="Two men burn bundles of electric cables in the open, with thick smoke behind them" width="100%"}
-:::::
-::::: {.column width="50%"}
-In 2022, the world threw away **62 million tonnes** of electronics. Less than a quarter was recorded as properly recycled.
-
-::: {.fragment}
-At Agbogbloshie, in Accra, Ghana, people burned old cables to get the metal out and sell it.
-:::
-
-::: {.fragment}
-The government demolished the scrapyard in 2021. The unsafe work didn't stop, because people's **living depends on it**.
-:::
-
-::: {.fragment}
-Who should pay for the clean-up?
-:::
-:::::
-::::::
-
-::: footer
-[Global E-waste Monitor 2024](https://ewastemonitor.info/the-global-e-waste-monitor-2024/), UN. [Njoku et al. (2023)](https://doi.org/10.3390/ijerph21010025)<br>Photo: [Muntaka Chasant](https://commons.wikimedia.org/wiki/File:Agbogbloshie,_Ghana_-_September_2019.jpg), 2019, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-:::
-
-::: {.notes}
-The 62 million tonnes is all electronics, such as fridges and phones, not only AI.
-
-In early 2025, [local news](https://citinewsroom.com/2025/02/agbogbloshie-land-encroachment-government-to-take-definite-action/) reported that some scrap dealers had come back.
-:::
-
-## (Bonus Slide) So why do people like it? {style="font-size: 0.8em;"}
-
-::: {.incremental}
-- **It helps people.** Think of the last time AI helped you.
-- **It can save energy.** AI tools we already have could save about 300 TWh in buildings. That is as much electricity as Australia and New Zealand make in a year.
-- **It gets more efficient.** Google says its typical prompt used 33 times less energy than one year before.
-- **It pays people.** For some workers, it is a long-term job.
-:::
-
-::: {.fragment}
-Who **benefits**, and who carries the costs?
-:::
-
-::: footer
-[International Energy Agency](https://www.iea.org/reports/energy-and-ai/executive-summary), 2025. [Google](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference/), 2025. [Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779)
-:::
-
-::: {.notes}
-The 300 TWh is only if these tools are used widely.
-:::
-
-## (Bonus Slide) Would everyone call this a bad job? {style="font-size: 0.88em;"}
-
-::: {.incremental}
-- Two researchers studied online workers in **Nigeria**. They found that people turned these small tasks into long-term work, using their own culture and traditions.
-- They say most criticism uses **Western** ideas of what a good job is, without asking the workers.
-- Online work can also open doors for people with disabilities, or people who care for family at home.
-:::
-
-::: {.fragment}
-Who gets to say if a job is **good**?
-:::
-
-::: footer
-[Elbanna and Idowu (2022)](https://doi.org/10.1080/0960085X.2021.1981779). Rani and Furrer (2021), as discussed in [Sheng (2026)](https://open.library.ubc.ca/collections/ubctheses/24/items/1.0455818)
-:::
-
-::: {.notes}
-A critic would say: a job can be the best one around and still be unfair.
-:::
-
 ## (Bonus Slide) Can a company do it better? {style="font-size: 0.66em;"}
 
 Researchers at Oxford score platforms on fair pay, conditions, contracts, management, and workers having a say.
@@ -1242,20 +926,29 @@ Oxford says 10 out of 10 is only the **bare minimum**. Would you work for a 5?
 :::
 
 ::: footer
-Scores: [Fairwork, University of Oxford](https://www.oii.ox.ac.uk/?p=383340), 2023. Quote: [Startups Magazine](https://startupsmagazine.co.uk/?p=5779), on Fairwork 2025. [Scale AI settlement](https://datapacts.com/cases/mckinney-scale/), approved October 2026. [Prolific](https://www.prolific.com/resources/how-much-should-you-pay-research-participants)
+Scores: [Fairwork, University of Oxford](https://www.oii.ox.ac.uk/?p=383340), 2023. Scale AI's score is for Remotasks only. Quote: [Startups Magazine](https://startupsmagazine.co.uk/?p=5779), on Fairwork 2025. [Scale AI settlement](https://datapacts.com/cases/mckinney-scale/), approved October 2026. [Prolific](https://www.prolific.com/resources/how-much-should-you-pay-research-participants)
 :::
 
-::: {.notes}
-- Fairwork scored Scale's platform Remotasks. Outlier also belongs to Scale, but it wasn't scored by name.
-- The $8 is Prolific's own number, on its page about research studies.
-- One day you may be the one who picks the platform.
+
+## (Bonus Slide) Done well? AI for the Māori language {style="font-size: 0.82em;"}
+
+Te Hiku Media is a Māori media organization in the far north of New Zealand. They built an AI that turns spoken Māori into text.
+
+::: {.incremental}
+- **They asked.** In 10 days, more than 2,500 people signed up to record their voices.
+- **They kept control.** Their license says the data can only be used for the benefit of the Māori people.
+- **It works:** the reported accuracy is 92%. It drops to 82% when people mix Māori and English.
+:::
+
+::: {.fragment}
+It still runs on chips, electricity and water. What did they **fix**, and what is still open?
+:::
+
+::: footer
+[IEEE Spectrum](https://spectrum.ieee.org/indigenous-ai-voice-models-maori), 2026. [NVIDIA](https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/), which made the tools and chips they used
 :::
 
 ## (Bonus Slide) How much does a prompt cost? {style="font-size: 0.72em;"}
-
-With your neighbour, put these in order, from the least electricity to the most:
-
-**a 5-second video**, **a text answer from a small model**, **a high-quality image**, **a text answer from a very big model**
 
 ::: {.fragment}
 | You ask for | Like running a microwave for |
@@ -1274,8 +967,4 @@ What surprised you? Do you always need the **biggest** model?
 
 ::: footer
 [MIT Technology Review](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/), May 2025<br>Inspired by Cynthia Bailey, CS 193T, Stanford University
-:::
-
-::: {.notes}
-These are open models, because anyone can measure them. ChatGPT, Gemini and Claude don't share enough to check.
 :::
