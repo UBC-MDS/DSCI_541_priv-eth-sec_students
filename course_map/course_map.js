@@ -76,7 +76,8 @@ const NODES=[
    ['Checking if an AI really works after launch, and who should pay for the check','L8'],
    ['AI safety jobs','L7'],
    ['Building AI agents at work, and keeping them secure','L7'],
-   ['Changing only the name on a résumé to see if the score changes','Lab2']],
+   ['Changing only the name on a résumé to see if the score changes','L3','Lab2'],
+   ['Writing a résumé with AI, for a company that reads it with AI','L6']],
   s:['L3','Lab2','L6','Lab3','L7','L8']}
 ];
 const XEDGES=[['fraser','animals'],['fraser','env'],['fraser','people'],['awl','animals'],['awl','env'],['mit','safe'],['career','fair'],['career','trans'],['career','safe'],['career','priv'],['open','ethics'],['open','people'],['rock','acct']];
@@ -90,9 +91,9 @@ const SESS={
  L1:{t:'Many truths through many lenses',d:'Can there be more than one truth? You fill in a blank about breakfast, and we use your answers to see how a large language model works. Then we bring back the Sorting Hat from Hogwarts. Should our university use it to decide who gets in, and which major you study?'},
  L2:{t:'Is AI an extractive industry?',d:'Who is really doing the work? We open up a chess machine from 1770, then ask if you would train the AI that replaces you. We follow the workers, the words, the electricity, the water and the minerals behind AI. Who benefits, and who pays for it? We also visit a Māori community that built its own language AI.'},
  Lab1:{t:'Whose world does AI see?',d:'With a partner, you write your own AI policy, talk through a real case and draw a map of it by hand. You ask two AI models the same question. Which ethics do they use? Then you look at AI images. What is missing? Last, you trace where one of those images came from.'},
- L3:{t:'Measuring fairness',d:'Should an AI system see your gender or race? We look at COMPAS, a tool used in US courts, and at three ways to measure fairness. They usually can\'t all be true at once. Can strangers on the internet guess as well as COMPAS? You also meet the AI judge you will test in Lab 2.'},
+ L3:{t:'Measuring fairness',d:'Should an AI system see your gender or race? We look at COMPAS, a tool used in US courts, and at three ways to measure fairness. They usually can\'t all be true at once. Is fair the same as 50:50? Can strangers on the internet guess as well as COMPAS? You also meet the AI judge you will test in Lab 2.'},
  L4:{t:'The coded gaze',d:'You draw a farm, and we compare it with what AI draws. Bias can enter an AI system in six places. Can you find them? Whose English and whose culture does AI know best? And how do you tell if an image is real?'},
- Lab2:{t:'Can you trust an AI judge?',d:'You score six made-up résumés. Then an AI judge scores them too, and we change only the name. Does it agree with you? Does it agree with itself?'},
+ Lab2:{t:'Can you trust an AI judge?',d:'You score six made-up résumés. Then an AI judge scores them too, and we change only the name. Does it agree with you? Does it agree with itself? Does a stronger résumé help everyone?'},
  L5:{t:'Privacy, security and data governance',d:'Did anyone ask you before using your data? We look at what models remember, how a chatbot\'s hidden instructions can leak, how a coin flip can keep your secret, what UBC knows about you, and Indigenous data sovereignty (OCAP®, CARE). Content note: we talk about sexual deepfakes in this lecture.'},
  L6:{t:'Transparency and accountability',d:'Can you trust what an AI says about itself? We meet a horse and a hospital AI that got the right answer for the wrong reason. Then we look at model cards, chain of thought, benchmarks and AI judges, and where each one falls short. When something goes wrong, who is accountable? We look at what Canada is doing.'},
  Lab3:{t:'Can your chatbot keep a secret?',d:'One of you hides a fake secret in a chatbot. Your partner tries to get it out. Then you fix the chatbot and try the same attacks again. This lab is shorter, because it\'s quiz week.'},

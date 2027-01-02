@@ -14,10 +14,3 @@ Here is the whole course on one map. Click any box to see what it is about and w
 <div id="course-map">Turn on JavaScript to see the course map.</div>
 <script src="course_map/course_map.js"></script>
 ```
-
-This course stands on the shoulders of many generous giants: Joel Ostblom (UBC, earlier versions of DSCI 541),
-Cynthia Bailey (Stanford University, *CS 121 Equity and Governance for Artificial Intelligence* and *CS 193T Thinking with AI*),
-Geoffrey Rockwell (University of Alberta, *DH 510 Ethics of Artificial Intelligence*),
-and Kevin Leyton-Brown (UBC, *[CPSC 430 Computers and Society](https://www.cs.ubc.ca/~kevinlb/teaching/cs430)*).
-Some ideas also come from Rob Reich and Mehran Sahami (Stanford University, *[CS 182 Ethics, Public Policy, and Technological Change](https://web.stanford.edu/class/cs182/)*)
-and Max Lamparth (Stanford University, *[CS 120 Introduction to AI Safety](https://web.stanford.edu/class/cs120/)*). See the [full credits](index.qmd#credits).

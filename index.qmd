@@ -13,6 +13,7 @@ body-classes: home
 You will test AI systems for fairness, privacy and safety, and discuss questions that do not have a single correct answer (if any "correct" answer even exist).
 
 - [Lecture slides](slides/lecture.qmd)
+- Class times, rooms, deadlines and office hours: [MDS calendar](https://ubc-mds.github.io/calendar/)
 - Labs and grades: [PrairieLearn](https://us.prairielearn.com/pl/course_instance/241414)
 - Slack Channel: [#541_priv-eth-sec](https://ubc-mds.slack.com/messages/541_priv-eth-sec) on Slack. To message Sky, use `@Sky`
 - iClicker: [Section 1](https://join.iclicker.com/KZRE) or [Section 2](https://join.iclicker.com/BTTO)
@@ -59,55 +60,48 @@ The logo was generated with OpenAI GPT 6.3-Astra, using this prompt:
 
 ## What you hand in
 
+We have 4 labs. There are no quizzes in week 5, but we do have small quizzes in Labs 2, 3 and 4.
+
 ::: {.hand-in}
 
-| Assessment | Week | Weight | Marked on | Deadline |
-|---|---|---|---|---|
-| Lab 1: Whose world does AI see? | 1 | 18% | Lab rubric | Sun, Jan 10, 11:59 am PT |
-| Lab 2: Can you trust an AI judge? | 2 | 18% | Lab rubric | Sat, Jan 16, 6:00 pm PT |
-| Lab 3: Can your chatbot keep a secret? | 3 | 18% | Lab rubric | Sun, Jan 24, 11:59 am PT |
-| Lab 4: The AI ethics role-play | 4 | 18% | Lab rubric | Sat, Jan 30, 6:00 pm PT |
-| Speaking in class | All | 4% | Participation | In class |
-| iClicker | All | 4% | Completion | In class |
-| Oral check-ins | 2, 3, 4 | 12% (3 × 4%) | Accuracy | During your lab |
-| Weekly reflections | All | 8% (4 × 2%) | Completion | Same time as that week's lab assignment deadline |
+| Assessment | Week | Weight | Marked on |
+|---|---|---|---|
+| Lab 1: Whose world does AI see? | 1 | 18% | Lab rubric |
+| Lab 2: Can you trust an AI judge? | 2 | 18% | Lab rubric |
+| Lab 3: Can your chatbot keep a secret? | 3 | 18% | Lab rubric |
+| Lab 4: The AI ethics role-play | 4 | 18% | Lab rubric |
+| Lab quizzes | 2, 3, 4 | 6% (3 × 2%) | Accuracy |
+| Oral check-ins | 2, 3, 4 | 12% (3 × 4%) | Accuracy |
+| In-class discussion question | All | 10% (8 × 1.25%) | Completion |
 
 :::
 
-### Oral check-ins
+### Lab quizzes
 
-During the labs in weeks 2 to 4, a member of the teaching team will ask you some questions related to your lab assignments.
+Labs 2, 3 and 4 start with a short quiz (less than 10 minutes) on PrairieLearn.
 
-- **Labs 2 and 3:** one-on-one, about your lab submission from the previous week.
-- **Lab 4:** in your role-play group, right after the role-play. Each of you gets your own question about your role.
-
-How marks and redos work:
-
-- Marks are for how accurately you explain your work and your understanding of lecture content.
-- If you are not happy with your performance during lab, you can redo oral check-ins during office hours, up to 2 more times.
-- **Redos are only for students who did the check-in in lab first.** You can't miss the lab and then ask for a redo.
+- It covers the main ideas from the week before.
+- Work on your own, without notes or AI.
+- The quiz is only open at the start of your own lab section, with an access code from the teaching team. So please come in person and on time.
 - If you can't make it to lab, submit an [academic concession](https://ubc-mds.github.io/policies/#academic-concessions) form to the course coordinators.
 
-### Weekly reflections
+### Oral check-ins
 
-Answer one question on PrairieLearn in a few sentences. Don't name who said it.
+During Labs 2, 3, and 4, a member of the teaching team will ask you some questions related to your learning and submission from the previous week.
 
-> What is one idea you heard this week that challenged or changed your view?
+- Marks are for how accurately you explain your work and your understanding of lecture content.
+- **You do each check-in once.** There are no redos.
+- We can only reschedule a check-in in special circumstances. Submit an [academic concession](https://ubc-mds.github.io/policies/#academic-concessions) form to the course coordinators.
 
-### Speaking in class
+### In-class question
 
-Raise your hand to ask, answer, or share what your pair discussed. Your answer doesn't have to be right. The first time is worth the most points:
+Every lecture has one short discussion question on PrairieLearn, graded on completion. There are two ways to get the full 1.25%:
 
-| Time you speak | You earn | Your total |
-|---|---|---|
-| 1st | 1.5% | 1.5% |
-| 2nd | 1% | 2.5% |
-| 3rd | 1% | 3.5% |
-| 4th | 0.5% | 4% |
+- **Speak:** raise your hand to share what you discussed.
+- **Write:** if you didn't speak, write 2 or 3 sentences about one point you heard in the discussion.
 
-- One time counts per lecture, so four lectures give you full marks.
-- Write what you said, and in which lecture, in that week's reflection, so we can count it.
-- If speaking in class is hard for you, message Sky to arrange a written comment instead.
+What you say doesn't have to be right. The question is only open in class, with the access code written on the board.
+If you can't make it to class, submit an [academic concession](https://ubc-mds.github.io/policies/#academic-concessions) form to the course coordinators.
 
 ## Schedule
 
@@ -453,56 +447,6 @@ Please do the pre-readings and videos before class. Everything under "Optional" 
 
 :::
 
-## Class time and room
-
-Labs and office hours are on the [MDS calendar](https://ubc-mds.github.io/calendar/).
-
-::: {.callout-important}
-## Section 2: week 1 is different
-
-There is no class on Monday, Jan 4. Your first two lectures are:
-
-- **Wednesday, Jan 6**, 9:30 to 10:50 am, in BRCS 2070, your usual room
-- **Friday, Jan 8**, 9:30 to 10:50 am, in [LASR 102](https://learningspaces.ubc.ca/classrooms/lasr-102/), this week only
-:::
-
-::: {.panel-tabset}
-
-### Section 1
-
-- **Class times** 🕘: Tuesdays and Thursdays, 8:00 to 9:20 am
-- **Where?** 📍: [MCLD 2002](https://learningspaces.ubc.ca/classrooms/mcld-2002/), Hector J. MacLeod Building, 2356 Main Mall, Vancouver, BC
-
-::: {.callout-note collapse="true"}
-## Show map
-
-<iframe src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sHector+J.+MacLeod+Building+UBC!6i17" title="Map of the MacLeod Building" width="600" height="350" style="border:0; max-width:100%;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-:::
-
-### Section 2
-
-- **Class times** 🕘: Mondays and Wednesdays, 9:30 to 10:50 am
-- **Where?** 📍: [BRCS 2070](https://learningspaces.ubc.ca/classrooms/brcs-2070/), Brock Commons South, 6180 Walter Gage Road, Vancouver, BC
-
-::: {.callout-note collapse="true"}
-## Show map
-
-<iframe src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s6180+Walter+Gage+Road,+Vancouver,+BC!6i17" title="Map of Brock Commons South" width="600" height="350" style="border:0; max-width:100%;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-:::
-
-### Section 2, Friday Jan 8 only
-
-- **Class time** 🕘: Friday, Jan 8, 9:30 to 10:50 am
-- **Where?** 📍: [LASR 102](https://learningspaces.ubc.ca/classrooms/lasr-102/), Frederic Lasserre Building, 6333 Memorial Road, Vancouver, BC
-
-::: {.callout-note collapse="true"}
-## Show map
-
-<iframe src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sFrederic+Lasserre+Building+UBC!6i17" title="Map of the Lasserre Building" width="600" height="350" style="border:0; max-width:100%;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-:::
-
-:::
-
 ## Policies
 
 ### In class
@@ -513,11 +457,11 @@ There is no class on Monday, Jan 4. Your first two lectures are:
 
 ### Using AI tools
 
-- **You may use AI tools to support your learning:** to brainstorm, explain an idea, fix code, or edit your writing. If a lab has different rules, follow the lab.
+- **You may use AI tools to support your learning, but you can NOT use AI during lab quizzes and in-class discussion questions:** You can use AI to brainstorm, explain an idea, fix code, or edit your writing. If a lab or quiz has different rules, follow the lab or quiz rules.
 - **The thinking must be yours.** Don't hand in an AI tool's opinion as your own. You should be able to explain everything you submit.
 - **Say how you used it.** In every lab, tell us which tool you used and what for, or that you didn't use any. You won't lose marks for telling us you used AI.
 - **Protect private information.** Don't put personal information about yourself or anyone else into an AI tool.
-- **You never have to pay or sign up for ChatGPT or Claude.** When a lab needs an AI tool, we will provide open-source large language models as an option.
+- **You never have to pay or sign up for ChatGPT or Claude.** When a lab needs an AI tool, you can use the Copilot tool UBC provides, or other open-source large language models that we will provide as an option.
 
 If you aren't sure whether something is allowed, ask us before you submit.
 

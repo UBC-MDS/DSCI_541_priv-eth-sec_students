@@ -116,7 +116,7 @@ Why would a company pick **this** name?
 
 :::: {.fragment}
 ::: {.callout-note appearance="simple"}
-MTurk workers checked the photos in [ImageNet](https://www.image-net.org/), the famous dataset from Fei-Fei Li's team. A neural network won the ImageNet competition in 2012. By 2014, all the top teams used neural networks.
+MTurk workers are the ones who labeled the photos in [ImageNet](https://www.image-net.org/), the famous dataset from Fei-Fei Li's team. A neural network won the ImageNet competition in 2012. By 2014, all the top teams used neural networks.
 :::
 ::::
 
@@ -305,7 +305,7 @@ This slide mentions violence and sexual content, with no details.
 :::
 
 ::: {.fragment}
-OpenAI said this work is a necessary step to keep harmful content out. What would make it a **fair** job?
+OpenAI said this work is a necessary step to keep harmful content out. Can we make AI safe without hurting the people who label it?
 :::
 
 ::::::
@@ -1051,8 +1051,7 @@ Pictures: Canva
 
 ## Before next class
 
-- [ ] Finish Lab 1. You can do the last question now
-- [ ] Write this week's reflection on PrairieLearn
+- [ ] Finish Lab 1. You can do the last questions now, including this week's reflection
 
 If you are curious: [Anatomy of an AI System](https://anatomyof.ai) is one huge map of everything behind one smart speaker.
 

@@ -136,25 +136,25 @@ Photos: UBC Statistics, UBC Computer Science, Stanford University, Amii
 ::: {.column width="20%"}
 ![](images/book_unmasking_ai.jpg){height=175px fig-align="center" fig-alt="Book cover of Unmasking AI"}
 
-[*Unmasking AI*](https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-dr-joy-buolamwini/)<br>Joy Buolamwini
+[*Unmasking AI*](https://go.exlibris.link/XHlyQGTj)<br>Joy Buolamwini
 :::
 
 ::: {.column width="20%"}
 ![](images/book_atlas_of_ai.jpg){height=175px fig-align="center" fig-alt="Book cover of Atlas of AI"}
 
-[*Atlas of AI*](https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/)<br>Kate Crawford
+[*Atlas of AI*](https://go.exlibris.link/G4kdlBb0)<br>Kate Crawford
 :::
 
 ::: {.column width="20%"}
 ![](images/book_weapons_of_math_destruction.jpg){height=175px fig-align="center" fig-alt="Book cover of Weapons of Math Destruction"}
 
-[*Weapons of Math Destruction*](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/)<br>Cathy O'Neil
+[*Weapons of Math Destruction*](https://go.exlibris.link/1bf551Vs)<br>Cathy O'Neil
 :::
 
 ::: {.column width="20%"}
 ![](images/book_enshittification.jpg){height=175px fig-align="center" fig-alt="Book cover of Enshittification"}
 
-[*Enshittification*](https://www.versobooks.com/en-ca/products/3341-enshittification)<br>Cory Doctorow
+[*Enshittification*](https://go.exlibris.link/SqBGFMZg)<br>Cory Doctorow
 :::
 
 ::: {.column width="20%"}
@@ -205,14 +205,14 @@ Let's work through the syllabus together!
 ::: {.fragment}
 | What | Where |
 |---|---|
-| Syllabus and slides | Course website |
+| Syllabus and slides | [Course website](https://ubc-mds.github.io/DSCI_541_priv-eth-sec_students/) |
 | Lab assignments | [PrairieLearn](https://us.prairielearn.com/pl/course_instance/241414) |
 | Slack | [#541_priv-eth-sec](https://ubc-mds.slack.com/messages/541_priv-eth-sec) on Slack |
 | Schedule for lectures, labs, office hours | [MDS calendar](https://ubc-mds.github.io/calendar/) |
 :::
 
 ::: {.fragment}
-**4 labs, and no quizzes** in this course.
+**4 labs**, and no quizzes in week 5. Labs 2, 3 and 4 start with a small quiz.
 :::
 
 ## Our class contract
